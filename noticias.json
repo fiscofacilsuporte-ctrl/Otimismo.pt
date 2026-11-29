@@ -1,7 +1,18 @@
 {
-  "last_update": "28/11/2026 19:52 UTC",
+  "last_update": "29/11/2026 06:58 UTC",
   "total": 30,
   "news": [
+    {
+      "id": "3c5a1e96",
+      "cat": "ciencia",
+      "title": "Why damaged nerves struggle to heal may come down to a single protein",
+      "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
+      "source": "ScienceDaily",
+      "date": "Sat, 28 Nov 2026 19:58:19 EST",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+      "img": "https://www.sciencedaily.com/images/1920/neurons-electrical-signal-regeneration.webp",
+      "score": 0.82
+    },
     {
       "id": "ac7b5759",
       "cat": "ciencia",
@@ -14,36 +25,47 @@
       "score": 0.82
     },
     {
-      "id": "fe28f37c",
-      "cat": "ciencia",
-      "title": "For decades, scientists may have misunderstood how brain cells work",
-      "summary": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, researchers discovered that although some neurons are dedicate",
-      "source": "ScienceDaily",
-      "date": "Thu, 26 Nov 2026 16:36:09 EST",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
-      "img": "https://www.sciencedaily.com/images/1920/brain-neurons-complex-structure.webp",
-      "score": 0.82
-    },
-    {
-      "id": "e62ee824",
-      "cat": "tecnologia",
-      "title": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-      "summary": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in o",
-      "source": "ScienceDaily",
-      "date": "Fri, 27 Nov 2026 05:01:39 EST",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-      "img": "https://www.sciencedaily.com/images/1920/narwhal-monodon-monoceros.webp",
+      "id": "96c452d3",
+      "cat": "cultura",
+      "title": "George Russell conquista pole position no GP do Qatar de Fórmula 1",
+      "summary": "O piloto britânico George Russell (Mercedes) conquistou hoje o primeiro lugar da grelha de partida para o Grande Prémio do Qatar de Fórmula 1, 22.ª e penúltima ronda da temporada.",
+      "source": "RTP",
+      "date": "Sat, 28 Nov 2026 20:33:58 +0000",
+      "url": "https://www.rtp.pt/noticias/formula-1/george-russell-conquista-pole-position-no-gp-do-qatar-de-formula-1_d1782281",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/e3/e3f2f68e8771d46448ab7567f08423fb.jpg?w=350&amp;q=50&amp;auto=format",
       "score": 0.79
     },
     {
-      "id": "efd976c2",
-      "cat": "cultura",
-      "title": "Em risco de perder o poder, Netanyahu oferece a Eisenkot cargo de primeiro-ministro num Governo rotativo",
-      "summary": "Netanyahu propôs ficar com a segunda posição num acordo de rotatividade com rival Eisenkot, no âmbito de um entendimento para a formação de um Governo entre os dois partidos.",
-      "source": "Público",
-      "date": "Sat, 28 Nov 2026 18:21:23 GMT",
-      "url": "https://www.publico.pt/2026/11/28/mundo/noticia/risco-perder-netanyahu-oferece-eisenkot-cargo-primeiroministro-governo-rotativo-2196676",
-      "img": "https://imagens.publico.pt/imagens.aspx/2134413?tp=UH&db=IMAGENS&type=JPG&share=1&o=BarraFacebook_Publico.png",
+      "id": "393acf84",
+      "cat": "ciencia",
+      "title": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
+      "summary": "More than 400 years after the Pilgrims first explored the Cape Cod area, land belonging to Native Americans was returned to Indigenous ownership. On October 30, The Nature Conservancy gave roughly 126 acres of salt marsh and natural habitat in Eastham, Massachusetts to the Native Land Conservancy, a",
+      "source": "Good News Network",
+      "date": "Wed, 25 Nov 2026 12:59:08 +0000",
+      "url": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/1280px-Waiting_for_Sunset_14287123165.jpg",
+      "score": 0.79
+    },
+    {
+      "id": "87fad4f4",
+      "cat": "ciencia",
+      "title": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+      "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change",
+      "source": "ScienceDaily",
+      "date": "Sat, 28 Nov 2026 23:15:58 EST",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+      "img": "https://www.sciencedaily.com/images/1920/early-earth-plate-tectonics.webp",
+      "score": 0.79
+    },
+    {
+      "id": "00dce19d",
+      "cat": "tecnologia",
+      "title": "3h. Manifestação na Albânia provoca incêndio num ministério",
+      "summary": "Ministério da Saúde indica que pelo menos 35 pessoas ficaram feridas, entre as quais polícias e jornalistas. Ainda, Abel Ferreira conquista Taça Libertadores pelo Palmeiras e é campeão sul-americano.",
+      "source": "Observador",
+      "date": "Sun, 29 Nov 2026 03:14:30 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2510/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.76
     },
     {
@@ -58,6 +80,17 @@
       "score": 0.76
     },
     {
+      "id": "2f52b5a8",
+      "cat": "tecnologia",
+      "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+      "summary": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form of cancer. The trial had run at St. Jude Children&#8217;s Hospital—one of 15 institutions that the family sent",
+      "source": "Good News Network",
+      "date": "Thu, 26 Nov 2026 14:00:54 +0000",
+      "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-Mehtabd-family-with-Imani-on-the-right-credit-family-photo.jpg",
+      "score": 0.76
+    },
+    {
       "id": "14235b0c",
       "cat": "ambiente",
       "title": "Montreal Is Harnessing Soothing Ocean Sounds to Combat Traffic Noise",
@@ -69,57 +102,35 @@
       "score": 0.76
     },
     {
-      "id": "9f3b65ed",
+      "id": "c26df1d0",
       "cat": "tecnologia",
-      "title": "Novo comprimido para emagrecer chega às farmácias portuguesas em Janeiro",
-      "summary": "Farmacêutica já entrou com pedido de comparticipação. No terceiro trimestre de 2026, vendas nos EUA atingiram cerca de 722,5 milhões de euros e medicamento corresponde a 80% dos novos tratamentos.",
+      "title": "Os passarinhos da praia",
+      "summary": "Dar de comer aos passarinhos deve ser a actividade humana em que o investimento menos exige e mais compensa. Crónica de Miguel Esteves Cardoso",
       "source": "Público",
-      "date": "Sat, 28 Nov 2026 19:05:00 GMT",
-      "url": "https://www.publico.pt/2026/11/28/sociedade/noticia/novo-comprimido-emagrecer-chega-farmacias-portuguesas-janeiro-2196483",
-      "img": "https://imagens.publico.pt/imagens.aspx/2134406?tp=UH&db=IMAGENS&type=JPG&share=1&o=BarraFacebook_Publico.png",
+      "date": "Sun, 29 Nov 2026 00:05:00 GMT",
+      "url": "https://www.publico.pt/2026/11/29/opiniao/cronica/passarinhos-praia-2196653",
+      "img": "https://imagens.publico.pt/imagens.aspx/1739376?tp=UH&db=IMAGENS&type=PNG&share=1&o=BarraFacebook_Publico.png",
       "score": 0.73
     },
     {
-      "id": "7eb40a57",
-      "cat": "tecnologia",
-      "title": "MotoGP: Marco Bezzecchi vence última corrida sprint da época",
-      "summary": "Segundo dia do Grande Prémio de Valência marcado por um incidente com a mota de Marc Márquez, que se incendiou ainda na grelha de partida.",
+      "id": "d6301198",
+      "cat": "geral",
+      "title": "Montenegro promete superavit em 2027 e afasta cenário de moções",
+      "summary": "O primeiro-ministro acusa PS e Chega de “desorientação” e diz que Governo irá distinguir as propostas legítimas das que interferem na esfera da acção do Executivo, como a do IVA Zero.",
       "source": "Público",
-      "date": "Sat, 28 Nov 2026 18:26:59 GMT",
-      "url": "https://www.publico.pt/2026/11/28/desporto/noticia/motogp-marco-bezzecchi-vence-ultima-corrida-sprint-epoca-2196680",
-      "img": "https://imagens.publico.pt/imagens.aspx/2134417?tp=UH&db=IMAGENS&type=JPG&share=1&o=BarraFacebook_Publico.png",
+      "date": "Sat, 28 Nov 2026 22:15:17 GMT",
+      "url": "https://www.publico.pt/2026/11/28/politica/noticia/montenegro-promete-superavit-2027-afasta-cenario-mocoes-2196690",
+      "img": "https://imagens.publico.pt/imagens.aspx/2134436?tp=UH&db=IMAGENS&type=JPG&share=1&o=BarraFacebook_Publico.png",
       "score": 0.73
     },
     {
-      "id": "704d7bbd",
+      "id": "eb8bb70c",
       "cat": "tecnologia",
-      "title": "Rafael de Orleans e Bragança casou e pode sair da sucessão",
-      "summary": "Até então o primeiro na linha de sucessão mantida pelos herdeiros de Dom Pedro II, o príncipe pode perder o direito ao trono caso o seu tio Bertrand considere o casamento como não dinástico.",
+      "title": "5h. Abel Ferreira conquista Taça Libertadores no Palmeiras",
+      "summary": "Clube brasileiro derrotou por uma bola a zero a equipa argentina dos Estudiantes de La Plata. Ainda, mais de 38 mil espanhóis decidem hoje o próximo executivo e chefe de Governo no país.",
       "source": "Observador",
-      "date": "Sat, 28 Nov 2026 17:44:24 +0000",
-      "url": "https://observador.pt/2026/11/28/rafael-de-orleans-e-braganca-e-margherita-delle-piane-casaram-se-em-italia-matrimonio-pode-mudar-a-linha-de-sucessao-monarquica-no-brasil/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1201:674:nowe:0:126/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/07/12141933/rafael-orleans-braganca-noiva-italiana.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "9135a112",
-      "cat": "cultura",
-      "title": "Ex-deputado do Chega no lançamento do Fazemos",
-      "summary": "Autarca de Oeiras apresenta novo partido ao fim da tarde, ainda sem revelar que nomes farão parte do Fazemos. José Luís Carneiro frisa que Seguro pode pedir intervenção do TC na confusão orçamental.",
-      "source": "Observador",
-      "date": "Sat, 28 Nov 2026 16:52:29 +0000",
-      "url": "https://observador.pt/liveblogs/isaltino-apresenta-novo-partido-fazemos-em-lisboa/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2303:nowe:0:214/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/07/30150910/ilacerda-incendio-linda-a-velha-12-scaled.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "34c82976",
-      "cat": "tecnologia",
-      "title": "15h. PS acusa Primeiro-Ministro de afrontar os portugueses",
-      "summary": "José Luís Carneiro considera que a recusa do Governo em aplicar medidas é uma afronta aos próprios portugueses. Ainda, o artista Plutónio anunciou uma segunda data para o Estádio José de Alvalade.",
-      "source": "Observador",
-      "date": "Sat, 28 Nov 2026 15:14:33 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2530/",
+      "date": "Sun, 29 Nov 2026 05:15:51 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-5h-1586/",
       "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.73
     },
@@ -168,36 +179,25 @@
       "score": 0.73
     },
     {
-      "id": "b45f6621",
+      "id": "bbbe4395",
       "cat": "tecnologia",
-      "title": "Vitória de Guimarães - Estrela",
-      "summary": "O Vitória de Guimarães, 14.º classificado da I Liga portuguesa, com nove pontos, recebe o Estrela da Amadora, 12.º, com 10, em partida marcada para o Estádio Dom Afonso Henriques, em Guimarães, com arbitragem de Cláudio Pereira, referente à jornada 12.",
+      "title": "Palmeiras, de Abel Ferreira, conquista a Taça Libertadores",
+      "summary": "O treinador português Abel Ferreira conquistou este sábado a terceira Taça Libertadores de futebol ao comando do Palmeiras, após os brasileiros terem derrotado os argentinos do Estudiantes, por 1-0, na final da 67.ª edição, em Montevideu.",
+      "source": "RTP",
+      "date": "Sat, 28 Nov 2026 22:12:10 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/palmeiras-de-abel-ferreira-conquista-a-taca-libertadores_d1782297",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/e4/e4cd5f81cb7a1d892eb804d9043d9f5c.JPG?w=350&amp;q=50&amp;auto=format",
+      "score": 0.73
+    },
+    {
+      "id": "c3079ff7",
+      "cat": "tecnologia",
+      "title": "Vitória de Guimarães e Estrela da Amadora empatam 1-1",
+      "summary": "Vitória de Guimarães e Estrela da Amadora empataram 1-1, no Minho, e prolongaram as respetivas séries sem vencer na I Liga portuguesa de futebol, em jogo da 12.ª jornada.",
       "source": "RTP",
       "date": "Sat, 28 Nov 2026 18:29:52 +0000",
-      "url": "https://www.rtp.pt/noticias/desporto/vitoria-de-guimaraes-estrela_e1782273",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/93/932c8feddcadf414502fff4ee1d60d73.jpg?w=350&amp;q=50&amp;auto=format",
-      "score": 0.73
-    },
-    {
-      "id": "28b643e4",
-      "cat": "desporto",
-      "title": "Bayern, com Kimmich expulso antes do intervalo, volta a empatar na Bundesliga",
-      "summary": "O bicampeão Bayern Munique, privado de vários titulares e a jogar em inferioridade desde os 44 minutos, concedeu hoje a terceira igualdade nas últimas quatro jornadas da Liga alemã de futebol, ao empatar 0-0 no estádio do Hamburgo.",
-      "source": "RTP",
-      "date": "Sat, 28 Nov 2026 17:26:50 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/bayern-com-kimmich-expulso-antes-do-intervalo-volta-a-empatar-na-bundesliga_d1782266",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/49/4939878499422fdeedfcca5b0d4dc8a0.JPG?w=350&amp;q=50&amp;auto=format",
-      "score": 0.73
-    },
-    {
-      "id": "ba183e7f",
-      "cat": "tecnologia",
-      "title": "Al Nassr vence com golo de Samu Costa e bate recorde na Arábia Saudita",
-      "summary": "O Al Nassr ganhou hoje ao Al Hazem por 1-0, com o golo de Samu Costa a permitir à formação de Ronaldo e Félix atingir 100 jogos seguidos a marcar, batendo o recorde da Liga saudita de futebol.",
-      "source": "RTP",
-      "date": "Sat, 28 Nov 2026 16:29:56 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/al-nassr-vence-com-golo-de-samu-costa-e-bate-recorde-na-arabia-saudita_d1782261",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/e6/e676c4528512064fe2527794ce096e75.JPG?w=350&amp;q=50&amp;auto=format",
+      "url": "https://www.rtp.pt/noticias/desporto/vitoria-de-guimaraes-e-estrela-da-amadora-empatam-1-1_e1782273",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/13/13f54e5f5be5caad955bc33f06cd12e8.JPG?w=350&amp;q=50&amp;auto=format",
       "score": 0.73
     },
     {
@@ -223,36 +223,25 @@
       "score": 0.73
     },
     {
-      "id": "584dbfb7",
+      "id": "646e36b3",
       "cat": "tecnologia",
-      "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated weekly column appearing in over a hundred publications. He is",
+      "title": "‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors",
+      "summary": "Once a year, the owners of a Texas auto-repair shop would refurbish a donated car and then hand the keys to a member of their community in need. But thanks to their generosity and the generosity of others, they&#8217;ve been able to turbocharge their giving, with multiple vehicles going out ever yea",
       "source": "Good News Network",
-      "date": "Sat, 28 Nov 2026 11:00:56 +0000",
-      "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-11-28-2026/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
+      "date": "Wed, 25 Nov 2026 14:00:36 +0000",
+      "url": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Cathy-and-Dane-Bailey-from-Auto-Experts-of-Colleyville-credit-Autos-for-Love.jpg",
       "score": 0.73
     },
     {
-      "id": "d5e989c7",
+      "id": "11d8986e",
       "cat": "tecnologia",
-      "title": "Vending Machine Lets Anyone in the Country Volunteer to Distribute Aid to Homeless",
-      "summary": "In a viral video, a man and his dog walk up to what appears to be a red Amazon postal locker, but instead of pulling out a parcel, he pulls out a blanket, a meal, and a bag of dog food. The man was a homeless resident of Tulsa, Oklahoma, and the red kiosk wasn&#8217;t [&#8230;] The post Vending Mach",
-      "source": "Good News Network",
-      "date": "Fri, 27 Nov 2026 19:30:37 +0000",
-      "url": "https://www.goodnewsnetwork.org/vending-machine-lets-anyone-in-the-country-volunteer-to-distribute-aid-to-homeless/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-BeHeard-Movement-via-Instagram.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "c403e8ea",
-      "cat": "tecnologia",
-      "title": "Good News in History, November 27",
-      "summary": "Happy Birthday to Bill Nye “The Science Guy” who turns 71 today. Nye, a science educator, comedian, and author is best known as the host of the PBS children&#8217;s science show, Bill Nye the Science Guy. Nye abandoned a career in mechanical engineering to pursue sketch comedy, writing and performin",
-      "source": "Good News Network",
-      "date": "Fri, 27 Nov 2026 08:00:00 +0000",
-      "url": "https://www.goodnewsnetwork.org/events061127/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/11/Bill-Nye-CC-NASA.jpg",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "source": "BBC News",
+      "date": "Sat, 28 Nov 2026 19:54:16 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
       "score": 0.73
     },
     {
@@ -278,17 +267,6 @@
       "score": 0.73
     },
     {
-      "id": "b65d0b80",
-      "cat": "ambiente",
-      "title": "Floating nature islands installed in parks as Glasgow Games legacy",
-      "summary": "The islands, being planted in five Glasgow parks, are designed to encourage wildlife and help clean the water.",
-      "source": "BBC News",
-      "date": "Fri, 27 Nov 2026 06:19:13 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kxdm1k4lo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e53f/live/7d190c10-e8ee-11f1-8808-1d4222955d7e.jpg",
-      "score": 0.73
-    },
-    {
       "id": "b85ea9f4",
       "cat": "sociedade",
       "title": "What We’re Reading: Building a Walkable City From Scratch",
@@ -298,6 +276,28 @@
       "url": "https://reasonstobecheerful.world/what-were-reading-walkable-utah-city/",
       "img": "https://reasonstobecheerful.world/wp-content/uploads/2026/11/Untitled-design-14-scaled.png",
       "score": 0.73
+    },
+    {
+      "id": "bd7f8ce3",
+      "cat": "cultura",
+      "title": "Cartas ao director",
+      "summary": "",
+      "source": "Público",
+      "date": "Sun, 29 Nov 2026 05:20:00 GMT",
+      "url": "https://www.publico.pt/2026/11/29/opiniao/opiniao/cartas-director-2196589",
+      "img": "https://static.publicocdn.com/files/site/assets/img/social/default-preview.png?share=1&o=BarraFacebook_Publico.png",
+      "score": 0.7
+    },
+    {
+      "id": "799ec22b",
+      "cat": "tecnologia",
+      "title": "6h. Decorrem hoje as eleições legislativas em Espanha",
+      "summary": "Mais de 38 mil espanhóis votam para decidir o próximo executivo e chefe de Governo. Ainda, Isaltino Morais diz que o partido Fazemos é uma resposta a um país \"bloqueado\".",
+      "source": "Observador",
+      "date": "Sun, 29 Nov 2026 06:17:14 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-6h-2567/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "score": 0.7
     },
     {
       "id": "c8ced442",
