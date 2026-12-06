@@ -1,5 +1,5 @@
 {
-  "last_update": "05/12/2026 20:16 UTC",
+  "last_update": "06/12/2026 07:02 UTC",
   "total": 30,
   "news": [
     {
@@ -45,6 +45,28 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
       "img": "https://www.sciencedaily.com/images/1920/space-potatoes.webp",
       "score": 0.79
+    },
+    {
+      "id": "4431c670",
+      "cat": "tecnologia",
+      "title": "5h. Israel. Termina hoje o prazo para Eisenkot apresentar...",
+      "summary": "Gadi Eisenkot anunciou que espera formar um governo \"o mais abrangente possível.\" Ainda, no futebol, o Santa Clara quebrou o recorde histórico do Futebol CLube do Porto.",
+      "source": "Observador",
+      "date": "Sun, 06 Dec 2026 05:22:57 +0000",
+      "url": "https://observador.pt/programas/noticiario/5h-israel-termina-hoje-o-prazo-para-eisenkot-apresentar-proposta-de-governo/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "score": 0.76
+    },
+    {
+      "id": "dedf1aea",
+      "cat": "tecnologia",
+      "title": "3h. Mau tempo nos Açores deixa 98 desalojados",
+      "summary": "Os bombeiros registaram, até agora, 123 ocorrências. Ainda, o Santa Clara quebrou o recorde histórico do Futebol Clube do Porto e conseguiu um empate nos Açores.",
+      "source": "Observador",
+      "date": "Sun, 06 Dec 2026 03:16:08 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2516/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "score": 0.76
     },
     {
       "id": "00f62978",
@@ -135,58 +157,25 @@
       "score": 0.76
     },
     {
-      "id": "0bd952c7",
+      "id": "2cfb1b3e",
       "cat": "tecnologia",
-      "title": "Voluntariado em Portugal enfrenta entraves na integração de quem quer participar",
-      "summary": "Acolher voluntários exige meios que a maioria das instituições não tem, nomeadamente profissionais dedicados para os receber, formar e acompanhar.",
+      "title": "Henrique Cyrne Carvalho: “A IA vai melhorar a relação entre médicos e doentes”",
+      "summary": "Com uma ligação de quase meio século ao ICBAS, Cyrne Carvalho despede-se ao fim de oito anos do cargo de director e deseja que médicos assumam um papel mais activo na transformação da sociedade.",
       "source": "Público",
-      "date": "Sat, 05 Dec 2026 18:52:17 GMT",
-      "url": "https://www.publico.pt/2026/12/05/sociedade/noticia/voluntariado-portugal-enfrenta-entraves-integracao-quer-participar-2197370",
+      "date": "Sun, 06 Dec 2026 06:20:00 GMT",
+      "url": "https://www.publico.pt/2026/12/06/sociedade/perguntaserespostas/henrique-cyrne-carvalho-ia-vai-melhorar-relacao-medicos-doentes-2196354",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "f988a365",
-      "cat": "tecnologia",
-      "title": "Três linhas de fractura na Europa e uma incógnita francesa",
-      "summary": "A dimensão do sector agrícola ucraniano e as suas imensas necessidades de investimento na reconstrução vão obrigar a rever a política agrícola, a coesão e as receitas que as financiam. Análise de José Pedro Teixeira Fernandes",
+      "id": "05c17611",
+      "cat": "geral",
+      "title": "Para alimentar a esperança",
+      "summary": "",
       "source": "Público",
-      "date": "Sat, 05 Dec 2026 15:35:57 GMT",
-      "url": "https://www.publico.pt/2026/12/05/mundo/analise/tres-linhas-fractura-europa-incognita-francesa-2197353",
+      "date": "Sun, 06 Dec 2026 06:00:00 GMT",
+      "url": "https://www.publico.pt/2026/12/06/opiniao/opiniao/alimentar-esperanca-2197075",
       "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "63e1c308",
-      "cat": "tecnologia",
-      "title": "Aeroporto: CTP insiste ser erro afastar solução intermédia",
-      "summary": "\"O país precisa de uma solução mais imediata\" do que Alcochete, defendeu este sábado em Marrocos o presidente da Confederação do Turismo de Portugal, Francisco Calheiros.",
-      "source": "Observador",
-      "date": "Sat, 05 Dec 2026 18:33:39 +0000",
-      "url": "https://observador.pt/2026/12/05/aeroporto-ctp-insiste-ser-um-erro-governo-afastar-solucao-intermedia-a-alcochete/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/04/03194259/43635480.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "d155ecf6",
-      "cat": "tecnologia",
-      "title": "Iva zero. Governo \"que aplique outras\" medidas, pede PS",
-      "summary": "O líder do PS reafirmou que o IVA zero num cabaz alimentar \"deve ser aplicado\" e considerou que o primeiro-ministro, Luís Montenegro, deu um tiro \"que mais parece um canhão\".",
-      "source": "Observador",
-      "date": "Sat, 05 Dec 2026 18:14:11 +0000",
-      "url": "https://observador.pt/2026/12/05/ps-diz-que-se-governo-nao-gosta-do-iva-zero-na-alimentacao-que-aplique-outras-medidas/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1333:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/05180114/48247808.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "bac15fe7",
-      "cat": "cultura",
-      "title": "CD Nacional x SLB. “Uma vitória sem espinhas”",
-      "summary": "O Benfica goleou o Nacional por 4-0, na Madeira. Augusto Inácio destaca a primeira parte dos encarnados, que considera de altíssimo nível, e elogia a exibição da equipa de Bruno Lage.",
-      "source": "Observador",
-      "date": "Sat, 05 Dec 2026 18:09:42 +0000",
-      "url": "https://observador.pt/programas/relat-rio-de-jogo/cd-nacional-x-slb-uma-vitoria-sem-espinhas/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/10/31233948/770-podcast-relatorio-de-jogo-augusto-inacio.jpg",
       "score": 0.73
     },
     {
@@ -278,36 +267,47 @@
       "score": 0.73
     },
     {
-      "id": "c6b83661",
+      "id": "5bf87829",
+      "cat": "ciencia",
+      "title": "'An extraordinary year' for UK weather",
+      "summary": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
+      "source": "BBC News",
+      "date": "Sun, 06 Dec 2026 06:25:01 GMT",
+      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/adb7/live/fda7b270-f003-11f1-a094-5fdc692f3e33.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "5d9de67d",
+      "cat": "ciencia",
+      "title": "Meet the goats soft-launching Scottish-grown cashmere",
+      "summary": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+      "source": "BBC News",
+      "date": "Sat, 05 Dec 2026 22:37:56 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cf/live/21cd1f00-ed7a-11f1-b51d-fbf7c298adc7.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "aabeb021",
       "cat": "tecnologia",
-      "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-      "summary": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
-      "source": "BBC News",
-      "date": "Sat, 05 Dec 2026 10:09:33 GMT",
-      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a0/live/471393a0-ee6c-11f1-b90e-97940d1d4fba.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "c94f5415",
-      "cat": "ambiente",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "source": "BBC News",
-      "date": "Fri, 04 Dec 2026 01:41:18 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "c77e699c",
-      "cat": "geral",
-      "title": "Benfica sem nuvens e com chuva de golos na Madeira",
-      "summary": "“Encarnados” com tarde tranquila na Choupana frente ao Nacional, num triunfo por 0-4. Pavlidis marcou três.",
+      "title": "Até onde irá o desespero de Putin",
+      "summary": "No fim de uma semana em que a barbárie russa se abateu sobre Kiev, Kharkiv e outras cidades russas com uma brutalidade demencial, como vão os ucranianos continuar a resistir? Opinião de Teresa de Sousa",
       "source": "Público",
-      "date": "Sat, 05 Dec 2026 17:23:49 GMT",
-      "url": "https://www.publico.pt/2026/12/05/desporto/cronica_de_jogo/benfica-nuvens-chuva-golos-madeira-2197367",
+      "date": "Sun, 06 Dec 2026 06:06:00 GMT",
+      "url": "https://www.publico.pt/2026/12/06/opiniao/opiniao/ate-onde-ira-desespero-putin-2197362",
       "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "c0c8aeab",
+      "cat": "geral",
+      "title": "O Presidente no país dos incómodos causados",
+      "summary": "A sério que António José Seguro acha que precisa de ir incógnito a Beja para saber como funcionam os comboios em Portugal?",
+      "source": "Observador",
+      "date": "Sun, 06 Dec 2026 05:47:38 +0000",
+      "url": "https://observador.pt/opiniao/o-presidente-no-pais-dos-incomodos-causados/",
+      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2666%3A2665%3Anowe%3A0%3A814%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F05%2F04170545%2Fhelena-matos.jpg",
       "score": 0.7
     },
     {
