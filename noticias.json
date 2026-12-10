@@ -1,7 +1,29 @@
 {
-  "last_update": "10/12/2026 02:47 UTC",
+  "last_update": "10/12/2026 22:20 UTC",
   "total": 30,
   "news": [
+    {
+      "id": "e18245b7",
+      "cat": "tecnologia",
+      "title": "Country’s Few Remaining Old-Growth Oak Forests Protected from Logging After Rapid Fundraiser",
+      "summary": "Activists have successfully protected one of the precious few remaining areas of old-growth woodland in Lithuania after an incredibly successful fundraising campaign. The acquisition will ensure the long-term flourishing of mature oaks aged 130-140 years, as well as an array of fantastic wildlife, s",
+      "source": "Good News Network",
+      "date": "Thu, 10 Dec 2026 16:00:57 +0000",
+      "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-forest-in-Kaunas-Lithuania-credit-unsplash-e1796916476966.jpg",
+      "score": 0.82
+    },
+    {
+      "id": "bc861141",
+      "cat": "tecnologia",
+      "title": "A popular superfood could help fight vitamin B12 deficiency",
+      "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
+      "source": "ScienceDaily",
+      "date": "Thu, 10 Dec 2026 06:35:19 EST",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+      "img": "https://www.sciencedaily.com/images/1920/vitamin-b12-chemical-formula.webp",
+      "score": 0.79
+    },
     {
       "id": "d643e472",
       "cat": "ciencia",
@@ -14,14 +36,58 @@
       "score": 0.79
     },
     {
-      "id": "55c92e3a",
+      "id": "e4f1ad7e",
       "cat": "tecnologia",
-      "title": "Vídeo mostra “desfile nazi” em Málaga? Falso, é uma marcha de recriação histórica",
-      "summary": "Algumas publicações visam fazer passar a ideia de que desfile de Mouros e Cristãos é uma marcha nazi que surge logo após a vítória do PP e do Vox nas recentes eleições.",
+      "title": "La Gradiva no seu momentum : o melhor primeiro filme de 2026",
+      "summary": "O júri do Prémio André Bazin, para os primeiros filmes estreados em França, escolheu a obra de Marine Atlan. Entre os jurados estava Isabelle Huppert. Estreia portuguesa a 17 de Dezembro.",
       "source": "Público",
-      "date": "Thu, 10 Dec 2026 00:44:36 GMT",
-      "url": "https://www.publico.pt/2026/12/10/mundo/noticia/video-mostra-desfile-nazi-malaga-falso-marcha-recriacao-historica-2197781",
+      "date": "Thu, 10 Dec 2026 21:44:00 GMT",
+      "url": "https://www.publico.pt/2026/12/10/culturaipsilon/noticia/gradiva-momentum-melhor-filme-2026-2197911",
       "img": null,
+      "score": 0.76
+    },
+    {
+      "id": "b1885363",
+      "cat": "geral",
+      "title": "Após críticas, FIFA não entrega Prémio da Paz em 2026",
+      "summary": "Após Donald Trump ter recebido o Prémio da Paz em 2025 das mãos de Infantino, FIFA decide suspender entrega do galardão este ano. Decisão de dar galardão ao Presidente dos EUA motivou muitas críticas.",
+      "source": "Observador",
+      "date": "Thu, 10 Dec 2026 20:25:59 +0000",
+      "url": "https://observador.pt/2026/12/10/apos-criticas-por-premiar-trump-em-2025-fifa-suspende-entrega-do-premio-da-paz-este-ano/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1125:nowe:0:22/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/12/05181425/46155358.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "8a5c826d",
+      "cat": "economia",
+      "title": "Eisenkot eleito primeiro-ministro de Israel",
+      "summary": "O general da reserva sucede a Benjamin Netanyahu como chefe do Governo, depois da aprovação pelo Knesset, o Parlamento israelita.",
+      "source": "Jornal de Negócios",
+      "date": "Thu, 10 Dec 2026 20:28:00 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/eisenkot-eleito-primeiro-ministro-de-israel",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-11/img_100x100uu2026-11-08-10-30-14-532608.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "779c446e",
+      "cat": "tecnologia",
+      "title": "Gadi Eisenkot é o novo primeiro-ministro de Israel",
+      "summary": "O novo Governo de Israel, chefiado pelo antigo chefe das forças armadas Gadi Eisenkot, foi aprovado esta quinta-feira no parlamento, após uma longa e tensa sessão, que determinou o afastamento de Benjamin Netanyahu do poder. Eisenkot, de 66 anos, venceu com 58 votos a favor face aos 50 contra e 11 a",
+      "source": "ECO",
+      "date": "Thu, 10 Dec 2026 20:57:52 +0000",
+      "url": "https://eco.sapo.pt/2026/12/10/gadi-eisenkot-e-o-novo-primeiro-ministro-de-israel/",
+      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48273888-scaled-1.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "dcc2b7a1",
+      "cat": "tecnologia",
+      "title": "Montenegro insiste na recusa do IVA zero, garante que executa todo o Orçamento e admite duodécimos",
+      "summary": "Luís Montenegro insiste na recusa em aplicar o IVA zero a um cabaz de bens alimentares essenciais, medida do PS, aprovada com os votos do Chega, mas garante que vai executar todo o Orçamento do Estado para 2027 (OE2027). No primeiro debate quinzenal desde a aprovação do diploma com a ajuda do PS, o ",
+      "source": "ECO",
+      "date": "Thu, 10 Dec 2026 19:33:21 +0000",
+      "url": "https://eco.sapo.pt/2026/12/10/montenegro-insiste-na-recusa-do-iva-zero-garante-que-executa-todo-o-orcamento-e-admite-duodecimos/",
+      "img": "https://eco.imgix.net/uploads/2026/12/cropped-whatsapp-image-2026-12-10-at-181605.jpeg",
       "score": 0.76
     },
     {
@@ -47,17 +113,6 @@
       "score": 0.76
     },
     {
-      "id": "bb0ab0f5",
-      "cat": "tecnologia",
-      "title": "Farmers and Wildlife Alike Flourishing with Drought-Busting Weather Trends in North Africa",
-      "summary": "Stretching across Africa along the southern edge of the Sahara, the Sahel region has long been synonymous with drought, famine, and advancing desert sands. But decades of growth in annual rainfall have catalyzed a remarkable revival of the region&#8217;s hydrology, replenishing water supplies across",
-      "source": "Good News Network",
-      "date": "Tue, 08 Dec 2026 14:00:29 +0000",
-      "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Rainfall-in-North-Africa-credit-Andrew-Corbley-©-1.jpg",
-      "score": 0.76
-    },
-    {
       "id": "56352970",
       "cat": "ciencia",
       "title": "Allow scientists to experiment on more advanced embryos, says major report",
@@ -69,25 +124,14 @@
       "score": 0.76
     },
     {
-      "id": "1cc0bf6b",
+      "id": "6b05d156",
       "cat": "ciencia",
-      "title": "Saturn’s icy moon may be making alien life easier to find",
-      "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If lif",
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring persp",
       "source": "ScienceDaily",
-      "date": "Tue, 08 Dec 2026 08:42:23 EST",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-      "img": "https://www.sciencedaily.com/images/1920/enceladus-global-view-with-plume-close.webp",
-      "score": 0.76
-    },
-    {
-      "id": "33ff844d",
-      "cat": "cultura",
-      "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
-      "summary": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. A university student’s keen observation launched a multiyear investigation involving expeditions to Mexico, detailed physical measurements, and DNA analysis. The newly identified species inhab",
-      "source": "ScienceDaily",
-      "date": "Wed, 09 Dec 2026 06:23:12 EST",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
-      "img": "https://www.sciencedaily.com/images/1920/student-holding-thamnophis-citlaltepetl-snake-specimen.webp",
+      "date": "Thu, 10 Dec 2026 07:14:59 EST",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+      "img": "https://www.sciencedaily.com/images/1920/young-sleepless-woman-in-bed-hiding-under-blanket.webp",
       "score": 0.76
     },
     {
@@ -113,47 +157,58 @@
       "score": 0.76
     },
     {
-      "id": "3923a4be",
-      "cat": "tecnologia",
-      "title": "Spinumviva, o regresso do fantasma",
-      "summary": "Em matéria de leis sobre o jogo, não há supostas aberrações jurídicas que sejam capazes de vencer os anátemas da Spinumviva, a empresa familiar do primeiro-ministro… Opinião de Manuel Carvalho",
+      "id": "745c0dcc",
+      "cat": "geral",
+      "title": "Montenegro evita jogo online e desdramatiza tanto o OE2027 no TC como duodécimos",
+      "summary": "Primeiro-ministro está preparado para arrancar 2027 em duodécimos se Orçamento do Estado for para o Tribunal Constitucional. Montenegro recusou falar sobre jogo no último debate quinzenal do ano.",
       "source": "Público",
-      "date": "Thu, 10 Dec 2026 00:10:00 GMT",
-      "url": "https://www.publico.pt/2026/12/10/opiniao/opiniao/spinumviva-regresso-fantasma-2197764",
+      "date": "Thu, 10 Dec 2026 21:57:38 GMT",
+      "url": "https://www.publico.pt/2026/12/10/politica/noticia/montenegro-evita-jogo-online-desdramatiza-oe2027-tanto-tc-duodecimos-2197906",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "3b483b5b",
+      "id": "d7b4e6bf",
       "cat": "tecnologia",
-      "title": "O Livre tem razão. Ventura não sai da televisão",
-      "summary": "Utilizar, semana após semana, um líder político específico para conquistar audiências é um péssimo serviço à democracia. Eu sou contra cercas sanitárias. Mas também sou contra bares abertos. Opinião de João Miguel Tavares",
+      "title": "Benfica não poupou jogadores e não poupou nos golos",
+      "summary": "“Encarnados” regressam às vitórias na Liga Europa, com um 6-1 sobre o frágil OFI Creta, e ficam perto da qualificação para os oitavos-de-final.",
       "source": "Público",
-      "date": "Thu, 10 Dec 2026 00:00:01 GMT",
-      "url": "https://www.publico.pt/2026/12/10/opiniao/opiniao/livre-razao-ventura-nao-sai-televisao-2197720",
+      "date": "Thu, 10 Dec 2026 21:52:06 GMT",
+      "url": "https://www.publico.pt/2026/12/10/desporto/noticia/benfica-nao-poupou-jogadores-nao-poupou-golos-2197917",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "b80e4fc6",
+      "id": "e8ab9fbb",
       "cat": "tecnologia",
-      "title": "O terceiro maior buraco do ozono fechou. E agora?",
-      "summary": "Chegou a ter quase duas vezes a dimensão da Antártida e fechou abruptamente a 5 de dezembro. Apesar da extensão excecional, há sinais encorajadores de recuperação da camada de ozono.",
+      "title": "Governo autoriza segunda fase do curso de chefes da guarda",
+      "summary": "O SNCGP considera a autorização do curso de chefes para mais 465 guardas um avanço, mas não suspende a greve de 17 de novembro até 3 de janeiro enquanto o trabalho suplementar não for regulamentado.",
       "source": "Observador",
-      "date": "Thu, 10 Dec 2026 00:22:09 +0000",
-      "url": "https://observador.pt/2026/12/10/o-terceiro-maior-buraco-do-ozono-acaba-de-fechar-porque-cresceu-tanto-este-ano-se-a-camada-de-ozono-esta-a-recuperar/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1666:933:nowe:296:111/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/10000921/captura-de-ecra-2026-12-10-as-000904.jpg",
+      "date": "Thu, 10 Dec 2026 21:15:04 +0000",
+      "url": "https://observador.pt/2026/12/10/sindicato-diz-que-governo-autorizou-segunda-fase-do-curso-de-chefes-da-guarda-prisional/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2299:nowe:0:432/q:70/plain/https://s3.observador.pt/wp-content/uploads/2024/10/07141427/jporfirio-concentracao-guardas-prisionais-vale-judeus-01-15-scaled.jpg",
       "score": 0.73
     },
     {
-      "id": "4fcccf11",
-      "cat": "saude",
-      "title": "É para vender, já",
-      "summary": "No caso da TAP, a procura e a oferta encontraram-se, mas há um caminho que tem de ser feito em termos políticos. Entendam-se, já.",
+      "id": "2ebc182e",
+      "cat": "ciencia",
+      "title": "Lançamento da amazon.pt em 2027 é \"convite\" a empresas portuguesas",
+      "summary": "Abertura de loja portuguesa é um convite às empresas nacionais para integrarem o universo Amaozn de forma mais aprofundada, entende o chairman da Science4You e fundador da Growth Ignition.",
       "source": "Jornal de Negócios",
-      "date": "Wed, 09 Dec 2026 23:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/e-para-vender-ja",
-      "img": "https://cdn.jornaldenegocios.pt/images/2024-11/img_394x514uu2024-11-27-15-44-19-490659.png",
+      "date": "Thu, 10 Dec 2026 21:56:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/lancamento-da-amazon-pt-em-2027-e-convite-a-empresas-portuguesas",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-10-20-34-17-534388.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "17f91051",
+      "cat": "tecnologia",
+      "title": "O Chega nadou para fora de pé",
+      "summary": "É provável que Ventura se tenha entusiasmado com o seu próprio sucesso. E que isso lhe esteja a subir à cabeça. Só isso explica os erros dos últimos meses.",
+      "source": "Jornal de Negócios",
+      "date": "Thu, 10 Dec 2026 21:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/o-chega-nadou-para-fora-de-pe",
+      "img": "https://cdn.jornaldenegocios.pt/images/2016-10/img_394x514uu2016-10-13-12-16-00-296266.png",
       "score": 0.73
     },
     {
@@ -168,25 +223,47 @@
       "score": 0.73
     },
     {
-      "id": "45a1efa1",
+      "id": "43e51b85",
       "cat": "desporto",
-      "title": "Real Madrid de José Mourinho é o primeiro apurado para os `oitavos`",
-      "summary": "Redação, 09 dez 2026 (Lusa) -- O Real Madrid, de José Mourinho, tornou-se hoje na primeira equipa apurada para os oitavos de final da Liga dos Campeões de futebol, após vencer no campo do Arsenal, por 4-2, na sexta jornada.",
+      "title": "Técnico Christmas Cup junta mais de 500 jovens para celebrar rugby, sustentabilidade e solidariedade",
+      "summary": "O rugby de formação volta a vestir-se de Natal com a realização da segunda edição da Técnico Christmas Cup powered by Electrão, um torneio que vai reunir mais de 500 jovens atletas de todo o país numa jornada marcada pelo desporto, pelo convívio, pela sustentabilidade e pela solidariedade.",
       "source": "RTP",
-      "date": "Wed, 09 Dec 2026 22:12:29 +0000",
-      "url": "https://www.rtp.pt/noticias/liga-dos-campeoes/real-madrid-de-jose-mourinho-e-o-primeiro-apurado-para-os-oitavos_d1784398",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/03/0331f0e649966edf030741831dac4a2f.JPG?w=350&amp;q=50&amp;auto=format",
+      "date": "Thu, 10 Dec 2026 18:55:07 +0000",
+      "url": "https://www.rtp.pt/noticias/raguebi/tecnico-christmas-cup-junta-mais-de-500-jovens-para-celebrar-rugby-sustentabilidade-e-solidariedade_d1784659",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/20/20a2d2a2710aafe62f4dec8d54fe3bcd.jpg?w=350&amp;q=50&amp;auto=format",
       "score": 0.73
     },
     {
-      "id": "b9d8c3c2",
+      "id": "2be5201d",
       "cat": "tecnologia",
-      "title": "Aguiar-Branco confiante numa solução para ultrapassar bloqueio do Chega à redação final do OE2027",
-      "summary": "O presidente da Assembleia da República manifestou-se esta quarta-feira confiante de que será possível encontrar uma solução para ultrapassar o bloqueio imposto pelo Chega à redação final do Orçamento do Estado para 2027. José Pedro Aguiar-Branco assumiu esta sua convicção após ter inaugurado a árvo",
+      "title": "Vítor Severino quer Arouca de regresso às vitórias em Viseu",
+      "summary": "O treinador do Arouca, Vítor Severino, reconheceu hoje a dificuldade da visita ao Académico de Viseu, na abertura da 14.ª jornada da I Liga portuguesa de futebol, mas assumiu a ambição de regressar às vitórias.",
+      "source": "RTP",
+      "date": "Thu, 10 Dec 2026 18:13:09 +0000",
+      "url": "https://www.rtp.pt/noticias/1a-liga/vitor-severino-quer-arouca-de-regresso-as-vitorias-em-viseu_d1784653",
+      "img": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&amp;q=50&amp;auto=format",
+      "score": 0.73
+    },
+    {
+      "id": "9a8fea37",
+      "cat": "tecnologia",
+      "title": "Parlamento aprova contribuição de 33% sobre lucros extraordinários das petrolíferas",
+      "summary": "A Assembleia da República aprovou esta quinta-feira a proposta do Governo que cria uma contribuição de 33% sobre a parcela dos lucros tributáveis das petrolíferas em 2026 que exceda em mais de 20% a média dos dois anos anteriores. O diploma que cria a Contribuição de Solidariedade Temporária sobre o",
       "source": "ECO",
-      "date": "Wed, 09 Dec 2026 20:42:54 +0000",
-      "url": "https://eco.sapo.pt/2026/12/09/aguiar-branco-confiante-numa-solucao-para-ultrapassar-bloqueio-do-chega-a-redacao-final-do-oe2027/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48185231-scaled-1.jpg",
+      "date": "Thu, 10 Dec 2026 19:37:02 +0000",
+      "url": "https://eco.sapo.pt/2026/12/10/parlamento-aprova-contribuicao-de-33-sobre-lucros-extraordinarios-das-petroliferas/",
+      "img": "https://eco.imgix.net/uploads/2026/08/cropped-36713302-scaled-1.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "1efde6bf",
+      "cat": "ambiente",
+      "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+      "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+      "source": "BBC News",
+      "date": "Thu, 10 Dec 2026 11:22:42 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2583/live/a9dacd80-f486-11f1-82ed-d7a9ea026b70.jpg",
       "score": 0.73
     },
     {
@@ -201,17 +278,6 @@
       "score": 0.73
     },
     {
-      "id": "a01dfe58",
-      "cat": "tecnologia",
-      "title": "Burnham holds cross-party talks on social care ahead of review",
-      "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
-      "source": "BBC News",
-      "date": "Wed, 09 Dec 2026 17:18:29 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/392a/live/9ae2d540-f37b-11f1-99b6-a35a62fa4264.jpg",
-      "score": 0.73
-    },
-    {
       "id": "212f0bd3",
       "cat": "tecnologia",
       "title": "Uber Drivers Are Flocking to EVs",
@@ -223,47 +289,14 @@
       "score": 0.73
     },
     {
-      "id": "a96721ee",
+      "id": "f0cd92f0",
       "cat": "tecnologia",
-      "title": "As notícias da 1h",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "title": "RSI cobre só 20% dos portugueses em pobreza extrema",
+      "summary": "Em 2025 havia 214 mil beneficiários do RSI, menos 59,4% do que em 2010. Um relatório da Nova SBE revela que o valor de referência da prestação nunca foi tão baixo face ao limiar de pobreza extrema.",
       "source": "Observador",
-      "date": "Thu, 10 Dec 2026 01:16:01 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2470/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "score": 0.7
-    },
-    {
-      "id": "fb53f5a4",
-      "cat": "tecnologia",
-      "title": "Zelensky rejeita conferências de imprensa abertas",
-      "summary": "O Presidente ucraniano diz contactar os media \"todas as semanas\", mas dos 59 exemplos citados, 48 referem-se a meios estrangeiros. A última conferência com imprensa independente foi no início de 2025.",
-      "source": "Observador",
-      "date": "Thu, 10 Dec 2026 00:34:18 +0000",
-      "url": "https://observador.pt/2026/12/10/zelensky-rejeita-peticao-que-pedia-conferencias-de-imprensa-abertas-a-comunicacao-social-independente/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:70/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/09/28224951/47824899.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "d22b3107",
-      "cat": "tecnologia",
-      "title": "Trump acusa Fed de querer \"matar\" a economia por ter subido os juros",
-      "summary": "Presidente dos EUA considera que, \"em vez de subir a taxa de juro, deveriam baixá-la, utilizando esse enorme diferencial monetário para reduzir a dívida\". Assim, \"os nossos custos com os juros diminuiriam e a nossa economia arrancaria\", frisou.",
-      "source": "Jornal de Negócios",
-      "date": "Thu, 10 Dec 2026 00:04:05 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-acusa-fed-de-querer-matar-a-economia-por-ter-subido-os-juros",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-11/img_100x100uu2026-11-17-07-21-01-533032.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "1e1fbc6c",
-      "cat": "tecnologia",
-      "title": "Congressistas dos EUA aprovam texto que afasta risco de paralisação do governo",
-      "summary": "A proposta, aprovada com o amplo apoio dos congressistas democratas e republicanos da câmara baixa do Congresso, prevê o prolongamento do orçamento federal até 19 de março, além de algumas medidas complementares.",
-      "source": "Jornal de Negócios",
-      "date": "Wed, 09 Dec 2026 23:56:33 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/congressistas-dos-eua-aprovam-texto-que-afasta-risco-de-paralisacao-do-governo",
-      "img": "https://cdn.jornaldenegocios.pt/images/2025-10/img_100x100uu2025-10-29-19-11-30-512155.jpg",
+      "date": "Thu, 10 Dec 2026 21:14:47 +0000",
+      "url": "https://observador.pt/2026/12/10/beneficiarios-do-rsi-cairam-60-em-15-anos-e-cobrem-so-20-dos-portugueses-em-risco-de-pobreza-extrema/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1123:nowe:0:170/q:70/plain/https://s3.observador.pt/wp-content/uploads/2017/12/21112206/14703245.jpg",
       "score": 0.7
     },
     {
@@ -289,47 +322,14 @@
       "score": 0.7
     },
     {
-      "id": "8ae29923",
+      "id": "f9dd3f4b",
       "cat": "tecnologia",
-      "title": "Sporting perde em casa na primeira mão dos '16 avos' da Taça CEV de voleibol",
-      "summary": "O Sporting perdeu hoje com os alemães do VfB Friedrichshafen na primeira mão dos 16 avos de final da Taça CEV de voleibol, saindo derrotado por 3-1 do jogo disputado no Pavilhão João Rocha, em Lisboa.",
+      "title": "Sporting de Braga 'congela' na Noruega e fica mais longe do apuramento direto",
+      "summary": "O Sporting de Braga perdeu hoje com o Brann, na Noruega, por 1-0, tornando muito improvável a qualificação direta para os oitavos de final da Liga Conferência de futebol, num jogo em que realizou uma exibição muito ‘cinzenta’.",
       "source": "RTP",
-      "date": "Wed, 09 Dec 2026 22:34:56 +0000",
-      "url": "https://www.rtp.pt/noticias/sporting/sporting-perde-em-casa-na-primeira-mao-dos-16-avos-da-taca-cev-de-voleibol_d1784401",
-      "img": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&amp;q=50&amp;auto=format",
-      "score": 0.7
-    },
-    {
-      "id": "16d4414d",
-      "cat": "cultura",
-      "title": "Portugal soma nova derrota na Taça do Mundo de pólo aquático",
-      "summary": "Portugal somou a segunda derrota no Grupo A da Divisão 2 da Taça do Mundo de pólo aquático feminino, que decorre em Coimbra até quarta-feira, falhando assim a passagem aos quartos de final.",
-      "source": "RTP",
-      "date": "Wed, 09 Dec 2026 22:09:55 +0000",
-      "url": "https://www.rtp.pt/noticias/outras-modalidades/portugal-soma-nova-derrota-na-taca-do-mundo-de-polo-aquatico_d1784399",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/49/497782db8cbba64405d18e7867a43c10.jpg?w=350&amp;q=50&amp;auto=format",
-      "score": 0.7
-    },
-    {
-      "id": "f8b9b798",
-      "cat": "desporto",
-      "title": "Benfica impugna centralização dos direitos televisivos da Liga",
-      "summary": "O Benfica anunciou esta quarta-feira a impugnação da centralização dos direitos televisivos da Liga. Em comunicado, os encarnados revelam que propuseram esta quarta feira &#8220;uma ação contra a Liga Portuguesa de Futebol Profissional&#8221; porque estão contra a chave de repartição das receitas au",
-      "source": "ECO",
-      "date": "Wed, 09 Dec 2026 22:21:01 +0000",
-      "url": "https://eco.sapo.pt/2026/12/09/benfica-impugna-centralizacao-dos-direitos-televisivos-da-liga/",
-      "img": "https://eco.imgix.net/uploads/2026/10/cropped-15545244.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "2a46c601",
-      "cat": "tecnologia",
-      "title": "CFP alerta que transição climática pode agravar saldo orçamental",
-      "summary": "A transição climática pode traduzir-se num agravamento do saldo orçamental superior a quatro pontos percentuais (p.p.) do PIB em 25 anos, devido, sobretudo, à erosão da receita fiscal, segundo um estudo, divulgado pelo Conselho das Finanças Públicas (CFP). O estudo, da autoria de João Leal, Luís Fol",
-      "source": "ECO",
-      "date": "Wed, 09 Dec 2026 21:51:16 +0000",
-      "url": "https://eco.sapo.pt/2026/12/09/cfp-alerta-que-transicao-climatica-pode-agravar-saldo-orcamental/",
-      "img": "https://eco.imgix.net/uploads/2026/11/cropped-av-liberdade20.jpg",
+      "date": "Thu, 10 Dec 2026 22:02:20 +0000",
+      "url": "https://www.rtp.pt/noticias/liga-europa-conferencia/sporting-de-braga-congela-na-noruega-e-fica-mais-longe-do-apuramento-direto_d1784700",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/61/61abb4e2c5ef329c2867a0477f79a158.jpg?w=350&amp;q=50&amp;auto=format",
       "score": 0.7
     }
   ]
