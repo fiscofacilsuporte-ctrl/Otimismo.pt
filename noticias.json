@@ -1,27 +1,16 @@
 {
-  "last_update": "14/12/2026 13:39 UTC",
+  "last_update": "15/12/2026 13:48 UTC",
   "total": 30,
   "news": [
     {
-      "id": "76da62a0",
-      "cat": "saude",
-      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-      "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
-      "source": "ScienceDaily",
-      "date": "Sat, 12 Dec 2026 21:00:44 EST",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-      "img": "https://www.sciencedaily.com/images/1920/tobacco-plants-leaves-sunshine.webp",
-      "score": 0.85
-    },
-    {
-      "id": "3ae94754",
-      "cat": "tecnologia",
-      "title": "Macron alerta para grandes divisões entre potências do G20",
-      "summary": "Macron defendeu a necessidade de promover um crescimento global \"sustentado, equitativo e sustentável\" e apelou à restauração de regras de comércio justo para corrigir os desequilíbrios entre países.",
-      "source": "Observador",
-      "date": "Mon, 14 Dec 2026 12:29:37 +0000",
-      "url": "https://observador.pt/2026/12/14/macron-alerta-para-grandes-divisoes-entre-potencias-do-g20/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:99/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/14113415/48267858.jpg",
+      "id": "ddc2d28a",
+      "cat": "economia",
+      "title": "Crescimento da economia portuguesa cai para metade na próxima década. País perde 340 mil pessoas em idade ativa",
+      "summary": "A economia portuguesa deverá perder metade do ritmo de crescimento na próxima década, à medida que o envelhecimento da população reduz a disponibilidade de trabalhadores e esgota a capacidade de criação de emprego. O Conselho das Finanças Públicas (CFP) antecipa que o Produto Interno Bruto (PIB) pas",
+      "source": "ECO",
+      "date": "Tue, 15 Dec 2026 13:02:42 +0000",
+      "url": "https://eco.sapo.pt/2026/12/15/crescimento-da-economia-portuguesa-cai-para-metade-na-proxima-decada-pais-perde-340-mil-pessoas-em-idade-ativa/",
+      "img": "https://eco.imgix.net/uploads/2025/10/cropped-pessoasnarua.jpg",
       "score": 0.79
     },
     {
@@ -36,36 +25,36 @@
       "score": 0.79
     },
     {
-      "id": "7d0f7963",
+      "id": "e06a26ec",
       "cat": "tecnologia",
-      "title": "Bull & Bear: O ciclo ainda tem pernas",
-      "summary": "O crescimento dos lucros permanece robusto, a inflação deverá moderar e o investimento em inteligência artificial continua a alimentar receitas e produtividade.",
+      "title": "EUA e Índia fecham acordo para duplicar trocas comerciais",
+      "summary": "EUA e Índia assinam acordo de 500 mil milhões de dólares, após meses de negociações, anunciado por Trump e primeiro-ministro indiano Modi, à margem do G20, e prevê cortes nas tarifas aduaneiras.",
+      "source": "Observador",
+      "date": "Tue, 15 Dec 2026 12:20:29 +0000",
+      "url": "https://observador.pt/2026/12/15/eua-e-india-fecham-acordo-para-duplicar-trocas-comerciais-ate-2030/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1123:nowe:0:125/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/15091354/47301074.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "577aa4a8",
+      "cat": "tecnologia",
+      "title": "\"Mais um trimestre forte\" leva Barclays a subir preço-alvo da Sonae",
+      "summary": "O crescimento das vendas resiliente e a melhoria das margens do grupo levaram o banco britânico a rever em alta as expectativas de desempenho da Sonae em bolsa. O Barclays está mais otimista em relação à retalhista portuguesa do que face aos pares europeus.",
       "source": "Jornal de Negócios",
-      "date": "Mon, 14 Dec 2026 12:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/bull-bear-o-ciclo-ainda-tem-pernas",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-05/img_394x514uu2026-05-29-10-35-02-524488.png",
+      "date": "Tue, 15 Dec 2026 12:04:14 Z",
+      "url": "https://www.jornaldenegocios.pt/mercados/bolsa/research/detalhe/mais-um-trimestre-forte-leva-barclays-a-subir-preco-alvo-da-sonae",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-15-10-59-52-534639.jpg",
       "score": 0.76
     },
     {
-      "id": "46e550d2",
+      "id": "b6e5b109",
       "cat": "tecnologia",
-      "title": "Hugo Calderano faz história ao vencer final do circuito mundial de ténis de mesa",
-      "summary": "O brasileiro Hugo Calderano fez história no domingo, ao tornar-se o primeiro jogador não asiático a conquistar as finais do circuito mundial de ténis de mesa, disputadas em Hong Kong.",
-      "source": "RTP",
-      "date": "Mon, 14 Dec 2026 10:03:26 +0000",
-      "url": "https://www.rtp.pt/noticias/outras-modalidades/hugo-calderano-faz-historia-ao-vencer-final-do-circuito-mundial-de-tenis-de-mesa_d1785338",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/72/72fca26565ff280ffc2ca04a1d18e113.jpg?w=350&amp;q=50&amp;auto=format",
-      "score": 0.76
-    },
-    {
-      "id": "23ce9dcc",
-      "cat": "tecnologia",
-      "title": "A mediação de seguros está a crescer ou apenas a faturar mais?",
-      "summary": "A mediação de seguros está a crescer ou apenas a faturar mais? Um mediador de seguros pode crescer 10% num ano sem conquistar um único cliente. Pode, inclusivamente, crescer enquanto perde clientes. O problema começa quando confundimos crescimento da faturação com crescimento do negócio. À medida qu",
+      "title": "Acordo parlamentar sobre ‘made in Europe’ não responde a preocupações do setor",
+      "summary": "A Associação Europeia de Fabricantes de Automóveis (ACEA) considera que o acordo aprovado pelo Parlamento Europeu sobre a lei que privilegia a indústria europeia em concursos públicos e auxílios estatais não responde às preocupações do setor. Em comunicado, a diretora-geral da associação, Sigrid de ",
       "source": "ECO",
-      "date": "Mon, 14 Dec 2026 12:30:10 +0000",
-      "url": "https://eco.sapo.pt/opiniao/a-mediacao-de-seguros-esta-a-crescer-ou-apenas-a-faturar-mais/",
-      "img": "https://ecoonline.s3.amazonaws.com/uploads/2025/01/jose-rodrigues_opiniao.png",
+      "date": "Tue, 15 Dec 2026 13:01:38 +0000",
+      "url": "https://eco.sapo.pt/2026/12/15/acordo-parlamentar-sobre-made-in-europe-nao-responde-a-preocupacoes-do-setor/",
+      "img": "https://eco.imgix.net/uploads/2026/09/cropped-stellantis05.jpg",
       "score": 0.76
     },
     {
@@ -80,6 +69,17 @@
       "score": 0.76
     },
     {
+      "id": "0850dc48",
+      "cat": "ciencia",
+      "title": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
+      "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+      "source": "BBC News",
+      "date": "Tue, 15 Dec 2026 11:02:07 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
+      "score": 0.76
+    },
+    {
       "id": "05bea22d",
       "cat": "ciencia",
       "title": "Rare species of spider found in Wales for the first time",
@@ -88,6 +88,17 @@
       "date": "Sun, 13 Dec 2026 12:50:20 GMT",
       "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2bd/live/cba98f40-f572-11f1-9d6e-911d62292df9.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "c6a02304",
+      "cat": "ciencia",
+      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of A",
+      "source": "ScienceDaily",
+      "date": "Tue, 15 Dec 2026 05:38:55 EST",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+      "img": "https://www.sciencedaily.com/images/1920/alzheimers-vs-healthy-brain-hemisphere.webp",
       "score": 0.76
     },
     {
@@ -135,80 +146,58 @@
       "score": 0.76
     },
     {
-      "id": "ac99c3ed",
-      "cat": "tecnologia",
-      "title": "Novo livro de Astérix previsto para Outubro de 2027 após edição recorde em Portugal",
-      "summary": "Astérix na Lusitânia , o mais recente tomo, foi o livro mais vendido de sempre da saga em Portugal – 170 mil cópias. Fabcaro e Didier Conrad voltam a assinar próximas aventuras dos gauleses.",
+      "id": "158991ae",
+      "cat": "cultura",
+      "title": "La Bola Negra lidera nomeações aos prémios Goya, onde figura um filme português",
+      "summary": "Porque hoje é sábado , de Alice Eça Guimarães concorre na categoria de Melhor Curta-metragem de Animação. Os prémios da Academia de Cinema de Espanha serão entregues a 6 de Fevereiro.",
       "source": "Público",
-      "date": "Mon, 14 Dec 2026 12:06:10 GMT",
-      "url": "https://www.publico.pt/2026/12/14/culturaipsilon/noticia/novo-livro-asterix-previsto-outubro-2027-apos-edicao-recorde-portugal-2198221",
+      "date": "Tue, 15 Dec 2026 12:41:32 GMT",
+      "url": "https://www.publico.pt/2026/12/15/culturaipsilon/noticia/bola-negra-lidera-nomeacoes-premios-goya-onde-figura-filme-portugues-2198352",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "1c546a2f",
-      "cat": "tecnologia",
-      "title": "Até os serviços da AR tiveram dúvidas sobre fim do IRS de 10% nas rendas, mas PSD rejeitou clarificação",
-      "summary": "Regra que acaba com benefício fiscal está ligada à criação da polémica lista de produtos de IVA zero. Serviços sugeriram correcção, o que agradou a Livre e PS, mas PSD não permitiu. Dúvidas mantêm-se.",
-      "source": "Público",
-      "date": "Mon, 14 Dec 2026 12:02:00 GMT",
-      "url": "https://www.publico.pt/2026/12/14/politica/noticia/ate-servicos-ar-duvidas-fim-irs-10-rendas-psd-rejeitou-clarificacao-2198181",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "7268e514",
-      "cat": "tecnologia",
-      "title": "Frédéric Vasseur demite-se da equipa de Fórmula 1 da Ferrari",
-      "summary": "A italiana Ferrari não conquista qualquer título na Fórmula 1 desde o Mundial de Construtores em 2008.",
-      "source": "Público",
-      "date": "Mon, 14 Dec 2026 11:54:18 GMT",
-      "url": "https://www.publico.pt/2026/12/14/desporto/noticia/frederic-vasseur-demitese-equipa-formula-1-ferrari-2198218",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "51ce5be7",
-      "cat": "tecnologia",
-      "title": "Frédéric Vasseur demite-se da equipa de Fórmula 1 da Ferrari",
-      "summary": "Frédéric Vasseur demite-se do comando da Ferrari, cargo que ocupava há 4 anos, anunciou a escuderia italiana, que será liderada pelo diretor-geral Benedetto Vigna até nomeação de novo sucessor.",
+      "id": "57bc1b19",
+      "cat": "geral",
+      "title": "Governo tem de cumprir OE, diz Jorge Miranda",
+      "summary": "Constitucionalista diz que o Governo tem de cumprir o OE27 e não pode recorrer ao Tribunal Constitucional. Aprovado no Parlamento, cabe agora a Seguro suscitar ou não um problemas de fiscalização.",
       "source": "Observador",
-      "date": "Mon, 14 Dec 2026 12:29:03 +0000",
-      "url": "https://observador.pt/2026/12/14/frederic-vasseur-demite-se-da-equipa-de-formula-1-da-ferrari/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:4/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/14110529/48236613.jpg",
+      "date": "Tue, 15 Dec 2026 12:33:10 +0000",
+      "url": "https://observador.pt/2026/12/15/governo-tem-de-cumprir-o-orcamento-do-estado-e-cabe-ao-presidente-da-republica-decidir-sobre-apreciacao-diz-jorge-miranda/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:48/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/10/30050222/48024530.jpg",
       "score": 0.73
     },
     {
-      "id": "36d1a8ee",
+      "id": "98eba92c",
       "cat": "tecnologia",
-      "title": "MP acusa procurador que baleou assaltante em Valença",
-      "summary": "O caso remonta a 14 de novembro de 2024, em Valença do Minho. O magistrado disparou durante um assalto que decorria junto a uma ourivesaria, atingindo um dos cinco assaltantes no abdómen.",
+      "title": "Descobertas galáxias que deixaram de formar estrelas",
+      "summary": "Galáxias da \"Teia de Aranha\", estrutura com mais de cem galáxias, já formavam poucas estrelas nas fases iniciais do universo primitivo, enquanto outras mantinham uma intensa atividade estelar.",
       "source": "Observador",
-      "date": "Mon, 14 Dec 2026 12:26:21 +0000",
-      "url": "https://observador.pt/2026/12/14/ministerio-publico-acusa-procurador-que-baleou-assaltante-em-valenca-de-ofensa-a-integridade-fisica/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1600:899:nowe:0:84/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/10/13175111/tribunal-da-relacao-de-guimaraes.jpg",
+      "date": "Tue, 15 Dec 2026 12:15:13 +0000",
+      "url": "https://observador.pt/2026/12/15/descobertas-galaxias-que-deixaram-de-formar-estrelas-no-universo-primitivo/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1280:719:nowe:0:16/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/15102107/teia-de-aranha-galaxia.jpg",
       "score": 0.73
     },
     {
-      "id": "019c1337",
+      "id": "0034e240",
       "cat": "tecnologia",
-      "title": "IMF – Inflação dos EUA abrandou em novembro",
-      "summary": "Inflação dos EUA abrandou em novembro; Economia do Reino Unido estagnou em outubro; Petróleo em mínimos de agosto; Ouro recuou para mínimos de uma semana",
+      "title": "Tesla recebe aprovação da UE para expandir sistema de condução assistida no bloco",
+      "summary": "A tecnologia é uma importante fonte de receitas para o negócio da empresa e Musk já tinha dito que a Tesla estava a trabalhar \"intensamente\" para obter aprovação em mais mercados.",
       "source": "Jornal de Negócios",
-      "date": "Mon, 14 Dec 2026 13:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/mercados/analise-tecnica/detalhe/imf-inflacao-dos-eua-abrandou-em-novembro",
-      "img": "https://cdn.jornaldenegocios.pt/images/2018-02/img_100x100uu2018-02-19-09-52-00-326372.jpg",
+      "date": "Tue, 15 Dec 2026 12:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/tesla-recebe-luz-verde-da-ue-para-expandir-sistema-de-conducao-assistida-no-bloco",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-15-12-09-03-534641.jpg",
       "score": 0.73
     },
     {
-      "id": "7a676ec4",
+      "id": "1180aae6",
       "cat": "tecnologia",
-      "title": "Acordos comerciais, uma ausência de peso e muitas reuniões de alto nível. G20 já mexe em Miami",
-      "summary": "Líderes das maiores economias do mundo vão estar reunidos na cidade norte-americana nos próximos dois dias. Principais conclusões só deverão ser conhecidas esta terça-feira, mas o xadrez comercial e geopolítico já está em movimento.",
+      "title": "Produção industrial recua em outubro na Zona Euro e aumenta na UE",
+      "summary": "Em Portugal, a produção industrial recuou 2,7% na variação homóloga e avançou 1,2% na comparação com setembro.",
       "source": "Jornal de Negócios",
-      "date": "Mon, 14 Dec 2026 12:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/acordos-comerciais-uma-ausencia-de-peso-e-muitas-reunioes-de-alto-nivel-g20-ja-mexe-em-miami",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-14-11-38-58-534561.jpg",
+      "date": "Tue, 15 Dec 2026 11:27:38 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/producao-industrial-recua-em-outubro-na-zona-euro-e-aumenta-na-ue",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-10/img_100x100uu2026-10-20-13-26-22-531455.jpg",
       "score": 0.73
     },
     {
@@ -223,47 +212,25 @@
       "score": 0.73
     },
     {
-      "id": "ed47b947",
+      "id": "2c1a2a9b",
       "cat": "tecnologia",
-      "title": "FC Porto-Estrela da Amadora. Farioli contestou critério da arbitragem",
-      "summary": "Vitória sofrida do FC Porto sobre o Estrela da Amadora por 3-2, decidida já na reta final.",
+      "title": "Taça de Portugal. Filipe Mesquita garante Vianense motivado para “fazer história”",
+      "summary": "O treinador do Vianense, Filipe Mesquita, assumiu hoje a ambição de fazer história no clube centenário, procurando alcançar pela primeira vez os quartos de final da Taça de Portugal de futebol, na receção de quarta-feira ao Mafra.",
       "source": "RTP",
-      "date": "Mon, 14 Dec 2026 09:14:47 +0000",
-      "url": "https://www.rtp.pt/noticias/desporto/fc-porto-estrela-da-amadora-farioli-contestou-criterio-da-arbitragem_v1785329",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/c0/c0fcfae92ebb80b0de4fb7e0e8538fb9.jpg?w=350&amp;q=50&amp;auto=format",
+      "date": "Tue, 15 Dec 2026 10:11:29 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-nacional/taca-de-portugal-filipe-mesquita-garante-vianense-motivado-para-fazer-historia_d1785571",
+      "img": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&amp;q=50&amp;auto=format",
       "score": 0.73
     },
     {
-      "id": "69ab3515",
-      "cat": "tecnologia",
-      "title": "Marselha ganha em Lyon e reforça segundo lugar em França",
-      "summary": "O Marselha manteve o hoje o segundo lugar na Liga francesa de futebol, depois de uma excelente vitória por 2-1 no terreno do Lyon, partida em que estava em jogo a vice-liderança do campeonato.",
-      "source": "RTP",
-      "date": "Sun, 13 Dec 2026 22:34:32 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/marselha-ganha-em-lyon-e-reforca-segundo-lugar-em-franca_d1785267",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/8a/8a42ae159ab39bfb8509672a2a0c3210.JPG?w=350&amp;q=50&amp;auto=format",
-      "score": 0.73
-    },
-    {
-      "id": "52bcd5d2",
-      "cat": "tecnologia",
-      "title": "Startup portuguesa ZeroPact capta financiamento liderado pela Caixa Capital",
-      "summary": "A startup portuguesa ZeroPact, que se dedica a utilizar inteligência artificial (IA) para medir a pegada de carbono das empresas, recebeu um investimento de 600 mil euros liderado pela Caixa Capital, a sociedade de capital de risco do grupo Caixa Geral de Depósitos. A empresa de tecnologia para sust",
+      "id": "ebd59e8a",
+      "cat": "cultura",
+      "title": "ACT afasta “incumprimento” nos 632 despedimentos na fábrica da Ecco em Santa Maria da Feira",
+      "summary": "A Direção-Geral do Emprego e das Relações de Trabalho (DGERT) “não [verificou], até ao momento, qualquer irregularidade procedimental” na cessação de todos os contratos de trabalho, num total de 632 trabalhadores, por parte da multinacional dinamarquesa Ecco, que decidiu encerrar total e definitivam",
       "source": "ECO",
-      "date": "Mon, 14 Dec 2026 12:59:56 +0000",
-      "url": "https://eco.sapo.pt/2026/12/14/startup-portuguesa-zeropact-capta-financiamento-liderado-pela-caixa-capital/",
-      "img": "https://eco.imgix.net/uploads/2025/07/cropped-doc-20230310-40437431-3ra_7753.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "4771a107",
-      "cat": "tecnologia",
-      "title": "Emissão de Obrigações do Tesouro cai 12,1% em 2027 para 22,5 mil milhões de euros",
-      "summary": "O Estado vai precisar de 16,7 mil milhões de euros em termos líquidos para se financiar em 2027, mais 25,6% do que os 13,3 mil milhões estimados para este ano. Contudo, prepara-se para emitir no próximo ano menos 3,1 mil milhões de euros (12,5%) em Obrigações do Tesouro. Os números estão no Programa",
-      "source": "ECO",
-      "date": "Mon, 14 Dec 2026 12:42:52 +0000",
-      "url": "https://eco.sapo.pt/2026/12/14/emissao-de-obrigacoes-do-tesouro-cai-121-em-2027-para-225-mil-milhoes-de-euros/",
-      "img": "https://eco.imgix.net/uploads/2025/09/cropped-img-20250911-wa0010-2.jpg",
+      "date": "Tue, 15 Dec 2026 13:12:12 +0000",
+      "url": "https://eco.sapo.pt/2026/12/15/autoridade-para-condicoes-do-trabalho-afasta-incumprimento-nos-632-despedimentos-na-ecco/",
+      "img": "https://eco.imgix.net/uploads/2026/12/cropped-doc202612024822793820261201es05.jpg",
       "score": 0.73
     },
     {
@@ -278,25 +245,14 @@
       "score": 0.73
     },
     {
-      "id": "e4cfcfdc",
-      "cat": "ciencia",
-      "title": "Rare bats get £260,000 home renovation to protect species",
-      "summary": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+      "id": "e489516a",
+      "cat": "tecnologia",
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
       "source": "BBC News",
-      "date": "Sat, 12 Dec 2026 07:12:44 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6955/live/b624a880-f49b-11f1-8195-9b194497d3ab.png",
-      "score": 0.73
-    },
-    {
-      "id": "1efde6bf",
-      "cat": "ambiente",
-      "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
-      "summary": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
-      "source": "BBC News",
-      "date": "Thu, 10 Dec 2026 11:22:42 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d2f/live/6a0eb340-f4f1-11f1-a11e-7d1d67700488.jpg",
+      "date": "Tue, 15 Dec 2026 04:14:31 GMT",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg",
       "score": 0.73
     },
     {
@@ -309,6 +265,28 @@
       "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
       "img": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_0369-2-scaled.jpg",
       "score": 0.73
+    },
+    {
+      "id": "bfedc128",
+      "cat": "tecnologia",
+      "title": "A estabilidade não tem passaporte",
+      "summary": "O regulamento da Lei da Nacionalidade foi promulgado sem que se saiba quanto vale, em euros, a “capacidade para assegurar a subsistência”. A Constituição tem uma palavra a dizer sobre isso. Opinião de Catarina Zuccaro",
+      "source": "Público",
+      "date": "Tue, 15 Dec 2026 13:26:25 GMT",
+      "url": "https://www.publico.pt/2026/12/15/publico-brasil/opiniao/estabilidade-nao-passaporte-2198369",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "35003918",
+      "cat": "geral",
+      "title": "Engwe E26 3.0 Pro em teste: um SUV de duas rodas que não teme subidas",
+      "summary": "Com forte binário, suspensão integral e ligação 4G, esta bicicleta eléctrica de enfrenta subidas e maus caminhos com uma facilidade surpreendente.",
+      "source": "Público",
+      "date": "Tue, 15 Dec 2026 13:22:47 GMT",
+      "url": "https://www.publico.pt/2026/12/15/enter/noticia/engwe-e26-30-pro-teste-suv-duas-rodas-nao-teme-subidas-2198349",
+      "img": null,
+      "score": 0.7
     },
     {
       "id": "c8ced442",
@@ -330,6 +308,28 @@
       "date": "Tue, 09 Jan 2024 07:30:00 Z",
       "url": "https://www.tsf.pt/portugal/cultura/dancar-com-voz-os-sons-do-corpo-17627520.html",
       "img": "https://static.globalnoticias.pt/tsf/image.jpg?brand=TSF&type=generate&guid=c60ff793-efb2-4627-b086-918048a763aa&w=600&h=232&t=20240201072011",
+      "score": 0.7
+    },
+    {
+      "id": "e02eba65",
+      "cat": "tecnologia",
+      "title": "Giovanni van Bronckhorst deixa o comando técnico do Feyenoord",
+      "summary": "O treinador Giovanni van Bronckhorst abandonou o comando técnico do Feyenoord com efeitos imediatos, na sequência da série de maus resultados da equipa nos últimos meses, anunciou hoje o clube da Liga neerlandesa de futebol.",
+      "source": "RTP",
+      "date": "Tue, 15 Dec 2026 13:45:53 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/giovanni-van-bronckhorst-deixa-o-comando-tecnico-do-feyenoord_d1785630",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/64/649c2978bd69dc382e63d5c0feef67d6.jpg?w=350&amp;q=50&amp;auto=format",
+      "score": 0.7
+    },
+    {
+      "id": "ab7b7b97",
+      "cat": "tecnologia",
+      "title": "Presidente da Liga recusa assinar contrato de centralização que seja lesivo para os clubes",
+      "summary": "O presidente da Liga Portuguesa de Futebol Profissional (LPFP), Reinaldo Teixeira, garantiu hoje que se recusa a assinar qualquer contrato de centralização dos direitos audiovisuais que seja lesivo para o futebol profissional, manifestando confiança na valorização das competições.",
+      "source": "RTP",
+      "date": "Tue, 15 Dec 2026 13:42:21 +0000",
+      "url": "https://www.rtp.pt/noticias/1a-liga/presidente-da-liga-recusa-assinar-contrato-de-centralizacao-que-seja-lesivo-para-os-clubes_d1785629",
+      "img": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&amp;q=50&amp;auto=format",
       "score": 0.7
     }
   ]
