@@ -1,5 +1,5 @@
 {
-  "last_update": "17/12/2026 21:57 UTC",
+  "last_update": "18/12/2026 04:56 UTC",
   "total": 30,
   "news": [
     {
@@ -23,6 +23,17 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
       "img": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
       "score": 0.79
+    },
+    {
+      "id": "cd19c988",
+      "cat": "ciencia",
+      "title": "Alta velocidade Porto-Vigo exige 5,7 mil milhões de investimento",
+      "summary": "De acordo com os estudos de impacto ambiental dos dois lotes da futura linha, a construção do troço entre o Porto e Braga vai implicar um investimento de 2,2 mil milhões de euros, enquanto o que ligará Braga a Valença chega aos 3,5 mil milhões.",
+      "source": "Jornal de Negócios",
+      "date": "Thu, 17 Dec 2026 23:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/transportes/detalhe/alta-velocidade-porto-vigo-exige-5-7-mil-milhoes-de-investimento",
+      "img": "https://cdn.jornaldenegocios.pt/images/2024-07/img_100x100uu2024-07-03-21-20-39-480547.jpg",
+      "score": 0.76
     },
     {
       "id": "fcfb397d",
@@ -55,17 +66,6 @@
       "date": "Wed, 16 Dec 2026 16:45:38 GMT",
       "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "0850dc48",
-      "cat": "ciencia",
-      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-      "summary": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
-      "source": "BBC News",
-      "date": "Tue, 15 Dec 2026 14:10:23 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2692/live/b4c2c6e0-f872-11f1-8195-9b194497d3ab.jpg",
       "score": 0.76
     },
     {
@@ -124,47 +124,36 @@
       "score": 0.76
     },
     {
-      "id": "d88dc519",
+      "id": "7b788d84",
       "cat": "tecnologia",
-      "title": "Ventura é o pastor do rebanho Chega e a tacada de Montenegro à oposição",
-      "summary": "Na semana em que ficaram expostas as fragilidades dos mecanismos de democracia interna no Chega, o primeiro-ministro deixou críticas subliminares ao PS e ao Chega.",
+      "title": "São dores de crescimento, Senhor!",
+      "summary": "Os partidos populistas dizem representar a voz do povo, mas Ventura veio defender que os mandatos dos deputados são dos partidos. Não há nenhuma incoerência, apenas um trajecto de ambição política. Opinião de Pedro Pedrosa Santos",
       "source": "Público",
-      "date": "Thu, 17 Dec 2026 19:52:00 GMT",
-      "url": "https://www.publico.pt/2026/12/17/politica/podcast/ventura-pastor-rebanho-chega-tacada-montenegro-oposicao-2198681",
+      "date": "Fri, 18 Dec 2026 00:20:00 GMT",
+      "url": "https://www.publico.pt/2026/12/18/opiniao/opiniao/sao-dores-crescimento-senhor-2198668",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "c68fc852",
+      "id": "463cf2d8",
       "cat": "tecnologia",
-      "title": "Referendo sobre trotinetes aprovado na AML",
-      "summary": "Mesmo após o ACP ter retirado a sua iniciativa popular, com mais de 20 mil assinaturas, a Assembleia Municipal de Lisboa decidiu avançar com o referendo \"Trotinetes, Sim ou Não?\"",
+      "title": "Judite de Sousa, a jornalista que teve “coragem de mudar”",
+      "summary": "Aos 66 anos, morreu um dos rostos centrais da televisão portuguesa. Entre o rigor da antena, a escrita e um luto sem cura, fez do trabalho a sua principal tábua de salvação.",
       "source": "Observador",
-      "date": "Thu, 17 Dec 2026 21:16:07 +0000",
-      "url": "https://observador.pt/2026/12/17/assembleia-municipal-de-lisboa-aprova-referendo-sobre-trotinetes-partilhadas/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3535:1987:nowe:561:356/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/03/17011500/arquivo-2923-scaled.jpg",
+      "date": "Fri, 18 Dec 2026 00:27:14 +0000",
+      "url": "https://observador.pt/especiais/judite-sousa-1960-2026-a-jornalista-que-nunca-quis-ser-apenas-uma-pivo-de-informacao/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2299:nowe:0:75/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/17152407/planeta-juditedesousa-33-scaled.jpg",
       "score": 0.73
     },
     {
-      "id": "973ad62e",
+      "id": "6f344f45",
       "cat": "tecnologia",
-      "title": "Leitão acredita que será candidata da IL a primeira-ministra",
-      "summary": "A cerca de mês e meio da convenção da IL, a líder do partido mostra-se confiante na vitória. Ricardo Arroja, Tiago Romão e Margarida Pouseiro também estão na corrida.",
-      "source": "Observador",
-      "date": "Thu, 17 Dec 2026 21:00:54 +0000",
-      "url": "https://observador.pt/2026/12/17/il-mariana-leitao-confiante-de-que-sera-candidata-a-primeira-ministra-nas-proximas-legislativas/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/11/24195745/48185965.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "52321fe3",
-      "cat": "tecnologia",
-      "title": "Gastos militares da Rússia ultrapassam o previsto em 54%",
-      "summary": "De acordo com o Moscow Times, a despesa militar em 2026 atinge cerca de 18,6 biliões de rublos, bem acima dos 12,1 biliões inicialmente previstos no orçamento e perto de 8% do PIB.",
-      "source": "Observador",
-      "date": "Thu, 17 Dec 2026 20:18:54 +0000",
-      "url": "https://observador.pt/programas/a-guerra-traduzida/gastos-militares-da-russia-ultrapassam-o-previsto-em-54/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2022/11/22134112/770-podcast-a-guerra-traduzida.jpg",
+      "title": "Distribuição de produtos alimentares acorda aumentos salariais médios acima do referencial de 4,5%",
+      "summary": "Acordo entre ADIPA e SITESE prevê atualização salarial média de 4,86% no setor grossista e de 4,52% no retalhista, acima do referencial de 4,5% estabelecido em sede de Concertação Social para 2027.",
+      "source": "Jornal de Negócios",
+      "date": "Thu, 17 Dec 2026 22:45:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/comercio/detalhe/distribuicao-de-produtos-alimentares-acorda-aumentos-salariais-medios-acima-do-referencial-de-4-5",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-17-09-20-17-534752.jpg",
       "score": 0.73
     },
     {
@@ -176,28 +165,6 @@
       "date": "Thu, 17 Dec 2026 21:12:00 Z",
       "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-em-euforia-com-apetite-renovado-por-tecnologicas-nvidia-sobe-12",
       "img": "https://cdn.jornaldenegocios.pt/images/2024-12/img_100x100uu2024-12-05-15-46-13-491527.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "af2d2823",
-      "cat": "economia",
-      "title": "Crescimento da Zona Euro pode estar perto do potencial, admite Lagarde",
-      "summary": "Banco Central Europeu apresentou novas estimativas para o crescimento do PIB da Zona Euro, que deverão crescer 1,1% este ano e 1,4% nos próximos, até 2029. Lagarde admite que a economia possa estar a crescer perto do seu ritmo máximo.",
-      "source": "Jornal de Negócios",
-      "date": "Thu, 17 Dec 2026 20:38:00 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/crescimento-da-zona-euro-pode-estar-perto-do-potencial-admite-lagarde",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-17-18-47-17-534831.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "b88de97e",
-      "cat": "tecnologia",
-      "title": "BCE vê inflação mais alta durante mais tempo e sinais de contágio aos salários",
-      "summary": "Energia mais cara por mais tempo leva o BCE a prever inflação na meta só em 2029. Lagarde admite primeiros efeitos nos salários, a confirmar no arranque do ano.",
-      "source": "Jornal de Negócios",
-      "date": "Thu, 17 Dec 2026 19:13:00 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/bce-ve-inflacao-mais-alta-durante-mais-tempo-e-sinais-de-contagio-aos-salarios",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-17-20-14-02-534832.jpg",
       "score": 0.73
     },
     {
@@ -278,25 +245,58 @@
       "score": 0.73
     },
     {
-      "id": "f6f42a82",
+      "id": "469b5276",
       "cat": "tecnologia",
-      "title": "Com críticas à “inacção” do Governo, Mariana Leitão lamenta “mais um ano perdido”",
-      "summary": "Sem querer falar sobre a convenção, em que verá a sua liderança contestada, a presidente dos liberais acabou por se mostrar confiante na reeleição. O executivo tem “ficado aquém”, disse.",
+      "title": "2026 will be UK's hottest year on record",
+      "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+      "source": "BBC News",
+      "date": "Thu, 17 Dec 2026 07:12:25 GMT",
+      "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e65/live/9e08bcf0-f987-11f1-857b-116d6e26972c.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "c7dbe357",
+      "cat": "cultura",
+      "title": "O saco de gatos do Chega deixa Ventura em maus lençóis?",
+      "summary": "Bruno Neves acusou a deputada do Chega Cristina Rodrigues de promover no partido de Ventura um “viés ideológico da extrema-esquerda radical e animalista”.",
       "source": "Público",
-      "date": "Thu, 17 Dec 2026 20:52:10 GMT",
-      "url": "https://www.publico.pt/2026/12/17/politica/noticia/criticas-inaccao-governo-mariana-leitao-lamenta-ano-perdido-2198723",
+      "date": "Fri, 18 Dec 2026 01:08:32 GMT",
+      "url": "https://www.publico.pt/2026/12/18/politica/podcast/saco-gatos-chega-deixa-ventura-maus-lencois-2198755",
       "img": null,
       "score": 0.7
     },
     {
-      "id": "1365ab68",
+      "id": "5bf9ab4e",
       "cat": "tecnologia",
-      "title": "Tomar o pequeno-almoço num hotel de luxo sem pernoitar? É no Morning Club",
-      "summary": "A nova plataforma portuguesa dá a provar à mesa matutina o serviço de dezenas de hotéis seleccionados. Para saborear, namorar, negociar e muito mais (até oferecer).",
+      "title": "PSU ao virar da esquina: tudo o que não sabemos",
+      "summary": "A reforma da proteção social seria uma oportunidade para corrigir as insuficiências do RSI. Ao invés, vamos alterar uma política pública com mais de duas décadas sem termos avaliado os resultados. Opinião de Susana Peralta",
       "source": "Público",
-      "date": "Thu, 17 Dec 2026 20:45:00 GMT",
-      "url": "https://www.publico.pt/2026/12/17/fugas/noticia/tomar-pequenoalmoco-hotel-luxo-pernoitar-morning-club-2198527",
+      "date": "Fri, 18 Dec 2026 00:30:00 GMT",
+      "url": "https://www.publico.pt/2026/12/18/opiniao/opiniao/psu-virar-esquina-nao-sabemos-2198730",
       "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "7d74ca7c",
+      "cat": "tecnologia",
+      "title": "2h. Maquinistas da CP em greve total esta sexta-feira",
+      "summary": "Decretados serviços mínimos de 25%, mas apenas para os comboios urbanos de Lisboa e do Porto. Ainda nesta edição, José Luís Carneiro acusa Montenegro de querer \"correr com a oposição à tacada\".",
+      "source": "Observador",
+      "date": "Fri, 18 Dec 2026 02:18:03 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2501/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "score": 0.7
+    },
+    {
+      "id": "1e822c43",
+      "cat": "tecnologia",
+      "title": "1h. Provedoria insta Parlamento a rever lei de manifestações",
+      "summary": "Instituição enviou ao presidente da Assembleia da República conjunto de observações sobre a legislação atual. Ainda neste jornal, Porto e Benfica junta-se ao Sporting nos quartos da Taça de Portugal.",
+      "source": "Observador",
+      "date": "Fri, 18 Dec 2026 01:17:40 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2477/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.7
     },
     {
@@ -322,14 +322,14 @@
       "score": 0.7
     },
     {
-      "id": "93001925",
-      "cat": "desporto",
-      "title": "Benfica - Tondela",
-      "summary": "O Benfica recebe no Estádio da Luz, em Lisboa, o Tondela, em jogo dos oitavos de final da Taça de Portugal, encontro para acompanhar com transmissão na RTP1 e com relato na RTP Antena 1.",
+      "id": "8f02764f",
+      "cat": "cultura",
+      "title": "Reviravolta na Luz. Benfica vence Tondela e avança na Taça",
+      "summary": "O Benfica deu a volta ao marcador na segunda parte e venceu o Tondela por 3-1, garantindo o apuramento para os quartos de final da Taça de Portugal, no Estádio da Luz.",
       "source": "RTP",
       "date": "Thu, 17 Dec 2026 19:02:14 +0000",
-      "url": "https://www.rtp.pt/noticias/taca-de-portugal/benfica-tondela_d1786239",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/ee/ee8d92247972db4dd88fdc035c84a27d.jpg?w=350&amp;q=50&amp;auto=format",
+      "url": "https://www.rtp.pt/noticias/taca-de-portugal/reviravolta-na-luz-benfica-vence-tondela-e-avanca-na-taca_d1786239",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/70/702e74bc501144269917b089acf0967e.JPG?w=350&amp;q=50&amp;auto=format",
       "score": 0.7
     }
   ]
