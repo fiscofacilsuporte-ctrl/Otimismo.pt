@@ -1,5 +1,5 @@
 {
-  "last_update": "19/12/2026 16:52 UTC",
+  "last_update": "19/12/2026 21:07 UTC",
   "total": 30,
   "news": [
     {
@@ -25,17 +25,6 @@
       "score": 0.79
     },
     {
-      "id": "66057147",
-      "cat": "tecnologia",
-      "title": "Taís Pina conquista bronze na categoria de -70 kg do Masters de judo de 2026",
-      "summary": "A judoca portuguesa Taís Pina conquistou hoje a medalha de bronze de -70 kg no Masters de 2026, a primeira de Portugal em Dushambé, ao vencer a espanhola Ai Tsunoda Roustant no combate pelo último lugar do pódio.",
-      "source": "RTP",
-      "date": "Sat, 19 Dec 2026 14:57:38 +0000",
-      "url": "https://www.rtp.pt/noticias/judo/tais-pina-conquista-bronze-na-categoria-de-70-kg-do-masters-de-judo-de-2026_d1786761",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/18/186ef630bf6d8903191ffbececd46310.webp?w=350&amp;q=50&amp;auto=format",
-      "score": 0.79
-    },
-    {
       "id": "166a0871",
       "cat": "tecnologia",
       "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
@@ -45,6 +34,39 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
       "img": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
       "score": 0.79
+    },
+    {
+      "id": "f5f6181e",
+      "cat": "tecnologia",
+      "title": "Xiaomi intensifica concorrência à Apple com Pro e Pro Max e antecipa “recorde de vendas”",
+      "summary": "Depois do sucesso de vendas na China, a marca espera que os novos modelos que já chegaram a Portugal sejam dos mais vendidos. A Xiaomi colocou ainda mais inteligência artificial no Pro e Pro Max.",
+      "source": "Jornal de Negócios",
+      "date": "Sat, 19 Dec 2026 19:00:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/xiaomi-intensifica-concorrencia-a-apple-com-pro-e-pro-max-e-antecipa-recorde-de-vendas",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-18-10-25-18-534863.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "30d5c069",
+      "cat": "tecnologia",
+      "title": "Governo transfere 21 imóveis para dez municípios com investimento de 10 milhões",
+      "summary": "O Governo assinou 12 acordos com dez municípios para a transferência da gestão de 21 imóveis públicos, num investimento superior a 10 milhões de euros. Entre os edifícios abrangidos estão 29 fogos para habitação, avança o Executivo.",
+      "source": "Jornal de Negócios",
+      "date": "Sat, 19 Dec 2026 18:23:22 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/governo-transfere-21-imoveis-para-dez-municipios-com-investimento-de-10-milhoes",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-19-18-20-41-534974.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "59e1c052",
+      "cat": "tecnologia",
+      "title": "Viseu vai produzir avionetas do Texas Aircraft Group",
+      "summary": "Município beirão celebrou um acordo com o grupo presente nos EUA e Brasil, detentor da marca Inpaer. Produção no aeródromo terá colaboração do Instituto Piaget.",
+      "source": "ECO",
+      "date": "Sat, 19 Dec 2026 17:39:31 +0000",
+      "url": "https://eco.sapo.pt/2026/12/19/viseu-vai-produzir-avioneta-de-quatro-lugares-do-texas-aircraft-group/",
+      "img": "https://eco.imgix.net/uploads/2025/04/cropped-aerodromo01.jpg",
+      "score": 0.76
     },
     {
       "id": "9dc2b223",
@@ -135,25 +157,47 @@
       "score": 0.76
     },
     {
-      "id": "4d644931",
+      "id": "a34ab0e6",
       "cat": "tecnologia",
-      "title": "Aeronáutica do Texas investe 16,5 milhões em Viseu para construir aeronaves",
-      "summary": "O concelho de Viseu vai receber uma unidade de produção de aeronaves no Aeródromo Municipal Gonçalves Lobato, num investimento de 16,5 milhões de euros, que irá criar cerca de 35 postos de trabalho, anunciou a autarquia.",
-      "source": "Jornal de Negócios",
-      "date": "Sat, 19 Dec 2026 11:37:30 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/aeronautica-do-texas-investe-16-5-milhoes-em-viseu-para-construir-aeronaves",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-19-11-33-22-534970.jpg",
+      "title": "Márta Mészáros (1931-2026), a realizadora que focou os rostos para contar a História",
+      "summary": "Destaque na nova vaga do cinema de Leste dos anos 1970, autora de uma marcante trilogia onde se fundia o íntimo e o histórico, a ficção e o documental. Uma gigante do cinema europeu. Tinha 95 anos.",
+      "source": "Público",
+      "date": "Sat, 19 Dec 2026 19:49:34 GMT",
+      "url": "https://www.publico.pt/2026/12/19/culturaipsilon/noticia/marta-meszaros-19312026-realizadora-focou-rostos-contar-historia-2198934",
+      "img": null,
       "score": 0.73
     },
     {
-      "id": "8f2888f2",
-      "cat": "economia",
-      "title": "O poder económico dos brinquedos",
-      "summary": "O Natal decide o ano de quem fabrica brinquedos, num mercado mundial que vale 115 mil milhões de euros. Portugal está no radar. A Lego, que fatura mais do que a Mattel e a Hasbro juntas, escolheu Estarreja para a sua oitava fábrica: promete um investimento de cerca de mil milhões de euros e mais de ",
-      "source": "Jornal de Negócios",
-      "date": "Sat, 19 Dec 2026 11:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/weekend/detalhe/o-poder-economico-dos-brinquedos",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-18-08-59-00-534858.jpg",
+      "id": "d4feceb5",
+      "cat": "tecnologia",
+      "title": "Na NBA, Neemias Queta aprendeu a regra de três simples",
+      "summary": "No basquetebol, como na matemática, a regra de três simples ajuda a resolver muita coisa. Com os lançamentos triplos, Queta adicionou uma dimensão ao seu jogo e não está fácil pará-lo – só com lesões.",
+      "source": "Público",
+      "date": "Sat, 19 Dec 2026 17:37:37 GMT",
+      "url": "https://www.publico.pt/2026/12/19/desporto/noticia/nba-neemias-queta-aprendeu-regra-tres-simples-2198567",
+      "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "2247e32a",
+      "cat": "tecnologia",
+      "title": "Inspiração no Dalai Lama cancela estreia de \"Dune\" na China",
+      "summary": "A revelação de que um traje de Timothée Chalamet foi inspirado nas vestes do líder tibetano exilado provocou cancelamentos em cadeia. Distribuidora pede desculpa e tenta salvar lançamento.",
+      "source": "Observador",
+      "date": "Sat, 19 Dec 2026 16:47:52 +0000",
+      "url": "https://observador.pt/2026/12/19/figurinos-inspirados-no-dalai-lama-fazem-com-que-estreia-de-dune-seja-cancelada-na-china/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3321:1864:nowe:0:190/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19163542/gettyimages-2309877446.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "205a7ea1",
+      "cat": "tecnologia",
+      "title": "Quais as piores dores que um ser humano pode sentir?",
+      "summary": "Algumas das piores dores que podemos ter deixam marcas e envolvem enorme sofrimento. Umas são momentâneas, outras duram anos. Todas são sentidas de forma individual e o tratamento é personalizado.",
+      "source": "Observador",
+      "date": "Sat, 19 Dec 2026 16:17:23 +0000",
+      "url": "https://observador.pt/especiais/colica-renal-dor-de-parto-lombalgia-cefaleia-quais-as-piores-dores-que-podemos-sentir/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2121:1192:nowe:0:111/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18174826/istock-1321296879.jpg",
       "score": 0.73
     },
     {
@@ -168,25 +212,14 @@
       "score": 0.73
     },
     {
-      "id": "0ce60bf3",
+      "id": "2d06bb9e",
       "cat": "tecnologia",
-      "title": "\"Orgulho tremendo\" por exibição ante FC Porto dá confiança ao Estrela da Amadora",
-      "summary": "O treinador Pepa reforçou hoje o “orgulho tremendo” pelo desempenho do Estrela da Amadora frente ao FC Porto, esperando dar-lhe seguimento com uma vitória sobre o Marítimo, pela 15.ª jornada da I Liga portuguesa de futebol.",
-      "source": "RTP",
-      "date": "Sat, 19 Dec 2026 15:43:55 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-nacional/orgulho-tremendo-por-exibicao-ante-fc-porto-da-confianca-ao-estrela-da-amadora_d1786768",
-      "img": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&amp;q=50&amp;auto=format",
-      "score": 0.73
-    },
-    {
-      "id": "5f26576a",
-      "cat": "tecnologia",
-      "title": "Neemias Queta lesiona-se na nona vitória seguida dos Celtics na NBA",
-      "summary": "O internacional português Neemias Queta lesionou-se durante a vitória dos Boston Celtics frente aos Utah Jazz (144-129) e foi retirado de campo no terceiro período do jogo da Liga norte-americana de basquetebol (NBA).",
-      "source": "RTP",
-      "date": "Sat, 19 Dec 2026 15:01:14 +0000",
-      "url": "https://www.rtp.pt/noticias/basquetebol/neemias-queta-lesiona-se-na-nona-vitoria-seguida-dos-celtics-na-nba_d1786763",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/6c/6c6fcacb53d65c6c2af299272933705a.JPG?w=350&amp;q=50&amp;auto=format",
+      "title": "Sociedades de advogados geram mais de metade da faturação",
+      "summary": "O setor jurídico faturou 2.017 milhões de euros em 2024, mas o crescimento não se traduziu num aumento equivalente da faturação por advogado. As sociedades geram mais de metade do volume de negócios.",
+      "source": "ECO",
+      "date": "Sat, 19 Dec 2026 18:40:02 +0000",
+      "url": "https://eco.sapo.pt/2026/12/19/sociedades-de-advogados-geram-mais-de-metade-da-faturacao-da-advocacia-portuguesa/",
+      "img": "https://eco.imgix.net/uploads/2026/10/cropped-modern-office-glasses-buildings-cityscape-blue-clear-sky-washington-dc-usa.jpg",
       "score": 0.73
     },
     {
@@ -198,28 +231,6 @@
       "date": "Sat, 19 Dec 2026 16:29:22 +0000",
       "url": "https://eco.sapo.pt/2026/12/19/quem-e-o-ediclube-dono-do-readers-digest-e-o-maior-anunciante-em-portugal/",
       "img": "https://eco.imgix.net/uploads/2017/06/cropped-televisao_tv.png",
-      "score": 0.73
-    },
-    {
-      "id": "a8c06251",
-      "cat": "tecnologia",
-      "title": "Maior sindicato da PSP quer novas negociações com o Governo",
-      "summary": "“Logo no início de 2027, a ASPP solicitará formalmente ao Governo a abertura de um novo processo negocial”, indica o sindicato, que em novembro recusou um acordo com o ministério de Luís Neves.",
-      "source": "ECO",
-      "date": "Sat, 19 Dec 2026 16:10:35 +0000",
-      "url": "https://eco.sapo.pt/2026/12/19/maior-sindicato-da-psp-quer-novas-negociacoes-com-o-governo/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-doc2025041444775520-ps-7110.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "f9836513",
-      "cat": "tecnologia",
-      "title": "\"Chernobil da IA\". Investigador da Google demite-se e avisa",
-      "summary": "Especialista, até agora ligado à unidade que procura compreender o funcionamento da Inteligência Artificial de forma autónoma, esclarece que não é um \"apocalíptico\" e que continua a acreditar na IA.",
-      "source": "ECO",
-      "date": "Sat, 19 Dec 2026 14:06:30 +0000",
-      "url": "https://eco.sapo.pt/2026/12/19/chernobil-da-ia-investigador-da-google-demite-se-e-lanca-aviso/",
-      "img": "https://eco.imgix.net/uploads/2026/04/cropped-doc202510284593443512488709-2.jpg",
       "score": 0.73
     },
     {
@@ -245,69 +256,25 @@
       "score": 0.73
     },
     {
-      "id": "f418d1d7",
+      "id": "2e104864",
       "cat": "tecnologia",
-      "title": "Bisneto de português terá de morar 5 em Portugal e provar rendimentos para cidadania",
-      "summary": "Decreto baixado pelo Governo indica que bisnetos poderão pedir a nacionalidade portuguesa diretamente, mas desde que cumpram uma série de requisitos, como viver por pelo menos cinco anos em Portugal.",
+      "title": "Na fila do supermercado, a Sandra Hüller",
+      "summary": "Os acasos são como sonhos verosímeis, de repente, ali estava ela, a minha actriz favorita, a magnífica Sandra Hüller, vestida de preto, um pouco mais alta do que eu. Crónica de Cláudia Lucas Chéu",
       "source": "Público",
-      "date": "Sat, 19 Dec 2026 16:12:19 GMT",
-      "url": "https://www.publico.pt/2026/12/19/publico-brasil/noticia/bisneto-portugues-tera-morar-5-portugal-provar-rendimentos-cidadania-2198928",
+      "date": "Sat, 19 Dec 2026 20:53:00 GMT",
+      "url": "https://www.publico.pt/2026/12/19/p3/cronica/fila-supermercado-sandra-huller-2198715",
       "img": null,
       "score": 0.7
     },
     {
-      "id": "d1ca45a1",
-      "cat": "cultura",
-      "title": "Agnus Dei vai ajudar a dar mais destaque a Josefa de Óbidos no Museu Machado de Castro",
-      "summary": "Ministério da Cultura revelou que obra vai para Coimbra. Museu ainda não tinha nenhum “cordeiro místico” na sua colecção e promete dar mais destaque à pintora no novo percurso a abrir em 2027.",
-      "source": "Público",
-      "date": "Sat, 19 Dec 2026 15:43:34 GMT",
-      "url": "https://www.publico.pt/2026/12/19/culturaipsilon/noticia/agnus-dei-vai-ajudar-dar-destaque-josefa-dobidos-museu-machado-castro-2198921",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "819dd832",
-      "cat": "geral",
-      "title": "Estradas do maciço central da Estrela encerradas pela GNR devido à queda de neve",
-      "summary": "Os distritos da Guarda e Castelo Branco estão sob aviso amarelo de neve entre as 15h de sábado e as 12h de domingo.",
-      "source": "Público",
-      "date": "Sat, 19 Dec 2026 15:34:49 GMT",
-      "url": "https://www.publico.pt/2026/12/19/local/noticia/estradas-macico-central-estrela-encerradas-gnr-devido-queda-neve-2198927",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "35d9e3fd",
-      "cat": "geral",
-      "title": "GNR encerra estradas do maciço central da Estrela pela neve",
-      "summary": "Entre as 15h00 deste sábado e até às 12h00 de domingo, vigora o aviso amarelo de neve para os distritos da Guarda e Castelo Branco.",
-      "source": "Observador",
-      "date": "Sat, 19 Dec 2026 15:24:43 +0000",
-      "url": "https://observador.pt/2026/12/19/gnr-encerra-estradas-do-macico-central-da-estrela-devido-a-queda-de-neve/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/01/13095438/46240353.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "2306d37e",
+      "id": "bcd55a34",
       "cat": "tecnologia",
-      "title": "Marquês. Como Bava tentou descartar culpas",
-      "summary": "O ex-CEO da PT depôs durante três dias no julgamento da Operação Marquês. O Observador cruza as suas declarações com as imputações da acusação e as afirmações de outras testemunhas-chave.",
+      "title": "Macron ganhou quase um milhão de euros no segundo mandato",
+      "summary": "O Presidente francês declarou ganhos de cerca de 975 mil euros ao longo do segundo mandato. Os rendimentos declarados vêm maioritariamente do salário enquanto chefe de Estado.",
       "source": "Observador",
-      "date": "Sat, 19 Dec 2026 15:24:23 +0000",
-      "url": "https://observador.pt/especiais/como-bava-tentou-descartar-culpas-acusou-salgado-de-nunca-ter-conseguido-usar-um-smartphone-e-ainda-ajudou-o-mp-e-socrates/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/03/11140011/zeinal-2_770x433_acf_cropped.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "603cd622",
-      "cat": "tecnologia",
-      "title": "15h. Paulo Raimundo sugere a Seguro que vete o OE",
-      "summary": "O líder do PCP diz que seria uma decisão sensata por parte de António José Seguro. Ainda, a greve dos maquinistas da CP levou à supressão de 182 comboios, sobretudo na zona de Lisboa.",
-      "source": "Observador",
-      "date": "Sat, 19 Dec 2026 15:14:18 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2550/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "date": "Sat, 19 Dec 2026 17:55:52 +0000",
+      "url": "https://observador.pt/2026/12/19/macron-ganhou-quase-um-milhao-de-euros-desde-o-inicio-do-segundo-mandato/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1996:1122:nowe:0:211/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/10/18200039/47964490.jpg",
       "score": 0.7
     },
     {
@@ -330,6 +297,39 @@
       "date": "Tue, 09 Jan 2024 07:30:00 Z",
       "url": "https://www.tsf.pt/portugal/cultura/dancar-com-voz-os-sons-do-corpo-17627520.html",
       "img": "https://static.globalnoticias.pt/tsf/image.jpg?brand=TSF&type=generate&guid=c60ff793-efb2-4627-b086-918048a763aa&w=600&h=232&t=20240201072011",
+      "score": 0.7
+    },
+    {
+      "id": "0f65d2f8",
+      "cat": "tecnologia",
+      "title": "Golfista Sofia Barroso Sá falha acesso ao Ladies European Tour",
+      "summary": "A golfista portuguesa Sofia Barroso Sá ficou hoje fora do &#039;cut&#039; da Escola de Qualificação, falhando assim a qualificação para o Ladies European Tour, principal circuito feminino europeu, na próxima temporada.",
+      "source": "RTP",
+      "date": "Sat, 19 Dec 2026 19:50:04 +0000",
+      "url": "https://www.rtp.pt/noticias/outras-modalidades/golfista-sofia-barroso-sa-falha-acesso-ao-ladies-european-tour_d1786793",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/a5/a5f230aabfbb06e333b7b9f49dcb82ce.jpg?w=350&amp;q=50&amp;auto=format",
+      "score": 0.7
+    },
+    {
+      "id": "d6483d16",
+      "cat": "tecnologia",
+      "title": "Liverpool vence Tottenham e entra provisoriamente no pódio da Liga inglesa",
+      "summary": "O Liverpool subiu hoje provisoriamente ao terceiro lugar da Liga inglesa de futebol, ao vencer na receção ao Tottenham (2-1), na 16.ª jornada, quebrando uma série de dois jogos sem ganhar na competição.",
+      "source": "RTP",
+      "date": "Sat, 19 Dec 2026 19:49:06 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/liverpool-vence-tottenham-e-entra-provisoriamente-no-podio-da-liga-inglesa_d1786795",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/ab/ab9ebb1da2772de82ec5fa895c0d6bdf.jpg?w=350&amp;q=50&amp;auto=format",
+      "score": 0.7
+    },
+    {
+      "id": "05765064",
+      "cat": "tecnologia",
+      "title": "AC Milan cede empate diante do Como e pode perder terceiro lugar em Itália",
+      "summary": "O AC Milan, de Rúben Amorim, empatou hoje 1-1 em casa com o Como, atrasando-se na perseguição à líder Lazio, e pode perder a terceira posição da Liga italiana de futebol à 16.ª jornada.",
+      "source": "RTP",
+      "date": "Sat, 19 Dec 2026 19:47:17 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/ac-milan-cede-empate-diante-do-como-e-pode-perder-terceiro-lugar-em-italia_d1786794",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/ac/acc103770d6040cc17bfad73c7536608.jpg?w=350&amp;q=50&amp;auto=format",
       "score": 0.7
     }
   ]
