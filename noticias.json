@@ -1,6 +1,6 @@
 {
-  "last_update": "19/12/2026 04:49 UTC",
-  "total": 30,
+  "last_update": "19/12/2026 11:48 UTC",
+  "total": 27,
   "news": [
     {
       "id": "80eb9740",
@@ -124,47 +124,47 @@
       "score": 0.76
     },
     {
-      "id": "f06be8b5",
-      "cat": "ciencia",
-      "title": "Novos programas de emprego científico \"não são novidade\"",
-      "summary": "Governo anunciou seis novos programas de financiamento da carreira científica e uma alteração ao regime de trabalho dos doutorandos. Auscultação pública dura até 22 de janeiro.",
-      "source": "Observador",
-      "date": "Sat, 19 Dec 2026 00:30:04 +0000",
-      "url": "https://observador.pt/especiais/bolsas-de-doutoramento-passam-a-contratos-mas-programas-de-emprego-cientifico-nao-sao-novidade/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2303:nowe:0:213/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/11/17113436/dventura-vicarte-descobertas-arqueologicas-fct-30-scaled.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "50837bab",
+      "id": "f8a5c5d1",
       "cat": "tecnologia",
-      "title": "\"De Belém nasce a esperança!\"",
-      "summary": "Vigília de oração pela paz e pelos cristãos da Terra Santa",
-      "source": "Observador",
-      "date": "Sat, 19 Dec 2026 00:21:27 +0000",
-      "url": "https://observador.pt/opiniao/de-belem-nasce-a-esperanca/",
-      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2340%3A2340%3Anowe%3A128%3A631%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F05%2F04170556%2Fpadre-goncalo-almada.jpg",
+      "title": "A misoginia é política muito antes de chegar às urnas",
+      "summary": "A manosfera e a extrema-direita encontram-se na ideia de que, ao conquistarmos direitos, prejudicámos os homens. A partir daí, retirar-nos esses direitos passa por um ato de justiça. Crónica de Inês Mota Batista",
+      "source": "Público",
+      "date": "Sat, 19 Dec 2026 10:10:00 GMT",
+      "url": "https://www.publico.pt/2026/12/19/p3/cronica/misoginia-politica-chegar-urnas-2198851",
+      "img": null,
       "score": 0.73
     },
     {
-      "id": "c0f71ff7",
-      "cat": "cultura",
-      "title": "Cultura e Justiça firmam acordo para expor arte apreendida",
-      "summary": "Um protocolo entre os ministérios da Justiça e da Cultura, assinado esta sexta-feira, permite que obras de artistas como Ana Jotta ou Helena Almeida, à guarda do Estado, cheguem ao público.",
-      "source": "Observador",
-      "date": "Sat, 19 Dec 2026 00:21:21 +0000",
-      "url": "https://observador.pt/2026/12/19/obras-de-arte-apreendidas-pela-justica-poderao-ser-expostas-ao-publico-antes-de-decisao-judicial-definitiva/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:105/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18153320/48317594.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "1b8d15bf",
+      "id": "b164a2c0",
       "cat": "tecnologia",
-      "title": "Governo de França sobrevive a moções de censura e garante Orçamento para 2027",
-      "summary": "Depois de o primeiro-ministro francês, Sébastien Lecornu, ter invocado o artigo 49.3 para aprovar as leis orçamentais sem votação parlamentar, precisava de não ser derrubado nas moções desta sexta-feira para assegurar a passagem do diploma, o que acabou por suceder.",
-      "source": "Jornal de Negócios",
-      "date": "Fri, 18 Dec 2026 22:22:00 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/europa/detalhe/governo-de-franca-sobrevive-a-mocoes-de-censura-e-garante-orcamento-para-2027",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-18-22-21-24-534966.jpg",
+      "title": "O bacalhau está caro, mas para o ano é possível que o preço baixe (possível!...)",
+      "summary": "Não faltará bacalhau no Natal, mas aceitemos que estamos perante um recurso finito e que, por via da lei da oferta e da procura, pode chegar à categoria de luxo. Extra: uma receita de caras.",
+      "source": "Público",
+      "date": "Sat, 19 Dec 2026 10:02:38 GMT",
+      "url": "https://www.publico.pt/2026/12/19/fugas/noticia/bacalhau-caro-ano-possivel-preco-baixe-possivel-2198265",
+      "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "716f65d0",
+      "cat": "tecnologia",
+      "title": "BYD destrona Porsche no “Inferno Verde”. Denza Z bate Taycan",
+      "summary": "Os chineses da BYD estão apostados em demonstrar a sua superioridade face aos construtores europeus e decidiram fazê-lo onde dói mais: em casa do inimigo. Porsche Taycan perdeu recorde para o Denza Z.",
+      "source": "Observador",
+      "date": "Sat, 19 Dec 2026 10:38:00 +0000",
+      "url": "https://observador.pt/2026/12/19/byd-destrona-porsche-no-inferno-verde-denza-z-bate-taycan/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1920:1079:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19092612/1920px-w-x-1080px-h.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "eee1a6d1",
+      "cat": "tecnologia",
+      "title": "Polícia Judiciária apreendeu 100 milhões de bens este ano",
+      "summary": "O Gabinete de Recuperação de Ativos da PJ apreendeu e arrestou este ano bens no valor de mais de 100 milhões de euros. A plataforma informática para gestão de bens apreendidos ficará pronta em 2027.",
+      "source": "Observador",
+      "date": "Sat, 19 Dec 2026 10:08:21 +0000",
+      "url": "https://observador.pt/2026/12/19/policia-judiciaria-apreendeu-100-milhoes-de-bens-diretor-de-gabinete-de-recuperacao-assume-necessidade-de-nao-deixar-que-crime-compense/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3500:1968:nowe:0:182/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/09/16155534/gettyimages-2227549646.jpg",
       "score": 0.73
     },
     {
@@ -179,6 +179,17 @@
       "score": 0.73
     },
     {
+      "id": "5f4cbaac",
+      "cat": "economia",
+      "title": "Orçamento da UE até 2034 desagrada a todos no lado português",
+      "summary": "Investimentos europeus em segurança e defesa serão feitos à custa da coesão, acusa a eurodeputada Carla Tavares, correlatora do Parlamento Europeu no orçamento 2028-2034.",
+      "source": "ECO",
+      "date": "Sat, 19 Dec 2026 10:31:53 +0000",
+      "url": "https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/",
+      "img": "https://eco.imgix.net/uploads/2026/09/cropped-doc202609234782153813257067.jpg",
+      "score": 0.73
+    },
+    {
       "id": "34291998",
       "cat": "tecnologia",
       "title": "Será o Douro capaz de se reinventar sem deixar de ser Douro?",
@@ -187,17 +198,6 @@
       "date": "Sat, 19 Dec 2026 02:39:40 +0000",
       "url": "https://eco.sapo.pt/opiniao/vinte-e-cinco-anos-de-patrimonio-mundial-sera-o-douro-capaz-de-se-reinventar-sem-deixar-de-ser-douro/",
       "img": "https://ecoonline.s3.amazonaws.com/uploads/2024/10/luis-leite-ramos_opiniao.png",
-      "score": 0.73
-    },
-    {
-      "id": "baba440b",
-      "cat": "tecnologia",
-      "title": "Ventura vai ser submetido a \"intervenção cirúrgica urgente\"",
-      "summary": "De acordo com um comunicado da direção nacional, o líder do Chega \"terá de ser submetido, ainda hoje, a uma intervenção cirúrgica, que deverá ocorrer nas próximas horas\".",
-      "source": "ECO",
-      "date": "Fri, 18 Dec 2026 20:07:56 +0000",
-      "url": "https://eco.sapo.pt/2026/12/18/presidente-do-chega-vai-ser-submetido-a-intervencao-cirurgica-urgente/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48261626-1-scaled-1.jpg",
       "score": 0.73
     },
     {
@@ -223,58 +223,25 @@
       "score": 0.73
     },
     {
-      "id": "9667c526",
-      "cat": "geral",
-      "title": "O melhor e o pior do ano político de 2026",
-      "summary": "Com o final de temporada, o Soundbite olha para o ano político que nos deixou 2026.",
+      "id": "d8970938",
+      "cat": "cultura",
+      "title": "Couves há muitas, mas as pencas são outra conversa",
+      "summary": "Penca da Póvoa, Penca de Chaves ou Penca de Mirandela, o leitor que decida. O fundamental é que seja uma destas couves que fazem parte do nosso património alimentar.",
       "source": "Público",
-      "date": "Sat, 19 Dec 2026 01:08:53 GMT",
-      "url": "https://www.publico.pt/2026/12/19/politica/podcast/melhor-pior-ano-politico-2026-2198907",
+      "date": "Sat, 19 Dec 2026 10:33:00 GMT",
+      "url": "https://www.publico.pt/2026/12/19/fugas/noticia/couves-ha-pencas-sao-conversa-2198834",
       "img": null,
       "score": 0.7
     },
     {
-      "id": "a62ef4c8",
+      "id": "b8a41f72",
       "cat": "tecnologia",
-      "title": "Memória e classes",
-      "summary": "Alguns já morreram, sem lembranças. Outros estão reformados e recebem uma miséria. Que sabemos uns dos outros? Quase nada, a memória é uma cabra. Opinião de José Pacheco Pereira",
-      "source": "Público",
-      "date": "Sat, 19 Dec 2026 00:30:00 GMT",
-      "url": "https://www.publico.pt/2026/12/19/opiniao/opiniao/memoria-classes-2198897",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "4891dab6",
-      "cat": "tecnologia",
-      "title": "Ventura já não puxa pelas audiências das TV? Menos, mas puxa",
-      "summary": "Em 2025, quando o líder do Chega dava uma entrevista a uma TV por cabo, o canal ganhava 15% de espectadores. Em 2026, só ganhou 5,6%. O share era de +22,5%, agora é de +6,4%. Opinião de Bárbara Reis",
-      "source": "Público",
-      "date": "Sat, 19 Dec 2026 00:30:00 GMT",
-      "url": "https://www.publico.pt/2026/12/19/politica/opiniao/ventura-ja-nao-puxa-audiencias-tv-menos-puxa-2198893",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "3e255795",
-      "cat": "tecnologia",
-      "title": "Otimismo na IA resiste e volta a dar ganhos a Wall Street. Micron contraria e perde 6%",
-      "summary": "Em dia de \"bruxaria tripla\", os investidores conseguiram contornar os receios do arranque da sessão e voltaram a apostar em força no setor da IA. No entanto, as previsões de vendas abaixo das estimativas mais otimistas do mercado atirou a Micron para perdas significativas.",
-      "source": "Jornal de Negócios",
-      "date": "Fri, 18 Dec 2026 21:09:13 Z",
-      "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/otimismo-na-ia-resiste-e-volta-a-dar-ganhos-a-wall-street-micron-contraria-e-perde-6",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-16-14-43-51-534713.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "17e162f5",
-      "cat": "tecnologia",
-      "title": "Galp vai recorrer de condenação do Tribunal de Maputo ao pagamento de 150 milhões de euros",
-      "summary": "A petrolífera não concorda com a tributação aplicada sobre mais-valias da venda dos seus ativos de gás na Área 4 da Bacia do Rovuma.",
-      "source": "Jornal de Negócios",
-      "date": "Fri, 18 Dec 2026 20:22:40 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/galp-vai-recorrer-de-condenacao-do-tribunal-de-maputo-ao-pagamento-de-150-milhoes-de-euros",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-01/img_100x100uu2026-01-30-15-00-13-517651.jpg",
+      "title": "IPMA. Natal vai ser sem chuva e com sol",
+      "summary": "Pedro Sousa, meteorologista do IPMA, indica que as previsões apontam para um dia de Natal com tempo seco e estável. Admite ainda que o bom tempo pode prolongar-se até à passagem de ano.",
+      "source": "Observador",
+      "date": "Sat, 19 Dec 2026 09:56:56 +0000",
+      "url": "https://observador.pt/programas/resposta-pronta/ipma-natal-vai-ser-sem-chuva-e-com-sol/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/12/13163802/770-podcast-resposta-pronta.jpg",
       "score": 0.7
     },
     {
