@@ -1,6 +1,6 @@
 {
-  "last_update": "19/12/2026 11:48 UTC",
-  "total": 27,
+  "last_update": "19/12/2026 16:52 UTC",
+  "total": 30,
   "news": [
     {
       "id": "80eb9740",
@@ -14,6 +14,28 @@
       "score": 0.82
     },
     {
+      "id": "74cf425c",
+      "cat": "economia",
+      "title": "O G20 mudou de agenda. E as empresas?",
+      "summary": "A sustentabilidade não tem de competir com o crescimento económico, a inovação ou a competitividade: pode ser um dos instrumentos que os tornam possíveis e duradouros.",
+      "source": "Jornal de Negócios",
+      "date": "Sat, 19 Dec 2026 14:00:00 Z",
+      "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-g20-mudou-de-agenda-e-as-empresas",
+      "img": "https://cdn.jornaldenegocios.pt/images/2025-10/img_394x514uu2025-10-24-16-00-52-511856.png",
+      "score": 0.79
+    },
+    {
+      "id": "66057147",
+      "cat": "tecnologia",
+      "title": "Taís Pina conquista bronze na categoria de -70 kg do Masters de judo de 2026",
+      "summary": "A judoca portuguesa Taís Pina conquistou hoje a medalha de bronze de -70 kg no Masters de 2026, a primeira de Portugal em Dushambé, ao vencer a espanhola Ai Tsunoda Roustant no combate pelo último lugar do pódio.",
+      "source": "RTP",
+      "date": "Sat, 19 Dec 2026 14:57:38 +0000",
+      "url": "https://www.rtp.pt/noticias/judo/tais-pina-conquista-bronze-na-categoria-de-70-kg-do-masters-de-judo-de-2026_d1786761",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/18/186ef630bf6d8903191ffbececd46310.webp?w=350&amp;q=50&amp;auto=format",
+      "score": 0.79
+    },
+    {
       "id": "166a0871",
       "cat": "tecnologia",
       "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
@@ -23,17 +45,6 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
       "img": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
       "score": 0.79
-    },
-    {
-      "id": "c994969b",
-      "cat": "ambiente",
-      "title": "Esta é a chave do Euromilhões. Jackpot é de 28 milhões",
-      "summary": "O jackpot desta terça-feira é de 28 milhões de euros, depois de ter sido registado um vencedor do primeiro prémio no sorteio anterior.",
-      "source": "ECO",
-      "date": "Fri, 18 Dec 2026 20:28:17 +0000",
-      "url": "https://eco.sapo.pt/2026/12/18/esta-e-a-chave-do-euromilhoes-jackpot-e-de-28-milhoes-2/",
-      "img": "https://eco.imgix.net/uploads/2020/05/cropped-pndr1637.jpg",
-      "score": 0.76
     },
     {
       "id": "9dc2b223",
@@ -124,47 +135,25 @@
       "score": 0.76
     },
     {
-      "id": "f8a5c5d1",
+      "id": "4d644931",
       "cat": "tecnologia",
-      "title": "A misoginia é política muito antes de chegar às urnas",
-      "summary": "A manosfera e a extrema-direita encontram-se na ideia de que, ao conquistarmos direitos, prejudicámos os homens. A partir daí, retirar-nos esses direitos passa por um ato de justiça. Crónica de Inês Mota Batista",
-      "source": "Público",
-      "date": "Sat, 19 Dec 2026 10:10:00 GMT",
-      "url": "https://www.publico.pt/2026/12/19/p3/cronica/misoginia-politica-chegar-urnas-2198851",
-      "img": null,
+      "title": "Aeronáutica do Texas investe 16,5 milhões em Viseu para construir aeronaves",
+      "summary": "O concelho de Viseu vai receber uma unidade de produção de aeronaves no Aeródromo Municipal Gonçalves Lobato, num investimento de 16,5 milhões de euros, que irá criar cerca de 35 postos de trabalho, anunciou a autarquia.",
+      "source": "Jornal de Negócios",
+      "date": "Sat, 19 Dec 2026 11:37:30 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/aeronautica-do-texas-investe-16-5-milhoes-em-viseu-para-construir-aeronaves",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-19-11-33-22-534970.jpg",
       "score": 0.73
     },
     {
-      "id": "b164a2c0",
-      "cat": "tecnologia",
-      "title": "O bacalhau está caro, mas para o ano é possível que o preço baixe (possível!...)",
-      "summary": "Não faltará bacalhau no Natal, mas aceitemos que estamos perante um recurso finito e que, por via da lei da oferta e da procura, pode chegar à categoria de luxo. Extra: uma receita de caras.",
-      "source": "Público",
-      "date": "Sat, 19 Dec 2026 10:02:38 GMT",
-      "url": "https://www.publico.pt/2026/12/19/fugas/noticia/bacalhau-caro-ano-possivel-preco-baixe-possivel-2198265",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "716f65d0",
-      "cat": "tecnologia",
-      "title": "BYD destrona Porsche no “Inferno Verde”. Denza Z bate Taycan",
-      "summary": "Os chineses da BYD estão apostados em demonstrar a sua superioridade face aos construtores europeus e decidiram fazê-lo onde dói mais: em casa do inimigo. Porsche Taycan perdeu recorde para o Denza Z.",
-      "source": "Observador",
-      "date": "Sat, 19 Dec 2026 10:38:00 +0000",
-      "url": "https://observador.pt/2026/12/19/byd-destrona-porsche-no-inferno-verde-denza-z-bate-taycan/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1920:1079:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19092612/1920px-w-x-1080px-h.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "eee1a6d1",
-      "cat": "tecnologia",
-      "title": "Polícia Judiciária apreendeu 100 milhões de bens este ano",
-      "summary": "O Gabinete de Recuperação de Ativos da PJ apreendeu e arrestou este ano bens no valor de mais de 100 milhões de euros. A plataforma informática para gestão de bens apreendidos ficará pronta em 2027.",
-      "source": "Observador",
-      "date": "Sat, 19 Dec 2026 10:08:21 +0000",
-      "url": "https://observador.pt/2026/12/19/policia-judiciaria-apreendeu-100-milhoes-de-bens-diretor-de-gabinete-de-recuperacao-assume-necessidade-de-nao-deixar-que-crime-compense/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3500:1968:nowe:0:182/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/09/16155534/gettyimages-2227549646.jpg",
+      "id": "8f2888f2",
+      "cat": "economia",
+      "title": "O poder económico dos brinquedos",
+      "summary": "O Natal decide o ano de quem fabrica brinquedos, num mercado mundial que vale 115 mil milhões de euros. Portugal está no radar. A Lego, que fatura mais do que a Mattel e a Hasbro juntas, escolheu Estarreja para a sua oitava fábrica: promete um investimento de cerca de mil milhões de euros e mais de ",
+      "source": "Jornal de Negócios",
+      "date": "Sat, 19 Dec 2026 11:00:00 Z",
+      "url": "https://www.jornaldenegocios.pt/weekend/detalhe/o-poder-economico-dos-brinquedos",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-18-08-59-00-534858.jpg",
       "score": 0.73
     },
     {
@@ -179,25 +168,58 @@
       "score": 0.73
     },
     {
-      "id": "5f4cbaac",
-      "cat": "economia",
-      "title": "Orçamento da UE até 2034 desagrada a todos no lado português",
-      "summary": "Investimentos europeus em segurança e defesa serão feitos à custa da coesão, acusa a eurodeputada Carla Tavares, correlatora do Parlamento Europeu no orçamento 2028-2034.",
-      "source": "ECO",
-      "date": "Sat, 19 Dec 2026 10:31:53 +0000",
-      "url": "https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/",
-      "img": "https://eco.imgix.net/uploads/2026/09/cropped-doc202609234782153813257067.jpg",
+      "id": "0ce60bf3",
+      "cat": "tecnologia",
+      "title": "\"Orgulho tremendo\" por exibição ante FC Porto dá confiança ao Estrela da Amadora",
+      "summary": "O treinador Pepa reforçou hoje o “orgulho tremendo” pelo desempenho do Estrela da Amadora frente ao FC Porto, esperando dar-lhe seguimento com uma vitória sobre o Marítimo, pela 15.ª jornada da I Liga portuguesa de futebol.",
+      "source": "RTP",
+      "date": "Sat, 19 Dec 2026 15:43:55 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-nacional/orgulho-tremendo-por-exibicao-ante-fc-porto-da-confianca-ao-estrela-da-amadora_d1786768",
+      "img": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&amp;q=50&amp;auto=format",
       "score": 0.73
     },
     {
-      "id": "34291998",
+      "id": "5f26576a",
       "cat": "tecnologia",
-      "title": "Será o Douro capaz de se reinventar sem deixar de ser Douro?",
-      "summary": "Uma paisagem cultural sem as pessoas que a fazem deixa de ser Património Mundial para ser apenas um cenário. E a porta do futuro do Douro, como sempre, só se abre por dentro.",
+      "title": "Neemias Queta lesiona-se na nona vitória seguida dos Celtics na NBA",
+      "summary": "O internacional português Neemias Queta lesionou-se durante a vitória dos Boston Celtics frente aos Utah Jazz (144-129) e foi retirado de campo no terceiro período do jogo da Liga norte-americana de basquetebol (NBA).",
+      "source": "RTP",
+      "date": "Sat, 19 Dec 2026 15:01:14 +0000",
+      "url": "https://www.rtp.pt/noticias/basquetebol/neemias-queta-lesiona-se-na-nona-vitoria-seguida-dos-celtics-na-nba_d1786763",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/6c/6c6fcacb53d65c6c2af299272933705a.JPG?w=350&amp;q=50&amp;auto=format",
+      "score": 0.73
+    },
+    {
+      "id": "06b7d843",
+      "cat": "tecnologia",
+      "title": "Quem é o Ediclube, o maior anunciante em Portugal?",
+      "summary": "O nome diz pouco, mas as marcas entram em casa todos os dias. O Ediclube, da Galeria.pt e das Selecções do Reader's Digest, lidera o investimento publicitário até outubro.",
       "source": "ECO",
-      "date": "Sat, 19 Dec 2026 02:39:40 +0000",
-      "url": "https://eco.sapo.pt/opiniao/vinte-e-cinco-anos-de-patrimonio-mundial-sera-o-douro-capaz-de-se-reinventar-sem-deixar-de-ser-douro/",
-      "img": "https://ecoonline.s3.amazonaws.com/uploads/2024/10/luis-leite-ramos_opiniao.png",
+      "date": "Sat, 19 Dec 2026 16:29:22 +0000",
+      "url": "https://eco.sapo.pt/2026/12/19/quem-e-o-ediclube-dono-do-readers-digest-e-o-maior-anunciante-em-portugal/",
+      "img": "https://eco.imgix.net/uploads/2017/06/cropped-televisao_tv.png",
+      "score": 0.73
+    },
+    {
+      "id": "a8c06251",
+      "cat": "tecnologia",
+      "title": "Maior sindicato da PSP quer novas negociações com o Governo",
+      "summary": "“Logo no início de 2027, a ASPP solicitará formalmente ao Governo a abertura de um novo processo negocial”, indica o sindicato, que em novembro recusou um acordo com o ministério de Luís Neves.",
+      "source": "ECO",
+      "date": "Sat, 19 Dec 2026 16:10:35 +0000",
+      "url": "https://eco.sapo.pt/2026/12/19/maior-sindicato-da-psp-quer-novas-negociacoes-com-o-governo/",
+      "img": "https://eco.imgix.net/uploads/2026/12/cropped-doc2025041444775520-ps-7110.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "f9836513",
+      "cat": "tecnologia",
+      "title": "\"Chernobil da IA\". Investigador da Google demite-se e avisa",
+      "summary": "Especialista, até agora ligado à unidade que procura compreender o funcionamento da Inteligência Artificial de forma autónoma, esclarece que não é um \"apocalíptico\" e que continua a acreditar na IA.",
+      "source": "ECO",
+      "date": "Sat, 19 Dec 2026 14:06:30 +0000",
+      "url": "https://eco.sapo.pt/2026/12/19/chernobil-da-ia-investigador-da-google-demite-se-e-lanca-aviso/",
+      "img": "https://eco.imgix.net/uploads/2026/04/cropped-doc202510284593443512488709-2.jpg",
       "score": 0.73
     },
     {
@@ -223,25 +245,69 @@
       "score": 0.73
     },
     {
-      "id": "d8970938",
-      "cat": "cultura",
-      "title": "Couves há muitas, mas as pencas são outra conversa",
-      "summary": "Penca da Póvoa, Penca de Chaves ou Penca de Mirandela, o leitor que decida. O fundamental é que seja uma destas couves que fazem parte do nosso património alimentar.",
+      "id": "f418d1d7",
+      "cat": "tecnologia",
+      "title": "Bisneto de português terá de morar 5 em Portugal e provar rendimentos para cidadania",
+      "summary": "Decreto baixado pelo Governo indica que bisnetos poderão pedir a nacionalidade portuguesa diretamente, mas desde que cumpram uma série de requisitos, como viver por pelo menos cinco anos em Portugal.",
       "source": "Público",
-      "date": "Sat, 19 Dec 2026 10:33:00 GMT",
-      "url": "https://www.publico.pt/2026/12/19/fugas/noticia/couves-ha-pencas-sao-conversa-2198834",
+      "date": "Sat, 19 Dec 2026 16:12:19 GMT",
+      "url": "https://www.publico.pt/2026/12/19/publico-brasil/noticia/bisneto-portugues-tera-morar-5-portugal-provar-rendimentos-cidadania-2198928",
       "img": null,
       "score": 0.7
     },
     {
-      "id": "b8a41f72",
-      "cat": "tecnologia",
-      "title": "IPMA. Natal vai ser sem chuva e com sol",
-      "summary": "Pedro Sousa, meteorologista do IPMA, indica que as previsões apontam para um dia de Natal com tempo seco e estável. Admite ainda que o bom tempo pode prolongar-se até à passagem de ano.",
+      "id": "d1ca45a1",
+      "cat": "cultura",
+      "title": "Agnus Dei vai ajudar a dar mais destaque a Josefa de Óbidos no Museu Machado de Castro",
+      "summary": "Ministério da Cultura revelou que obra vai para Coimbra. Museu ainda não tinha nenhum “cordeiro místico” na sua colecção e promete dar mais destaque à pintora no novo percurso a abrir em 2027.",
+      "source": "Público",
+      "date": "Sat, 19 Dec 2026 15:43:34 GMT",
+      "url": "https://www.publico.pt/2026/12/19/culturaipsilon/noticia/agnus-dei-vai-ajudar-dar-destaque-josefa-dobidos-museu-machado-castro-2198921",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "819dd832",
+      "cat": "geral",
+      "title": "Estradas do maciço central da Estrela encerradas pela GNR devido à queda de neve",
+      "summary": "Os distritos da Guarda e Castelo Branco estão sob aviso amarelo de neve entre as 15h de sábado e as 12h de domingo.",
+      "source": "Público",
+      "date": "Sat, 19 Dec 2026 15:34:49 GMT",
+      "url": "https://www.publico.pt/2026/12/19/local/noticia/estradas-macico-central-estrela-encerradas-gnr-devido-queda-neve-2198927",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "35d9e3fd",
+      "cat": "geral",
+      "title": "GNR encerra estradas do maciço central da Estrela pela neve",
+      "summary": "Entre as 15h00 deste sábado e até às 12h00 de domingo, vigora o aviso amarelo de neve para os distritos da Guarda e Castelo Branco.",
       "source": "Observador",
-      "date": "Sat, 19 Dec 2026 09:56:56 +0000",
-      "url": "https://observador.pt/programas/resposta-pronta/ipma-natal-vai-ser-sem-chuva-e-com-sol/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/12/13163802/770-podcast-resposta-pronta.jpg",
+      "date": "Sat, 19 Dec 2026 15:24:43 +0000",
+      "url": "https://observador.pt/2026/12/19/gnr-encerra-estradas-do-macico-central-da-estrela-devido-a-queda-de-neve/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/01/13095438/46240353.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "2306d37e",
+      "cat": "tecnologia",
+      "title": "Marquês. Como Bava tentou descartar culpas",
+      "summary": "O ex-CEO da PT depôs durante três dias no julgamento da Operação Marquês. O Observador cruza as suas declarações com as imputações da acusação e as afirmações de outras testemunhas-chave.",
+      "source": "Observador",
+      "date": "Sat, 19 Dec 2026 15:24:23 +0000",
+      "url": "https://observador.pt/especiais/como-bava-tentou-descartar-culpas-acusou-salgado-de-nunca-ter-conseguido-usar-um-smartphone-e-ainda-ajudou-o-mp-e-socrates/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/03/11140011/zeinal-2_770x433_acf_cropped.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "603cd622",
+      "cat": "tecnologia",
+      "title": "15h. Paulo Raimundo sugere a Seguro que vete o OE",
+      "summary": "O líder do PCP diz que seria uma decisão sensata por parte de António José Seguro. Ainda, a greve dos maquinistas da CP levou à supressão de 182 comboios, sobretudo na zona de Lisboa.",
+      "source": "Observador",
+      "date": "Sat, 19 Dec 2026 15:14:18 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-15h-2550/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.7
     },
     {
@@ -264,39 +330,6 @@
       "date": "Tue, 09 Jan 2024 07:30:00 Z",
       "url": "https://www.tsf.pt/portugal/cultura/dancar-com-voz-os-sons-do-corpo-17627520.html",
       "img": "https://static.globalnoticias.pt/tsf/image.jpg?brand=TSF&type=generate&guid=c60ff793-efb2-4627-b086-918048a763aa&w=600&h=232&t=20240201072011",
-      "score": 0.7
-    },
-    {
-      "id": "6006af1b",
-      "cat": "tecnologia",
-      "title": "Bayern Munique vence Werder Bremen e regressa aos triunfos",
-      "summary": "O FC Bayern Munique despediu-se da competição em 2026 com um triunfo sólido por 2-0 na receção ao Werder Bremen, esta sexta-feira, na Allianz Arena, em partida referente à 14.ª jornada da Bundesliga.",
-      "source": "RTP",
-      "date": "Fri, 18 Dec 2026 21:36:04 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/bayern-munique-vence-werder-bremen-e-regressa-aos-triunfos_d1786663",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/c4/c445ddc90853e389cd2082ddfdbaf9fa.jpg?w=350&amp;q=50&amp;auto=format",
-      "score": 0.7
-    },
-    {
-      "id": "6c1b8bcf",
-      "cat": "tecnologia",
-      "title": "Lazio cimenta liderança isolada da Liga italiana com goleada em Frosinone",
-      "summary": "A Lazio cimentou hoje a liderança isolada da Liga italiana de futebol, ao golear em Frosinone (6-2), na abertura da 16.ª jornada, prolongando o melhor arranque de sempre do clube na competição.",
-      "source": "RTP",
-      "date": "Fri, 18 Dec 2026 20:26:19 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/lazio-cimenta-lideranca-isolada-da-liga-italiana-com-goleada-em-frosinone_d1786653",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/8f/8f98cbfb077e310ab882e78f09123a33.JPG?w=350&amp;q=50&amp;auto=format",
-      "score": 0.7
-    },
-    {
-      "id": "cee5f269",
-      "cat": "tecnologia",
-      "title": "João Cancelo suspenso por dois jogos após expulsão na Taça do Rei de Espanha",
-      "summary": "O internacional português João Cancelo, defesa do FC Barcelona, foi suspenso hoje por dois jogos pelo órgão disciplinar da Real Federação Espanhola de Futebol (RFEF), na sequência da expulsão no jogo com o Saragoça, da Taça do Rei.",
-      "source": "RTP",
-      "date": "Fri, 18 Dec 2026 20:24:37 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/joao-cancelo-suspenso-por-dois-jogos-apos-expulsao-na-taca-do-rei-de-espanha_d1786652",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/84/84c640be80f5dd759fba56535f66a7ea.JPG?w=350&amp;q=50&amp;auto=format",
       "score": 0.7
     }
   ]
