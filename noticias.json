@@ -1,6 +1,6 @@
 {
-  "last_update": "20/12/2026 04:38 UTC",
-  "total": 30,
+  "last_update": "20/12/2026 11:55 UTC",
+  "total": 27,
   "news": [
     {
       "id": "80eb9740",
@@ -14,17 +14,6 @@
       "score": 0.82
     },
     {
-      "id": "74cf425c",
-      "cat": "economia",
-      "title": "O G20 mudou de agenda. E as empresas?",
-      "summary": "A sustentabilidade não tem de competir com o crescimento económico, a inovação ou a competitividade: pode ser um dos instrumentos que os tornam possíveis e duradouros.",
-      "source": "Jornal de Negócios",
-      "date": "Sat, 19 Dec 2026 14:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-g20-mudou-de-agenda-e-as-empresas",
-      "img": "https://cdn.jornaldenegocios.pt/images/2025-10/img_394x514uu2025-10-24-16-00-52-511856.png",
-      "score": 0.79
-    },
-    {
       "id": "166a0871",
       "cat": "tecnologia",
       "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
@@ -36,25 +25,14 @@
       "score": 0.79
     },
     {
-      "id": "f5f6181e",
+      "id": "c8775a24",
       "cat": "tecnologia",
-      "title": "Xiaomi intensifica concorrência à Apple com Pro e Pro Max e antecipa “recorde de vendas”",
-      "summary": "Depois do sucesso de vendas na China, a marca espera que os novos modelos que já chegaram a Portugal sejam dos mais vendidos. A Xiaomi colocou ainda mais inteligência artificial no Pro e Pro Max.",
-      "source": "Jornal de Negócios",
-      "date": "Sat, 19 Dec 2026 19:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/xiaomi-intensifica-concorrencia-a-apple-com-pro-e-pro-max-e-antecipa-recorde-de-vendas",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-18-10-25-18-534863.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "30d5c069",
-      "cat": "tecnologia",
-      "title": "Governo transfere 21 imóveis para dez municípios com investimento de 10 milhões",
-      "summary": "O Governo assinou 12 acordos com dez municípios para a transferência da gestão de 21 imóveis públicos, num investimento superior a 10 milhões de euros. Entre os edifícios abrangidos estão 29 fogos para habitação, avança o Executivo.",
-      "source": "Jornal de Negócios",
-      "date": "Sat, 19 Dec 2026 18:23:22 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/governo-transfere-21-imoveis-para-dez-municipios-com-investimento-de-10-milhoes",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-19-18-20-41-534974.jpg",
+      "title": "Em Portugal Selvagem , o território é um “mosaico de habitats interligados”",
+      "summary": "Documentário de dois episódios percorre o território nacional e mostra a diversidade da fauna e flora portuguesa. A série, que acompanha mais de 20 espécies, tem estreia marcada para 2027.",
+      "source": "Público",
+      "date": "Sun, 20 Dec 2026 09:21:00 GMT",
+      "url": "https://www.publico.pt/2026/12/20/azul/noticia/portugal-selvagem-territorio-mosaico-habitats-interligados-2198257",
+      "img": null,
       "score": 0.76
     },
     {
@@ -168,47 +146,25 @@
       "score": 0.76
     },
     {
-      "id": "505f8f87",
-      "cat": "cultura",
-      "title": "As artes não são um saber estruturante?",
-      "summary": "Não confundamos o progresso dos meios de que a humanidade dispõe com o progresso da própria humanidade. É também sobre esta distinção que deveria incidir a discussão do futuro da educação em Portugal. Opinião de Manuela Encarnação",
-      "source": "Público",
-      "date": "Sun, 20 Dec 2026 00:30:00 GMT",
-      "url": "https://www.publico.pt/2026/12/20/opiniao/opiniao/artes-nao-sao-saber-estruturante-2198628",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "b2758301",
-      "cat": "tecnologia",
-      "title": "Divergências , os sonhos de Portugal",
-      "summary": "Voltar a Divergências 40 anos depois poderia ser apenas a recuperação de uma memória sentimental ou um exercício de curiosidade arqueológica Opinião de Pedro Adão e Silva",
-      "source": "Público",
-      "date": "Sun, 20 Dec 2026 00:12:00 GMT",
-      "url": "https://www.publico.pt/2026/12/20/opiniao/opiniao/divergencias-sonhos-portugal-2198922",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "211f43db",
-      "cat": "tecnologia",
-      "title": "Os rebanhos caminham para o matadouro",
-      "summary": "Este tipo de democracia está a esgotar-se. Quase nada muda, e o que muda, em geral, é para piorar o que já estava mal. Talvez seja uma fase. Mas já vai longa e o fim vislumbra-se. Opinião de Domingos Lopes",
-      "source": "Público",
-      "date": "Sun, 20 Dec 2026 00:10:00 GMT",
-      "url": "https://www.publico.pt/2026/12/20/opiniao/opiniao/rebanhos-caminham-matadouro-2198643",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "fb191b6b",
+      "id": "b9a38a8a",
       "cat": "ciencia",
-      "title": "O colesterol, as estatinas e os relatos apócrifos",
-      "summary": "Nem todas as pessoas com colesterol alto precisam de estatinas; mas há uma responsabilidade acrescida de quem, em nome da ciência, leva alguém a abandonar um tratamento necessário",
+      "title": "Chinese Dream",
+      "summary": "Há várias décadas que a China compreendeu que, para se tornar uma potência tecnológica, teria primeiro de se tornar uma potência científica.",
+      "source": "Público",
+      "date": "Sun, 20 Dec 2026 08:30:00 GMT",
+      "url": "https://www.publico.pt/2026/12/20/ciencia/ensaio/chinese-dream-2197909",
+      "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "735b0494",
+      "cat": "tecnologia",
+      "title": "Mais de 20 manifestantes detidos em protesto em Israel",
+      "summary": "Vários milhares de apoiantes de Netanyahu reuniram-se no sábado em Telavive, a pedido do ex-primeiro-ministro israelita, para protestar contra o Governo de Gadi Eisenkot.",
       "source": "Observador",
-      "date": "Sun, 20 Dec 2026 00:15:26 +0000",
-      "url": "https://observador.pt/opiniao/o-colesterol-as-estatinas-e-os-relatos-apocrifos/",
-      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2020%2F10%2F28140759%2Fprofessor-victor-gil_presidente-spc_467x467_acf_cropped.jpg",
+      "date": "Sun, 20 Dec 2026 09:14:59 +0000",
+      "url": "https://observador.pt/liveblogs/ataques-russos-contra-zaporijia-provocam-pelo-menos-3-mortos-e-20-feridos/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:105/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/20035116/48324424.jpg",
       "score": 0.73
     },
     {
@@ -278,25 +234,36 @@
       "score": 0.73
     },
     {
-      "id": "52d7ac0c",
+      "id": "f974df5d",
+      "cat": "geral",
+      "title": "Remigração: eufemismo para higienizar deportações em massa e ganhar votos",
+      "summary": "",
+      "source": "Público",
+      "date": "Sun, 20 Dec 2026 10:14:21 GMT",
+      "url": "https://www.publico.pt/2026/12/20/newsletter/prova-dos-factos",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "1451a404",
       "cat": "tecnologia",
-      "title": "As notícias das 3h",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "title": "10h. Cedofeita e Penha de França com maior aumento de AL",
+      "summary": "Neste jornal, as regiões de Lisboa e Porto registaram um maior aumento de alojamento local. Ainda nesta edição, o Norte registou um maior número de ocorrências e protestos em França e Israel.",
       "source": "Observador",
-      "date": "Sun, 20 Dec 2026 03:13:41 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2530/",
+      "date": "Sun, 20 Dec 2026 10:11:22 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-10h-2561/",
       "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.7
     },
     {
-      "id": "8cad6f7e",
+      "id": "c9348354",
       "cat": "tecnologia",
-      "title": "1h. Ofensiva militar em Cuba pode acontecer ainda este mês",
-      "summary": "Dirigentes do regime cubano já pediram ajuda aos norte-americanos para abandonar o país. Ainda, foram detidas mais de 650 pessoas nas manifestações em França contra o aumento do custo de vida.",
+      "title": "Virgílio Gomes: \"Toda a gente inventa receitas\"",
+      "summary": "O gastrónomo despontou para o mundo dos sabores em criança, na altura em que as receitas eram transmitidas oralmente. Considera que há bons livros e bons chefs de cozinha, mas alerta para adulteração.",
       "source": "Observador",
-      "date": "Sun, 20 Dec 2026 01:15:31 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2479/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "date": "Sun, 20 Dec 2026 09:26:04 +0000",
+      "url": "https://observador.pt/programas/em-40-minutos/virgilio-gomes-toda-a-gente-inventa-receitas/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18120324/770-podcast-em-40-minutos-virgiliogom.jpg",
       "score": 0.7
     },
     {
