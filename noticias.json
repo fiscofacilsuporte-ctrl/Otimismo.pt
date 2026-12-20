@@ -1,5 +1,5 @@
 {
-  "last_update": "19/12/2026 21:07 UTC",
+  "last_update": "20/12/2026 04:38 UTC",
   "total": 30,
   "news": [
     {
@@ -58,6 +58,17 @@
       "score": 0.76
     },
     {
+      "id": "f51ff576",
+      "cat": "tecnologia",
+      "title": "Chefs Michelin ajudam Açores a elevar fasquia da restauração",
+      "summary": "Crescimento do turismo nos Açores aumentou a pressão sobre a restauração e trouxe novas exigências aos profissionais do setor. Técnicas aprendidas já estão a ser implementadas pelos chefs de cozinha.",
+      "source": "ECO",
+      "date": "Sun, 20 Dec 2026 00:01:32 +0000",
+      "url": "https://eco.sapo.pt/reportagem/chefs-com-estrela-michelin-ajudam-acores-a-elevar-fasquia-da-restauracao/",
+      "img": "https://eco.imgix.net/uploads/2026/12/cropped-2026-resumo-dia-2-07-1-scaled-1.jpg",
+      "score": 0.76
+    },
+    {
       "id": "59e1c052",
       "cat": "tecnologia",
       "title": "Viseu vai produzir avionetas do Texas Aircraft Group",
@@ -102,14 +113,14 @@
       "score": 0.76
     },
     {
-      "id": "ba5fe4ed",
+      "id": "a12d38f4",
       "cat": "ciencia",
-      "title": "Charting a comeback for one of Scotland's rarest birds",
-      "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+      "title": "Discovering birdsong's secret language during my painful year",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
       "source": "BBC News",
-      "date": "Wed, 16 Dec 2026 16:45:38 GMT",
-      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
+      "date": "Sun, 20 Dec 2026 00:17:49 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg",
       "score": 0.76
     },
     {
@@ -157,47 +168,47 @@
       "score": 0.76
     },
     {
-      "id": "a34ab0e6",
-      "cat": "tecnologia",
-      "title": "Márta Mészáros (1931-2026), a realizadora que focou os rostos para contar a História",
-      "summary": "Destaque na nova vaga do cinema de Leste dos anos 1970, autora de uma marcante trilogia onde se fundia o íntimo e o histórico, a ficção e o documental. Uma gigante do cinema europeu. Tinha 95 anos.",
+      "id": "505f8f87",
+      "cat": "cultura",
+      "title": "As artes não são um saber estruturante?",
+      "summary": "Não confundamos o progresso dos meios de que a humanidade dispõe com o progresso da própria humanidade. É também sobre esta distinção que deveria incidir a discussão do futuro da educação em Portugal. Opinião de Manuela Encarnação",
       "source": "Público",
-      "date": "Sat, 19 Dec 2026 19:49:34 GMT",
-      "url": "https://www.publico.pt/2026/12/19/culturaipsilon/noticia/marta-meszaros-19312026-realizadora-focou-rostos-contar-historia-2198934",
+      "date": "Sun, 20 Dec 2026 00:30:00 GMT",
+      "url": "https://www.publico.pt/2026/12/20/opiniao/opiniao/artes-nao-sao-saber-estruturante-2198628",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "d4feceb5",
+      "id": "b2758301",
       "cat": "tecnologia",
-      "title": "Na NBA, Neemias Queta aprendeu a regra de três simples",
-      "summary": "No basquetebol, como na matemática, a regra de três simples ajuda a resolver muita coisa. Com os lançamentos triplos, Queta adicionou uma dimensão ao seu jogo e não está fácil pará-lo – só com lesões.",
+      "title": "Divergências , os sonhos de Portugal",
+      "summary": "Voltar a Divergências 40 anos depois poderia ser apenas a recuperação de uma memória sentimental ou um exercício de curiosidade arqueológica Opinião de Pedro Adão e Silva",
       "source": "Público",
-      "date": "Sat, 19 Dec 2026 17:37:37 GMT",
-      "url": "https://www.publico.pt/2026/12/19/desporto/noticia/nba-neemias-queta-aprendeu-regra-tres-simples-2198567",
+      "date": "Sun, 20 Dec 2026 00:12:00 GMT",
+      "url": "https://www.publico.pt/2026/12/20/opiniao/opiniao/divergencias-sonhos-portugal-2198922",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "2247e32a",
+      "id": "211f43db",
       "cat": "tecnologia",
-      "title": "Inspiração no Dalai Lama cancela estreia de \"Dune\" na China",
-      "summary": "A revelação de que um traje de Timothée Chalamet foi inspirado nas vestes do líder tibetano exilado provocou cancelamentos em cadeia. Distribuidora pede desculpa e tenta salvar lançamento.",
-      "source": "Observador",
-      "date": "Sat, 19 Dec 2026 16:47:52 +0000",
-      "url": "https://observador.pt/2026/12/19/figurinos-inspirados-no-dalai-lama-fazem-com-que-estreia-de-dune-seja-cancelada-na-china/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3321:1864:nowe:0:190/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/19163542/gettyimages-2309877446.jpg",
+      "title": "Os rebanhos caminham para o matadouro",
+      "summary": "Este tipo de democracia está a esgotar-se. Quase nada muda, e o que muda, em geral, é para piorar o que já estava mal. Talvez seja uma fase. Mas já vai longa e o fim vislumbra-se. Opinião de Domingos Lopes",
+      "source": "Público",
+      "date": "Sun, 20 Dec 2026 00:10:00 GMT",
+      "url": "https://www.publico.pt/2026/12/20/opiniao/opiniao/rebanhos-caminham-matadouro-2198643",
+      "img": null,
       "score": 0.73
     },
     {
-      "id": "205a7ea1",
-      "cat": "tecnologia",
-      "title": "Quais as piores dores que um ser humano pode sentir?",
-      "summary": "Algumas das piores dores que podemos ter deixam marcas e envolvem enorme sofrimento. Umas são momentâneas, outras duram anos. Todas são sentidas de forma individual e o tratamento é personalizado.",
+      "id": "fb191b6b",
+      "cat": "ciencia",
+      "title": "O colesterol, as estatinas e os relatos apócrifos",
+      "summary": "Nem todas as pessoas com colesterol alto precisam de estatinas; mas há uma responsabilidade acrescida de quem, em nome da ciência, leva alguém a abandonar um tratamento necessário",
       "source": "Observador",
-      "date": "Sat, 19 Dec 2026 16:17:23 +0000",
-      "url": "https://observador.pt/especiais/colica-renal-dor-de-parto-lombalgia-cefaleia-quais-as-piores-dores-que-podemos-sentir/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2121:1192:nowe:0:111/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18174826/istock-1321296879.jpg",
+      "date": "Sun, 20 Dec 2026 00:15:26 +0000",
+      "url": "https://observador.pt/opiniao/o-colesterol-as-estatinas-e-os-relatos-apocrifos/",
+      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A467%3A467%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2020%2F10%2F28140759%2Fprofessor-victor-gil_presidente-spc_467x467_acf_cropped.jpg",
       "score": 0.73
     },
     {
@@ -212,6 +223,28 @@
       "score": 0.73
     },
     {
+      "id": "a1ee4299",
+      "cat": "tecnologia",
+      "title": "Paris Saint-Germain goleia Milizac e está nos 16 avos de final da Taça de França",
+      "summary": "O Paris Saint-Germain, recordista de conquistas, qualificou-se hoje para os 16 avos de final da Taça de França de futebol, ao golear fora o Saint-Pierre Milizac (6-0), do quinto escalão, num jogo disputado em Brest.",
+      "source": "RTP",
+      "date": "Sat, 19 Dec 2026 22:35:11 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/paris-saint-germain-goleia-milizac-e-esta-nos-16-avos-de-final-da-taca-de-franca_d1786831",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/61/61eebe703f3bab527f4d492bddeb8647.JPG?w=350&amp;q=50&amp;auto=format",
+      "score": 0.73
+    },
+    {
+      "id": "b09ec1e3",
+      "cat": "tecnologia",
+      "title": "Liga anuncia plano imediato e rigoroso de recuperação do relvado do estádio de Leiria",
+      "summary": "A Liga de futebol anunciou hoje &quot;um plano imediato e rigoroso&quot; de recuperação do relvado do estádio de Leiria, que será palco da Taça da Liga, e adiou um jogo do segundo escalão previsto para terça-feira.",
+      "source": "RTP",
+      "date": "Sat, 19 Dec 2026 22:07:18 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-nacional/liga-anuncia-plano-imediato-e-rigoroso-de-recuperacao-do-relvado-do-estadio-de-leiria_d1786827",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/80/80ae9994ba3a2891e1b41ec7843b751c.jpg?w=350&amp;q=50&amp;auto=format",
+      "score": 0.73
+    },
+    {
       "id": "2d06bb9e",
       "cat": "tecnologia",
       "title": "Sociedades de advogados geram mais de metade da faturação",
@@ -220,17 +253,6 @@
       "date": "Sat, 19 Dec 2026 18:40:02 +0000",
       "url": "https://eco.sapo.pt/2026/12/19/sociedades-de-advogados-geram-mais-de-metade-da-faturacao-da-advocacia-portuguesa/",
       "img": "https://eco.imgix.net/uploads/2026/10/cropped-modern-office-glasses-buildings-cityscape-blue-clear-sky-washington-dc-usa.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "06b7d843",
-      "cat": "tecnologia",
-      "title": "Quem é o Ediclube, o maior anunciante em Portugal?",
-      "summary": "O nome diz pouco, mas as marcas entram em casa todos os dias. O Ediclube, da Galeria.pt e das Selecções do Reader's Digest, lidera o investimento publicitário até outubro.",
-      "source": "ECO",
-      "date": "Sat, 19 Dec 2026 16:29:22 +0000",
-      "url": "https://eco.sapo.pt/2026/12/19/quem-e-o-ediclube-dono-do-readers-digest-e-o-maior-anunciante-em-portugal/",
-      "img": "https://eco.imgix.net/uploads/2017/06/cropped-televisao_tv.png",
       "score": 0.73
     },
     {
@@ -256,25 +278,25 @@
       "score": 0.73
     },
     {
-      "id": "2e104864",
+      "id": "52d7ac0c",
       "cat": "tecnologia",
-      "title": "Na fila do supermercado, a Sandra Hüller",
-      "summary": "Os acasos são como sonhos verosímeis, de repente, ali estava ela, a minha actriz favorita, a magnífica Sandra Hüller, vestida de preto, um pouco mais alta do que eu. Crónica de Cláudia Lucas Chéu",
-      "source": "Público",
-      "date": "Sat, 19 Dec 2026 20:53:00 GMT",
-      "url": "https://www.publico.pt/2026/12/19/p3/cronica/fila-supermercado-sandra-huller-2198715",
-      "img": null,
+      "title": "As notícias das 3h",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "source": "Observador",
+      "date": "Sun, 20 Dec 2026 03:13:41 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2530/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.7
     },
     {
-      "id": "bcd55a34",
+      "id": "8cad6f7e",
       "cat": "tecnologia",
-      "title": "Macron ganhou quase um milhão de euros no segundo mandato",
-      "summary": "O Presidente francês declarou ganhos de cerca de 975 mil euros ao longo do segundo mandato. Os rendimentos declarados vêm maioritariamente do salário enquanto chefe de Estado.",
+      "title": "1h. Ofensiva militar em Cuba pode acontecer ainda este mês",
+      "summary": "Dirigentes do regime cubano já pediram ajuda aos norte-americanos para abandonar o país. Ainda, foram detidas mais de 650 pessoas nas manifestações em França contra o aumento do custo de vida.",
       "source": "Observador",
-      "date": "Sat, 19 Dec 2026 17:55:52 +0000",
-      "url": "https://observador.pt/2026/12/19/macron-ganhou-quase-um-milhao-de-euros-desde-o-inicio-do-segundo-mandato/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1996:1122:nowe:0:211/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/10/18200039/47964490.jpg",
+      "date": "Sun, 20 Dec 2026 01:15:31 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2479/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.7
     },
     {
@@ -300,36 +322,14 @@
       "score": 0.7
     },
     {
-      "id": "0f65d2f8",
+      "id": "5ec114e9",
       "cat": "tecnologia",
-      "title": "Golfista Sofia Barroso Sá falha acesso ao Ladies European Tour",
-      "summary": "A golfista portuguesa Sofia Barroso Sá ficou hoje fora do &#039;cut&#039; da Escola de Qualificação, falhando assim a qualificação para o Ladies European Tour, principal circuito feminino europeu, na próxima temporada.",
+      "title": "Francisco Conceição marca para a Juventus e 'afunda' a Roma em Itália",
+      "summary": "Francisco Conceição marcou hoje para a Juventus no triunfo por 3-0 na visita à Roma, que, com a terceira derrota consecutiva, ficou mais longe da luta pelo título de futebol italiano, à 16.ª jornada.",
       "source": "RTP",
-      "date": "Sat, 19 Dec 2026 19:50:04 +0000",
-      "url": "https://www.rtp.pt/noticias/outras-modalidades/golfista-sofia-barroso-sa-falha-acesso-ao-ladies-european-tour_d1786793",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/a5/a5f230aabfbb06e333b7b9f49dcb82ce.jpg?w=350&amp;q=50&amp;auto=format",
-      "score": 0.7
-    },
-    {
-      "id": "d6483d16",
-      "cat": "tecnologia",
-      "title": "Liverpool vence Tottenham e entra provisoriamente no pódio da Liga inglesa",
-      "summary": "O Liverpool subiu hoje provisoriamente ao terceiro lugar da Liga inglesa de futebol, ao vencer na receção ao Tottenham (2-1), na 16.ª jornada, quebrando uma série de dois jogos sem ganhar na competição.",
-      "source": "RTP",
-      "date": "Sat, 19 Dec 2026 19:49:06 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/liverpool-vence-tottenham-e-entra-provisoriamente-no-podio-da-liga-inglesa_d1786795",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/ab/ab9ebb1da2772de82ec5fa895c0d6bdf.jpg?w=350&amp;q=50&amp;auto=format",
-      "score": 0.7
-    },
-    {
-      "id": "05765064",
-      "cat": "tecnologia",
-      "title": "AC Milan cede empate diante do Como e pode perder terceiro lugar em Itália",
-      "summary": "O AC Milan, de Rúben Amorim, empatou hoje 1-1 em casa com o Como, atrasando-se na perseguição à líder Lazio, e pode perder a terceira posição da Liga italiana de futebol à 16.ª jornada.",
-      "source": "RTP",
-      "date": "Sat, 19 Dec 2026 19:47:17 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/ac-milan-cede-empate-diante-do-como-e-pode-perder-terceiro-lugar-em-italia_d1786794",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/ac/acc103770d6040cc17bfad73c7536608.jpg?w=350&amp;q=50&amp;auto=format",
+      "date": "Sat, 19 Dec 2026 22:05:22 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/francisco-conceicao-marca-para-a-juventus-e-afunda-a-roma-em-italia_d1786826",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/f2/f229dce2c1c93940b9f210c1c2b539f3.jpg?w=350&amp;q=50&amp;auto=format",
       "score": 0.7
     }
   ]
