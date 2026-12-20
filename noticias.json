@@ -1,5 +1,5 @@
 {
-  "last_update": "20/12/2026 17:07 UTC",
+  "last_update": "20/12/2026 21:23 UTC",
   "total": 30,
   "news": [
     {
@@ -25,25 +25,14 @@
       "score": 0.79
     },
     {
-      "id": "85496f53",
-      "cat": "desporto",
-      "title": "Miguel Santos despede-se do Jiangsu LFC com terceiro lugar na Taça da China feminina",
-      "summary": "O treinador português Miguel Santos despediu-se do Jiangsu LFC, que conta no plantel com a futebolista portuguesa Tânia Mateus, com a conquista do terceiro lugar na Taça da China feminina, após vencer o campeão nacional Liaoning.",
-      "source": "RTP",
-      "date": "Sun, 20 Dec 2026 16:49:17 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/miguel-santos-despede-se-do-jiangsu-lfc-com-terceiro-lugar-na-taca-da-china-feminina_d1786943",
-      "img": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&amp;q=50&amp;auto=format",
-      "score": 0.76
-    },
-    {
-      "id": "09babc81",
-      "cat": "tecnologia",
-      "title": "Portugueses caem no primeiro combate do Masters de judo de 2026",
-      "summary": "Os judocas portugueses Jorge Fonseca, Rochele Nunes e Patrícia Sampaio foram hoje eliminados no primeiro combate no Masters de 2026, que decorre em Dushambé e no qual a representação nacional se despede com o ‘bronze’ de Taís Pina.",
-      "source": "RTP",
-      "date": "Sun, 20 Dec 2026 15:23:51 +0000",
-      "url": "https://www.rtp.pt/noticias/outras-modalidades/portugueses-caem-no-primeiro-combate-do-masters-de-judo-de-2026_d1786928",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/e3/e347a2699c13dddb8a3d641003876637.jpg?w=350&amp;q=50&amp;auto=format",
+      "id": "bfa828a6",
+      "cat": "ciencia",
+      "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
+      "summary": "Walnuts have been linked to lowering cholesterol, boosting heart health, and may could even prevent Alzheimer’s disease. Now, a new study shows that eating the tree nut can lower the risk of diabetes. Researchers at Harvard found that regularly munching the festive favorite is linked to particular g",
+      "source": "Good News Network",
+      "date": "Sun, 20 Dec 2026 17:21:55 +0000",
+      "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Walnuts-in-bowl-SWNS.jpeg",
       "score": 0.76
     },
     {
@@ -66,17 +55,6 @@
       "date": "Fri, 18 Dec 2026 14:00:32 +0000",
       "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
       "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cocodrilo-74-scaled-1.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "36a04ca2",
-      "cat": "ciencia",
-      "title": "Good News in History, December 18",
-      "summary": "31 years ago today, the Chauvet-Pont-d&#8217;Arc Caves were discovered in southern France containing remarkable cave paintings that are roughly 32,000 years old, the earliest-known and best-preserved cave art and engravings in the world. The site, located on a limestone cliff above the former bed of",
-      "source": "Good News Network",
-      "date": "Fri, 18 Dec 2026 08:00:00 +0000",
-      "url": "https://www.goodnewsnetwork.org/events061218/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2015/01/Chauvet-horses-cave-painting-pubdomain.jpg",
       "score": 0.76
     },
     {
@@ -135,25 +113,102 @@
       "score": 0.76
     },
     {
-      "id": "4416126b",
-      "cat": "ambiente",
-      "title": "A natureza humana segundo Darwin, Nietzsche, Locke ou Engels",
-      "summary": "Ao longo do século XIX, multiplicaram-se as obras sobre a natureza de homens e animais, mas nenhuma foi tão importante como \"A origem das espécies\", de Charles Darwin, com ondas de choque até hoje.",
-      "source": "Observador",
-      "date": "Sun, 20 Dec 2026 15:43:36 +0000",
-      "url": "https://observador.pt/especiais/reflexoes-sobre-homens-e-bestas-parte-4-a-natureza-humana-segundo-darwin-nietzsche-locke-ou-engels/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:3741:2105:nowe:42:334/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/18104026/gustave-courbet-selbstportrat-mit-schwarzem-hund.jpg",
+      "id": "8d2e00a3",
+      "cat": "tecnologia",
+      "title": "Senado dos EUA quer chips de IA rastreados e aprova travão da venda à China",
+      "summary": "Pacote de restrições de exportação foi aprovado e prevê penalizações para países que não colaborem com o cerco tecnológico dos EUA contra países que considera adversários.",
+      "source": "Público",
+      "date": "Sun, 20 Dec 2026 19:52:26 GMT",
+      "url": "https://www.publico.pt/2026/12/20/enter/noticia/senado-eua-quer-chips-ia-rastreados-aprova-travao-venda-china-2198973",
+      "img": null,
       "score": 0.73
     },
     {
-      "id": "3c0c9b16",
+      "id": "222d49d7",
       "cat": "tecnologia",
-      "title": "Bombeiros vão ter comando próprio distrital e nacional",
-      "summary": "O ministro anunciou também que \"está pronto\" o diploma que prevê a criação de uma carreira para os bombeiros contratados pelas associações humanitárias.",
+      "title": "“Cortar no investimento público é fácil, as consequências não se sentem hoje”",
+      "summary": "Miguel Faria e Castro, economista na Reserva Federal de St. Louis, alerta para os riscos que a economia portuguesa corre com os juros mais altos e com a erosão do capital público dos últimos anos.",
+      "source": "Público",
+      "date": "Sun, 20 Dec 2026 18:26:10 GMT",
+      "url": "https://www.publico.pt/2026/12/20/economia/entrevista/cortar-investimento-publico-facil-consequencias-nao-sentem-hoje-2198870",
+      "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "946b348b",
+      "cat": "tecnologia",
+      "title": "Bombeiros insistem que Governo está “a ficar sem tempo” para pôr em prática nova lei orgânica da protecção civil",
+      "summary": "Liga dos Bombeiros de Portugal diz que seria “lamentável” ter o diploma aprovado mas não o conseguir implementar antes da próxima época de incêndios.",
+      "source": "Público",
+      "date": "Sun, 20 Dec 2026 18:06:52 GMT",
+      "url": "https://www.publico.pt/2026/12/20/sociedade/noticia/bombeiros-insistem-governo-ficar-tempo-pratica-nova-lei-organica-proteccao-civil-2198968",
+      "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "db7d5392",
+      "cat": "tecnologia",
+      "title": "França conquista título europeu feminino de andebol",
+      "summary": "A França soma assim o segundo europeu, depois de o ter conquistado pela primeira vez em 2018. Este domingo bateu a Alemanha por 28-18 na Polónia.",
+      "source": "Observador",
+      "date": "Sun, 20 Dec 2026 19:42:32 +0000",
+      "url": "https://observador.pt/2026/12/20/franca-domina-a-alemanha-e-conquista-titulo-europeu-feminino-de-andebol/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:105/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/20192301/48326990.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "f3675673",
+      "cat": "cultura",
+      "title": "Reconquista diz ter 7.500 assinaturas para formar partido",
+      "summary": "Já com as assinaturas necessários, o movimento Reconquista pretende entrar com processo formal de pedido de constituição de partido junto do Tribunal Constitucional em janeiro de 2027.",
+      "source": "Observador",
+      "date": "Sun, 20 Dec 2026 19:13:27 +0000",
+      "url": "https://observador.pt/2026/12/20/movimento-reconquista-diz-ter-reunido-7-500-assinaturas-para-criar-partido-politico/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2723:1524:nowe:652:136/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/11/30213931/gettyimages-2215564226-scaled.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "f5627b56",
+      "cat": "tecnologia",
+      "title": "André Ventura teve alta hospitalar depois de cirurgia",
+      "summary": "O presidente do Chega teve alta hospitalar neste domingo. Diz continuar com dores e que seguirá as indicações médicas na recuperação antes de regressar à atividade política efetiva.",
+      "source": "Observador",
+      "date": "Sun, 20 Dec 2026 19:09:33 +0000",
+      "url": "https://observador.pt/2026/12/20/andre-ventura-teve-alta-hospitalar-depois-de-cirurgia-vai-continuar-recuperacao-mas-diz-querer-regressar-a-atividade-rapidamente/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1400:787:nowe:0:369/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/20190651/ventura-hospital.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "02368bfc",
+      "cat": "tecnologia",
+      "title": "“E-car” português BEN vai custar 10 mil euros. Os primeiros 500 chegam em 2027",
+      "summary": "O preço-base do primeiro elétrico português, que poderá ser conduzido a partir dos 16 anos, será aplicado até às cinco mil unidades produzidas.",
       "source": "Jornal de Negócios",
-      "date": "Sun, 20 Dec 2026 16:30:19 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/bombeiros-vao-ter-comando-proprio-distrital-e-nacional",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-20-16-29-48-534985.jpg",
+      "date": "Sun, 20 Dec 2026 19:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/e-car-portugues-ben-vai-custar-10-mil-euros-os-primeiros-500-chegam-em-2027",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-18-17-22-18-534940.png",
+      "score": 0.73
+    },
+    {
+      "id": "a41a20d1",
+      "cat": "tecnologia",
+      "title": "Reconquista diz ter reunido assinaturas suficientes para criar partido político",
+      "summary": "Partido de extrema-direita tenciona entregar assinaturas no Tribunal Constitucional já em janeiro.",
+      "source": "Jornal de Negócios",
+      "date": "Sun, 20 Dec 2026 19:17:21 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/reconquista-diz-ter-reunido-assinaturas-suficientes-para-criar-partido-politico",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-20-19-15-58-534995.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "afd8cef4",
+      "cat": "tecnologia",
+      "title": "IATI Seguros estima crescer 15% em 2027",
+      "summary": "A companhia de seguros de viagens teve o seu melhor mês em novembro, após um impulso em março e julho. Depois de um crescimento de 25% em 2025, a mediadora admite continuar uma trajetória positiva.",
+      "source": "Jornal de Negócios",
+      "date": "Sun, 20 Dec 2026 19:00:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/iati-seguros-estima-crescer-15-em-2027",
+      "img": "https://cdn.jornaldenegocios.pt/images/2024-12/img_100x100uu2024-12-05-14-55-05-491487.jpg",
       "score": 0.73
     },
     {
@@ -168,14 +223,47 @@
       "score": 0.73
     },
     {
-      "id": "43c8c857",
+      "id": "3db97b40",
       "cat": "tecnologia",
-      "title": "Autogolo de Gonçalo Silva dita vitória do Leixões nos 'descontos'",
-      "summary": "O Leixões regressou hoje às vitórias na II Liga portuguesa de futebol, ao bater em casa o Farense, por 1-0, com um autogolo de Gonçalo Silva em período de compensação, na 15.ª jornada.",
+      "title": "Rio Ave recebe Benfica. Equipa de Vasco Seabra não perde há três jogos",
+      "summary": "O Benfica defronta o Rio Ave e procura a oitava vitoria consecutiva na Liga.",
       "source": "RTP",
-      "date": "Sun, 20 Dec 2026 16:46:42 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-nacional/autogolo-de-goncalo-silva-dita-vitoria-do-leixoes-nos-descontos_d1786941",
-      "img": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&amp;q=50&amp;auto=format",
+      "date": "Sun, 20 Dec 2026 21:17:48 +0000",
+      "url": "https://www.rtp.pt/noticias/desporto/rio-ave-recebe-benfica-equipa-de-vasco-seabra-nao-perde-ha-tres-jogos_v1786986",
+      "img": "https://cdn-images.rtp.pt/icm/images/82/82877ca8378b6f0b20f9e33b286721a0_N.jpg?",
+      "score": 0.73
+    },
+    {
+      "id": "582b34c7",
+      "cat": "tecnologia",
+      "title": "Atlético de Madrid vence Celta de Vigo e regressa aos triunfos na Liga espanhola",
+      "summary": "O Atlético de Madrid regressou hoje às vitórias na Liga espanhola de futebol, ao derrotar fora o Celta de Vigo (2-0), na 17.ª jornada, quebrando uma série de três jogos sem vencer na prova.",
+      "source": "RTP",
+      "date": "Sun, 20 Dec 2026 21:07:20 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/atletico-de-madrid-vence-celta-de-vigo-e-regressa-aos-triunfos-na-liga-espanhola_d1786981",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/34/34441f0be11e1ed61acde9c5cbc05208.JPG?w=350&amp;q=50&amp;auto=format",
+      "score": 0.73
+    },
+    {
+      "id": "a4cc41a7",
+      "cat": "desporto",
+      "title": "Líder Arsenal vence e deixa Manchester United no último lugar da Liga inglesa",
+      "summary": "O campeão Arsenal manteve hoje distâncias na liderança isolada da Liga inglesa de futebol, ao vencer na receção ao Manchester United (3-2), no clássico da 16.ª jornada, confirmando a queda do rival Manchester United para o último lugar.",
+      "source": "RTP",
+      "date": "Sun, 20 Dec 2026 20:03:30 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/lider-arsenal-vence-e-deixa-manchester-united-no-ultimo-lugar-da-liga-inglesa_d1786961",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/9b/9b24dc3b235a9a64c7840ca780050835.jpg?w=350&amp;q=50&amp;auto=format",
+      "score": 0.73
+    },
+    {
+      "id": "3522e6de",
+      "cat": "tecnologia",
+      "title": "Chega critica Montenegro sobre detenção de jornalista",
+      "summary": "O Chega criticouo silêncio do primeiro-ministro sobre a detenção de um jornalista, considerando o caso \"demasiado grave\" para o Governo não se pronunciar, e admitiu chamar Luís Neves ao parlamento.",
+      "source": "ECO",
+      "date": "Sun, 20 Dec 2026 17:39:24 +0000",
+      "url": "https://eco.sapo.pt/2026/12/20/chega-critica-silencio-de-montenegro-sobre-detencao-de-jornalista/",
+      "img": "https://eco.imgix.net/uploads/2026/11/cropped-doc202611214817151320261121phc57.jpg",
       "score": 0.73
     },
     {
@@ -187,17 +275,6 @@
       "date": "Sun, 20 Dec 2026 15:48:38 +0000",
       "url": "https://eco.sapo.pt/2026/12/20/marcelo-rebelo-de-sousa-elogia-seguro-pelo-primeiro-ano-de-mandato/",
       "img": "https://eco.imgix.net/uploads/2026/12/cropped-48325429-scaled-1.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "5b7f11d8",
-      "cat": "economia",
-      "title": "Lucro das seguradoras sobe 16,7% apesar das tempestades",
-      "summary": "O lucro das empresas de seguros aumentou 16,7% no primeiro semestre, atingindo 488 milhões de euros, apesar do impacto negativo das tempestades de fevereiro no segmento Não Vida, divulgou o regulador.",
-      "source": "ECO",
-      "date": "Sun, 20 Dec 2026 12:19:41 +0000",
-      "url": "https://eco.sapo.pt/2026/12/20/lucro-de-seguradoras-sobe-167-para-488-milhoes-de-euros-ate-junho-apesar-das-tempestades/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-46494079-scaled-1.jpg",
       "score": 0.73
     },
     {
@@ -223,83 +300,6 @@
       "score": 0.73
     },
     {
-      "id": "e89d3001",
-      "cat": "tecnologia",
-      "title": "Bombeiros vão passar a ter comando próprio nacional e distrital",
-      "summary": "Lei orgânica da Autoridade Nacional de Emergência e Protecção Civil prevê existência de cinco direcções regionais que vão agrupar os distritos. Lei está pronta, mas não se sabe quando será aprovada.",
-      "source": "Público",
-      "date": "Sun, 20 Dec 2026 16:06:10 GMT",
-      "url": "https://www.publico.pt/2026/12/20/sociedade/noticia/bombeiros-vao-passar-comando-proprio-nacional-distrital-2198963",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "5cb04833",
-      "cat": "tecnologia",
-      "title": "Os cinco melhores filmes de 2026 para o Ípsilon",
-      "summary": "De NAZA a Gradiva : eis os cinco melhores filmes do ano para os cr&iacute;ticos do &Iacute;psilon, apresentados por Vasco C&acirc;mara.",
-      "source": "Público",
-      "date": "Sun, 20 Dec 2026 16:05:00 GMT",
-      "url": "https://www.publico.pt/2026/12/20/video/cinco-melhores-filmes-2026-ipsilon-20261220-152842",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "7cfc2d17",
-      "cat": "tecnologia",
-      "title": "Carneiro propõe Serviço Nacional de Habitação Acessível e promete combater lei das rendas",
-      "summary": "José Luís Carneiro quer fazer da habitação uma prioridade do PS em 2027 e promete uma alternativa às políticas do Governo, que acusa de agravar os custos para os jovens e as famílias.",
-      "source": "Público",
-      "date": "Sun, 20 Dec 2026 15:50:33 GMT",
-      "url": "https://www.publico.pt/2026/12/20/politica/noticia/carneiro-propoe-servico-nacional-habitacao-acessivel-promete-combater-lei-rendas-2198961",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "7f86e894",
-      "cat": "tecnologia",
-      "title": "Talibãs levantam restrições a levantamentos em bancos",
-      "summary": "As autoridades do Afeganistão levantaram as restrições aos levantamentos de dinheiro de contas bancárias comerciais impostas após o seu regresso ao poder, em 2021.",
-      "source": "Observador",
-      "date": "Sun, 20 Dec 2026 15:40:42 +0000",
-      "url": "https://observador.pt/2026/12/20/talibas-levantam-restricoes-a-levantamentos-em-bancos-afegaos-apos-cinco-anos/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:25/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/20142136/44617183.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "1ada6876",
-      "cat": "cultura",
-      "title": "Natal também é oportunidade para diálogo com outras culturas",
-      "summary": "Presidente da Comissão Episcopal da Educação Cristã e da Doutrina da Fé considerou que o Natal é uma oportunidade para o diálogo inter-religioso e para afirmar a identidade cristã.",
-      "source": "Observador",
-      "date": "Sun, 20 Dec 2026 15:40:36 +0000",
-      "url": "https://observador.pt/2026/12/20/natal-tambem-e-oportunidade-para-dialogo-com-outras-culturas-e-religioes/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2297:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/07/05114804/igor-martins-veloriodiogojota-05-044-1-scaled.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "ce3cf189",
-      "cat": "tecnologia",
-      "title": "PS quer criar Serviço Nacional de Habitação Acessível",
-      "summary": "A habitação vai continuar a ser uma das \"linhas de força do trabalho político\" do PS em 2027, garante José Luís Carneiro.",
-      "source": "Jornal de Negócios",
-      "date": "Sun, 20 Dec 2026 16:32:42 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/habitacao/detalhe/ps-quer-criar-servico-nacional-de-habitacao-acessivel",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-20-16-32-17-534986.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "564bf40b",
-      "cat": "tecnologia",
-      "title": "Líder do PS diz que detenção de jornalista da CMTV em serviço é \"inaceitável\"",
-      "summary": "Na sexta-feira, um jornalista do canal de televisão foi detido, durante a cobertura de um assalto em Cascais, no distrito de Lisboa.",
-      "source": "Jornal de Negócios",
-      "date": "Sun, 20 Dec 2026 15:02:00 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/lider-do-ps-diz-que-detencao-de-jornalista-da-cmtv-em-servico-e-inaceitavel",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-20-15-13-23-534983.jpg",
-      "score": 0.7
-    },
-    {
       "id": "c8ced442",
       "cat": "tecnologia",
       "title": "Soldados ingénuos, como formigas no Chapitô",
@@ -322,14 +322,14 @@
       "score": 0.7
     },
     {
-      "id": "31002b30",
+      "id": "5b5cf626",
       "cat": "tecnologia",
-      "title": "Resseguro mais barato em 2027, mas Portugal pode ser exceção",
-      "summary": "A abundância de capital e os bons resultados técnicos estão a descer os preços internacionais pelo terceiro ano consecutivo. Em Portugal, as tempestades de 2026 vão levar a custos adicionais.",
+      "title": "\"Seguro quase à Marcelo\" em visita a presépio",
+      "summary": "Não fosse o facto de não ter falado à comunicação social e poder-se-ia dizer que foi um \"Seguro à Marcelo\" que visitou um presépio em Braga, distribuindo beijos e tirando centenas de fotos com o povo.",
       "source": "ECO",
-      "date": "Sun, 20 Dec 2026 16:39:22 +0000",
-      "url": "https://eco.sapo.pt/2026/12/20/resseguro-mundial-sera-mais-barato-em-2027-mas-tempestade-kristin-torna-portugal-uma-excecao/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-cheias-nepal-scaled-1.jpg",
+      "date": "Sun, 20 Dec 2026 20:33:22 +0000",
+      "url": "https://eco.sapo.pt/2026/12/20/seguro-quase-a-marcelo-distribui-beijos-e-tira-fotos-em-visita-a-presepio/",
+      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48326879-scaled-1.jpg",
       "score": 0.7
     }
   ]
