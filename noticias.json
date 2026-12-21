@@ -1,5 +1,5 @@
 {
-  "last_update": "20/12/2026 21:23 UTC",
+  "last_update": "21/12/2026 05:05 UTC",
   "total": 30,
   "news": [
     {
@@ -23,6 +23,17 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
       "img": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
       "score": 0.79
+    },
+    {
+      "id": "63bb215f",
+      "cat": "economia",
+      "title": "O filhos que não temos e os imigrantes que não queremos",
+      "summary": "Quando se deixa de ter filhos como é que se mantém o crescimento económico e a sustentabilidade do sistema de pensões? A solução não assumida - mais imigrantes - é politica e culturalmente explosiva.",
+      "source": "Observador",
+      "date": "Mon, 21 Dec 2026 00:25:09 +0000",
+      "url": "https://observador.pt/opiniao/os-filhos-que-nao-temos-e-os-imigrantes-que-nao-queremos/",
+      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2133%3A2133%3Anowe%3A182%3A478%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F05%2F04170552%2Fjose-manuel-fernandes.jpg",
+      "score": 0.76
     },
     {
       "id": "bfa828a6",
@@ -113,69 +124,25 @@
       "score": 0.76
     },
     {
-      "id": "8d2e00a3",
+      "id": "8fa2903f",
       "cat": "tecnologia",
-      "title": "Senado dos EUA quer chips de IA rastreados e aprova travão da venda à China",
-      "summary": "Pacote de restrições de exportação foi aprovado e prevê penalizações para países que não colaborem com o cerco tecnológico dos EUA contra países que considera adversários.",
-      "source": "Público",
-      "date": "Sun, 20 Dec 2026 19:52:26 GMT",
-      "url": "https://www.publico.pt/2026/12/20/enter/noticia/senado-eua-quer-chips-ia-rastreados-aprova-travao-venda-china-2198973",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "222d49d7",
-      "cat": "tecnologia",
-      "title": "“Cortar no investimento público é fácil, as consequências não se sentem hoje”",
-      "summary": "Miguel Faria e Castro, economista na Reserva Federal de St. Louis, alerta para os riscos que a economia portuguesa corre com os juros mais altos e com a erosão do capital público dos últimos anos.",
-      "source": "Público",
-      "date": "Sun, 20 Dec 2026 18:26:10 GMT",
-      "url": "https://www.publico.pt/2026/12/20/economia/entrevista/cortar-investimento-publico-facil-consequencias-nao-sentem-hoje-2198870",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "946b348b",
-      "cat": "tecnologia",
-      "title": "Bombeiros insistem que Governo está “a ficar sem tempo” para pôr em prática nova lei orgânica da protecção civil",
-      "summary": "Liga dos Bombeiros de Portugal diz que seria “lamentável” ter o diploma aprovado mas não o conseguir implementar antes da próxima época de incêndios.",
-      "source": "Público",
-      "date": "Sun, 20 Dec 2026 18:06:52 GMT",
-      "url": "https://www.publico.pt/2026/12/20/sociedade/noticia/bombeiros-insistem-governo-ficar-tempo-pratica-nova-lei-organica-proteccao-civil-2198968",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "db7d5392",
-      "cat": "tecnologia",
-      "title": "França conquista título europeu feminino de andebol",
-      "summary": "A França soma assim o segundo europeu, depois de o ter conquistado pela primeira vez em 2018. Este domingo bateu a Alemanha por 28-18 na Polónia.",
+      "title": "00h. Santa Clara empata 1-1 com Vitória de Guimarães",
+      "summary": "O Santa Clara mantém-se no 4.º lugar, com 26 pontos, enquanto o Vitória de Guimarães é 13.º, com 15. Ainda, BE quer ouvir ministros da Justiça e Administração Interna no Parlamento.",
       "source": "Observador",
-      "date": "Sun, 20 Dec 2026 19:42:32 +0000",
-      "url": "https://observador.pt/2026/12/20/franca-domina-a-alemanha-e-conquista-titulo-europeu-feminino-de-andebol/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:105/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/20192301/48326990.jpg",
+      "date": "Mon, 21 Dec 2026 00:19:00 +0000",
+      "url": "https://observador.pt/programas/noticiario/00h-santa-clara-empata-1-1-com-vitoria-de-guimaraes/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.73
     },
     {
-      "id": "f3675673",
-      "cat": "cultura",
-      "title": "Reconquista diz ter 7.500 assinaturas para formar partido",
-      "summary": "Já com as assinaturas necessários, o movimento Reconquista pretende entrar com processo formal de pedido de constituição de partido junto do Tribunal Constitucional em janeiro de 2027.",
-      "source": "Observador",
-      "date": "Sun, 20 Dec 2026 19:13:27 +0000",
-      "url": "https://observador.pt/2026/12/20/movimento-reconquista-diz-ter-reunido-7-500-assinaturas-para-criar-partido-politico/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2723:1524:nowe:652:136/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/11/30213931/gettyimages-2215564226-scaled.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "f5627b56",
+      "id": "dd357fb4",
       "cat": "tecnologia",
-      "title": "André Ventura teve alta hospitalar depois de cirurgia",
-      "summary": "O presidente do Chega teve alta hospitalar neste domingo. Diz continuar com dores e que seguirá as indicações médicas na recuperação antes de regressar à atividade política efetiva.",
-      "source": "Observador",
-      "date": "Sun, 20 Dec 2026 19:09:33 +0000",
-      "url": "https://observador.pt/2026/12/20/andre-ventura-teve-alta-hospitalar-depois-de-cirurgia-vai-continuar-recuperacao-mas-diz-querer-regressar-a-atividade-rapidamente/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1400:787:nowe:0:369/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/20190651/ventura-hospital.jpg",
+      "title": "Como ajudar o inimigo",
+      "summary": "Qual a vantagem de ilegalizar a AfD? Nenhuma. Um eventual sucesso dos contestatários só serviria para acicatar os apoiantes do partido.",
+      "source": "Jornal de Negócios",
+      "date": "Sun, 20 Dec 2026 21:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/como-ajudar-o-inimigo",
+      "img": "https://cdn.jornaldenegocios.pt/images/2016-10/img_394x514uu2016-10-13-12-16-00-296266.png",
       "score": 0.73
     },
     {
@@ -201,17 +168,6 @@
       "score": 0.73
     },
     {
-      "id": "afd8cef4",
-      "cat": "tecnologia",
-      "title": "IATI Seguros estima crescer 15% em 2027",
-      "summary": "A companhia de seguros de viagens teve o seu melhor mês em novembro, após um impulso em março e julho. Depois de um crescimento de 25% em 2025, a mediadora admite continuar uma trajetória positiva.",
-      "source": "Jornal de Negócios",
-      "date": "Sun, 20 Dec 2026 19:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/iati-seguros-estima-crescer-15-em-2027",
-      "img": "https://cdn.jornaldenegocios.pt/images/2024-12/img_100x100uu2024-12-05-14-55-05-491487.jpg",
-      "score": 0.73
-    },
-    {
       "id": "a12d86fd",
       "cat": "tecnologia",
       "title": "Morreu Arnaldo Trindade, histórico editor de música e fundador da Orfeu",
@@ -220,6 +176,17 @@
       "date": "Mon, 08 Jan 2024 14:49:00 Z",
       "url": "https://www.tsf.pt/portugal/sociedade/morreu-arnaldo-trindade-fundador-da-orfeu-17625516.html",
       "img": "https://static.globalnoticias.pt/tsf/image.jpg?brand=TSF&type=generate&guid=f1efa3b6-8573-4486-b03d-10ae87867f13&w=600&h=232&t=20240201072011",
+      "score": 0.73
+    },
+    {
+      "id": "44263ee5",
+      "cat": "tecnologia",
+      "title": "Benfica faz 'dobradinha' nos nacionais de piscina curta",
+      "summary": "O Benfica sagrou-se hoje campeão português de piscina curta, tanto em masculinos como em femininos, repetindo em Albufeira, o êxito que havia alcançado na época passada e em 2024.",
+      "source": "RTP",
+      "date": "Sun, 20 Dec 2026 22:14:20 +0000",
+      "url": "https://www.rtp.pt/noticias/natacao/benfica-faz-dobradinha-nos-nacionais-de-piscina-curta_d1786991",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/e4/e4fdae44e7e9483e0f2ef67b0c405cd6.jpg?w=350&amp;q=50&amp;auto=format",
       "score": 0.73
     },
     {
@@ -245,36 +212,47 @@
       "score": 0.73
     },
     {
-      "id": "a4cc41a7",
-      "cat": "desporto",
-      "title": "Líder Arsenal vence e deixa Manchester United no último lugar da Liga inglesa",
-      "summary": "O campeão Arsenal manteve hoje distâncias na liderança isolada da Liga inglesa de futebol, ao vencer na receção ao Manchester United (3-2), no clássico da 16.ª jornada, confirmando a queda do rival Manchester United para o último lugar.",
-      "source": "RTP",
-      "date": "Sun, 20 Dec 2026 20:03:30 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/lider-arsenal-vence-e-deixa-manchester-united-no-ultimo-lugar-da-liga-inglesa_d1786961",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/9b/9b24dc3b235a9a64c7840ca780050835.jpg?w=350&amp;q=50&amp;auto=format",
+      "id": "6d6f9eda",
+      "cat": "economia",
+      "title": "Portugal é a terceira melhor economia de 2026",
+      "summary": "Portugal ocupa o terceiro lugar no ranking anual do The Economist, atrás da Eslovénia e da Coreia do Sul. Crescimento económico e disciplina orçamental sustentam a posição portuguesa.",
+      "source": "ECO",
+      "date": "Mon, 21 Dec 2026 00:30:19 +0000",
+      "url": "https://eco.sapo.pt/2026/12/21/portugal-e-a-terceira-melhor-economia-de-2026/",
+      "img": "https://eco.imgix.net/uploads/2026/01/cropped-6p1a5225.jpg",
       "score": 0.73
     },
     {
-      "id": "3522e6de",
-      "cat": "tecnologia",
-      "title": "Chega critica Montenegro sobre detenção de jornalista",
-      "summary": "O Chega criticouo silêncio do primeiro-ministro sobre a detenção de um jornalista, considerando o caso \"demasiado grave\" para o Governo não se pronunciar, e admitiu chamar Luís Neves ao parlamento.",
+      "id": "e5a0cabe",
+      "cat": "ambiente",
+      "title": "Carreiras Primeiro, S.A.",
+      "summary": "Ao passageiro parado em Casa Branca não interessa de quem é o comboio, interessa que, se este falhar, outro operador o queira levar a horas",
       "source": "ECO",
-      "date": "Sun, 20 Dec 2026 17:39:24 +0000",
-      "url": "https://eco.sapo.pt/2026/12/20/chega-critica-silencio-de-montenegro-sobre-detencao-de-jornalista/",
-      "img": "https://eco.imgix.net/uploads/2026/11/cropped-doc202611214817151320261121phc57.jpg",
+      "date": "Mon, 21 Dec 2026 00:01:23 +0000",
+      "url": "https://eco.sapo.pt/opiniao/carreiras-primeiro-s-a/",
+      "img": "https://ecoonline.s3.amazonaws.com/uploads/2024/05/ricardo-valente_opiniao.png",
       "score": 0.73
     },
     {
-      "id": "f2169aab",
-      "cat": "tecnologia",
-      "title": "Marcelo elogia Seguro pelo primeiro ano de mandato",
-      "summary": "O primeiro ano de mandato de António José Seguro como Presidente foi \"pautado pela notável e escrupulosa primazia dos valores constitucionais\", disse o antecessor, Marcelo Rebelo de Sousa.",
+      "id": "99ace16e",
+      "cat": "economia",
+      "title": "Juros dos EUA mudam apostas nos mercados emergentes",
+      "summary": "A valorização do dólar e a subida dos juros norte-americanos levam as grandes gestoras de ativos a serem mais seletivas nos investimentos em dívida dos mercados emergentes em 2027.",
       "source": "ECO",
-      "date": "Sun, 20 Dec 2026 15:48:38 +0000",
-      "url": "https://eco.sapo.pt/2026/12/20/marcelo-rebelo-de-sousa-elogia-seguro-pelo-primeiro-ano-de-mandato/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48325429-scaled-1.jpg",
+      "date": "Sun, 20 Dec 2026 21:36:46 +0000",
+      "url": "https://eco.sapo.pt/2026/12/20/juros-dos-eua-mudam-apostas-nos-mercados-emergentes/",
+      "img": "https://eco.imgix.net/uploads/2025/04/cropped-stocks_volatility.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "f4cf6fea",
+      "cat": "tecnologia",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "source": "BBC News",
+      "date": "Mon, 21 Dec 2026 02:09:25 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
       "score": 0.73
     },
     {
@@ -289,15 +267,48 @@
       "score": 0.73
     },
     {
-      "id": "22001197",
+      "id": "0e46ec68",
       "cat": "tecnologia",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "source": "BBC News",
-      "date": "Thu, 17 Dec 2026 16:38:34 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
-      "score": 0.73
+      "title": "O Coração Ainda Bate. O que é o amor?",
+      "summary": "O amor é um espaço em branco. Cabe tanto ali.",
+      "source": "Público",
+      "date": "Mon, 21 Dec 2026 00:20:28 GMT",
+      "url": "https://www.publico.pt/2026/12/21/impar/podcast/coracao-bate-amor-2198984",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "3e4d0d13",
+      "cat": "tecnologia",
+      "title": "Não é preciso construir mais casas",
+      "summary": "Há que intervir prioritariamente no parque edificado existente.",
+      "source": "Público",
+      "date": "Mon, 21 Dec 2026 00:15:00 GMT",
+      "url": "https://www.publico.pt/2026/12/21/opiniao/opiniao/nao-preciso-construir-casas-2198359",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "8dd00046",
+      "cat": "tecnologia",
+      "title": "O património municipal de braço dado com a cultura",
+      "summary": "Dois exemplos recentes mostram bem como o património municipal pode e deve ser um instrumento decisivo para a afirmação das políticas culturais em Lisboa.",
+      "source": "Público",
+      "date": "Mon, 21 Dec 2026 00:10:00 GMT",
+      "url": "https://www.publico.pt/2026/12/21/opiniao/opiniao/patrimonio-municipal-braco-dado-cultura-2198665",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "2baa5e3c",
+      "cat": "tecnologia",
+      "title": "As notícias das 4h",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "source": "Observador",
+      "date": "Mon, 21 Dec 2026 04:14:26 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2494/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "score": 0.7
     },
     {
       "id": "c8ced442",
@@ -319,17 +330,6 @@
       "date": "Tue, 09 Jan 2024 07:30:00 Z",
       "url": "https://www.tsf.pt/portugal/cultura/dancar-com-voz-os-sons-do-corpo-17627520.html",
       "img": "https://static.globalnoticias.pt/tsf/image.jpg?brand=TSF&type=generate&guid=c60ff793-efb2-4627-b086-918048a763aa&w=600&h=232&t=20240201072011",
-      "score": 0.7
-    },
-    {
-      "id": "5b5cf626",
-      "cat": "tecnologia",
-      "title": "\"Seguro quase à Marcelo\" em visita a presépio",
-      "summary": "Não fosse o facto de não ter falado à comunicação social e poder-se-ia dizer que foi um \"Seguro à Marcelo\" que visitou um presépio em Braga, distribuindo beijos e tirando centenas de fotos com o povo.",
-      "source": "ECO",
-      "date": "Sun, 20 Dec 2026 20:33:22 +0000",
-      "url": "https://eco.sapo.pt/2026/12/20/seguro-quase-a-marcelo-distribui-beijos-e-tira-fotos-em-visita-a-presepio/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48326879-scaled-1.jpg",
       "score": 0.7
     }
   ]
