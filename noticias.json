@@ -1,6 +1,6 @@
 {
-  "last_update": "21/12/2026 14:50 UTC",
-  "total": 30,
+  "last_update": "22/12/2026 00:20 UTC",
+  "total": 27,
   "news": [
     {
       "id": "80eb9740",
@@ -12,6 +12,17 @@
       "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
       "img": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/header-palestine-museum.jpg",
       "score": 0.82
+    },
+    {
+      "id": "8f6d42fd",
+      "cat": "ambiente",
+      "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+      "summary": "Clearing two hurdles in one jump, an Ohio city has reined in a water utility&#8217;s power consumption with a floating solar panel array on its reservoir. Generating the same amount of power with half the land as a conventional solar farm, the 2 megawatt array also saved the city 3.5 acres for other",
+      "source": "Good News Network",
+      "date": "Mon, 21 Dec 2026 19:30:28 +0000",
+      "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Limas-2MW-floating-solar-panel-array-credit-retrieved-from-D3Energy.jpg",
+      "score": 0.79
     },
     {
       "id": "145e6ebc",
@@ -36,6 +47,17 @@
       "score": 0.79
     },
     {
+      "id": "69c65841",
+      "cat": "tecnologia",
+      "title": "Governo aprova segundo troço do TGV. \"Obra pode avançar\"",
+      "summary": "Executivo confirma vitória do consórcio da Sacyr, DST e ACA para a ligação entre Oiã e Soure. Investimento ronda os 1.600 milhões de euros. Obras só deverão arrancar em 2028.",
+      "source": "ECO",
+      "date": "Mon, 21 Dec 2026 19:17:32 +0000",
+      "url": "https://eco.sapo.pt/2026/12/21/governo-aprova-relatorio-final-do-segundo-troco-da-alta-velocidade-obra-pode-avancar/",
+      "img": "https://eco.imgix.net/uploads/2025/11/cropped-doc2024011042120735pn298520240110-2.jpg",
+      "score": 0.76
+    },
+    {
       "id": "bfa828a6",
       "cat": "ciencia",
       "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
@@ -44,6 +66,28 @@
       "date": "Sun, 20 Dec 2026 17:21:55 +0000",
       "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
       "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Walnuts-in-bowl-SWNS.jpeg",
+      "score": 0.76
+    },
+    {
+      "id": "f7a8214c",
+      "cat": "tecnologia",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "source": "BBC News",
+      "date": "Mon, 21 Dec 2026 23:06:49 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "2a6a0018",
+      "cat": "ciencia",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "source": "BBC News",
+      "date": "Mon, 21 Dec 2026 22:13:31 GMT",
+      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
       "score": 0.76
     },
     {
@@ -80,36 +124,58 @@
       "score": 0.76
     },
     {
-      "id": "1b1afd7f",
-      "cat": "ciencia",
-      "title": "Estar numa relação só aumenta a satisfação com a vida se a relação for muito boa, revela investigação",
-      "summary": "Ser solteiro não significa sentir menos satisfação com a vida. “Ter um parceiro não é melhor do que não ter nenhum”, diz o orientador do estudo, que analisou 77 mil adultos dos 18 aos 102 anos",
+      "id": "544ea3bf",
+      "cat": "tecnologia",
+      "title": "Aranda ainda assustou o FC Porto em noite de fúria espanhola",
+      "summary": "Hat-trick do avançado do Famalicão obrigou o campeão nacional a um esforço extra para manter distância no topo da Liga. Pablo Rosario foi decisivo.",
       "source": "Público",
-      "date": "Mon, 21 Dec 2026 13:20:51 GMT",
-      "url": "https://www.publico.pt/2026/12/21/impar/noticia/estar-relacao-so-aumenta-satisfacao-vida-relacao-boa-revela-investigacao-2199028",
+      "date": "Mon, 21 Dec 2026 22:43:12 GMT",
+      "url": "https://www.publico.pt/2026/12/21/desporto/cronica_de_jogo/aranda-assustou-fc-porto-noite-furia-espanhola-2199125",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "d6815160",
+      "id": "658d83f5",
       "cat": "tecnologia",
-      "title": "Desemprego cai 5,1% em relação a novembro de 2025",
-      "summary": "Apesar do recuo em termos homólogos, desemprego aumentou 3,4% relativamente ao mês de outubro. Neste momento estão inscritas 284.202 pessoas nos centros de emprego, segundo dados divulgados pelo IEFP",
-      "source": "Observador",
-      "date": "Mon, 21 Dec 2026 14:22:16 +0000",
-      "url": "https://observador.pt/2026/12/21/desemprego-registado-com-queda-homologa-de-51-em-novembro-segundo-instituto-do-emprego-e-formacao-profissional/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1755:989:nowe:0:236/q:70/plain/https://s3.observador.pt/wp-content/uploads/2024/11/20135400/43403217.jpg",
+      "title": "Catherine Pollard indicada para secretária-geral interina da ONU",
+      "summary": "Ainda em impasse em relação ao sucessor de Guterres, as Nações Unidas designam a diplomata da Guiana para liderar até 28 de Fevereiro de 2027.",
+      "source": "Público",
+      "date": "Mon, 21 Dec 2026 22:08:53 GMT",
+      "url": "https://www.publico.pt/2026/12/21/mundo/noticia/catherine-pollard-indicada-secretariageral-interina-onu-2199123",
+      "img": null,
       "score": 0.73
     },
     {
-      "id": "0f0188f4",
+      "id": "40c045e1",
       "cat": "tecnologia",
-      "title": "Entraram mais 229 milhões de euros nos certificados em novembro",
-      "summary": "Os certificados do Tesouro continuam a perder atratividade, o que é mais do que compensado pela entrada de capital nos certificados de aforro.",
-      "source": "Jornal de Negócios",
-      "date": "Mon, 21 Dec 2026 14:07:14 Z",
-      "url": "https://www.jornaldenegocios.pt/mercados/obrigacoes/detalhe/entraram-mais-229-milhoes-de-euros-nos-certificados-em-novembro",
-      "img": "https://cdn.jornaldenegocios.pt/images/2025-04/img_100x100uu2025-04-14-18-40-20-499555.jpg",
+      "title": "Nazaré: estaremos perante um novo recorde de maior onda?",
+      "summary": "O surfista norte-americano foi um dos responsáveis por colocar a localidade portuguesa no circuito mundial das ondas gigantes, tendo estabelecido um recorde entretanto ultrapassado em 2011.",
+      "source": "Observador",
+      "date": "Mon, 21 Dec 2026 23:22:19 +0000",
+      "url": "https://observador.pt/2026/12/21/mcnamara-diz-que-kalani-lattanzi-pode-ter-surfado-a-maior-onda-de-sempre-este-domingo-na-nazare/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2303:nowe:0:214/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/21200037/doc2026122048326438cmb-20261220-633578-scaled.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "db540de8",
+      "cat": "tecnologia",
+      "title": "O dragão foi à Vila encontrar o Rosario de Stranger Things",
+      "summary": "Num dos jogos mais espectaculares deste Campeonato, com golos de um lado e do outro, um hat-trick de Aranda e vários golaços, o FC Porto somou mais uma vitória sofrida, com Rosario como herói (3-4).",
+      "source": "Observador",
+      "date": "Mon, 21 Dec 2026 23:06:25 +0000",
+      "url": "https://observador.pt/2026/12/21/o-dragao-foi-a-vila-encontrar-o-rosario-desta-nova-temporada-de-stranger-things-a-cronica-do-famalicao-fc-porto/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2299:nowe:0:60/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/21225420/gettyimages-2310417745-scaled.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "3310e468",
+      "cat": "tecnologia",
+      "title": "PS quer ouvir ministros, PSP e PJ sobre repórter detido",
+      "summary": "De acordo com o deputado do PS, Pedro Delgado Alves, é preciso um esclarecimento sobre a forma como as forças de segurança ou a Polícia Judiciária atuam, porque há um contexto sobre estas matérias.",
+      "source": "Observador",
+      "date": "Mon, 21 Dec 2026 22:56:51 +0000",
+      "url": "https://observador.pt/2026/12/21/ps-quer-ouvir-ministros-da-administracao-interna-justica-psp-e-pj-sobre-reporter-detido/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/03/23163917/45754361.jpg",
       "score": 0.73
     },
     {
@@ -124,91 +190,47 @@
       "score": 0.73
     },
     {
-      "id": "44263ee5",
+      "id": "2683b2da",
       "cat": "tecnologia",
-      "title": "Benfica faz \"dobradinha\" nos nacionais de piscina curta",
-      "summary": "O Benfica sagrou-se campeão português de piscina curta, tanto em masculinos como em femininos, repetindo em Albufeira, o êxito que havia alcançado na época passada e em 2024.",
+      "title": "Aston Villa bate Chelsea em superioridade numérica com `bis` de Alysson",
+      "summary": "Um ‘bis’ do brasileiro Alysson garantiu hoje a vitória do Aston Villa na visita ao Chelsea, que jogou em superioridade numérica desde os 55 minutos da partida da 16.ª jornada da Liga inglesa de futebol.",
       "source": "RTP",
-      "date": "Sun, 20 Dec 2026 22:14:20 +0000",
-      "url": "https://www.rtp.pt/noticias/natacao/benfica-faz-dobradinha-nos-nacionais-de-piscina-curta_d1786991",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/e4/e4fdae44e7e9483e0f2ef67b0c405cd6.jpg?w=350&amp;q=50&amp;auto=format",
+      "date": "Mon, 21 Dec 2026 22:25:50 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/aston-villa-bate-chelsea-em-superioridade-numerica-com-bis-de-alysson_d1787186",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/99/99a440b589be97043d5e8d942ad7b08e?w=350&amp;q=50&amp;rect=0,102,1313,720&amp;auto=format",
       "score": 0.73
     },
     {
-      "id": "3db97b40",
+      "id": "040c69d2",
       "cat": "tecnologia",
-      "title": "Rio Ave recebe Benfica. Equipa de Vasco Seabra não perde há três jogos",
-      "summary": "O Benfica defronta o Rio Ave e procura a oitava vitoria consecutiva na Liga.",
+      "title": "Chuva de golos na vitória pela margem mínima do FC Porto em Famalicão",
+      "summary": "O FC Porto venceu por 4-3 na visita ao Famalicão, em jogo da 15.ª jornada da I Liga portuguesa de futebol, mantendo os três pontos de vantagem sobre o Benfica, antes do dérbi lisboeta.",
       "source": "RTP",
-      "date": "Sun, 20 Dec 2026 21:17:48 +0000",
-      "url": "https://www.rtp.pt/noticias/desporto/rio-ave-recebe-benfica-equipa-de-vasco-seabra-nao-perde-ha-tres-jogos_v1786986",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/48/48137651d8d1350ba02c82f3f3e2ceee.jpg?w=350&amp;q=50&amp;auto=format",
+      "date": "Mon, 21 Dec 2026 18:15:00 +0000",
+      "url": "https://www.rtp.pt/noticias/desporto/chuva-de-golos-na-vitoria-pela-margem-minima-do-fc-porto-em-famalicao_e1787148",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/bf/bf6687324db9e3b55cffe5b4336b7979?w=350&amp;q=50&amp;rect=0,146,1233,676&amp;auto=format",
       "score": 0.73
     },
     {
-      "id": "c2f6de63",
+      "id": "f8dc9990",
       "cat": "tecnologia",
-      "title": "Cibersegurança: as portas que nos esquecemos de fechar",
-      "summary": "A IA não democratizou o talento, mas a persistência: na maioria das intrusões ligadas ao ARTEX não foram precisas falhas novas. Quem defende tem de vigiar o seu perímetro com IA, e primeiro.",
+      "title": "SATA recebeu quatro propostas firmes pela Azores Airlines",
+      "summary": "Entre as entidades que apresentaram propostas há duas gestores de investimentos, a alemã Mutares e a portuguesa GK Capital. Segue-se o processo de avaliação.",
       "source": "ECO",
-      "date": "Mon, 21 Dec 2026 13:50:40 +0000",
-      "url": "https://eco.sapo.pt/opiniao/ciberseguranca-as-portas-que-nos-esquecemos-de-fechar/",
-      "img": "https://ecoonline.s3.amazonaws.com/uploads/2026/01/mafalda-brito-fernandes-opiniao.png",
+      "date": "Mon, 21 Dec 2026 21:14:02 +0000",
+      "url": "https://eco.sapo.pt/2026/12/21/dona-da-efacec-entre-as-quatro-candidatas-a-privatizacao-da-azores-airlines/",
+      "img": "https://eco.imgix.net/uploads/2025/01/cropped-cropped-doc-20231011-41656341-sata22-1.jpg",
       "score": 0.73
     },
     {
-      "id": "7056c27c",
+      "id": "dfa6891e",
       "cat": "tecnologia",
-      "title": "Desemprego registado cai 5,1% em novembro",
-      "summary": "O número de desempregados inscritos nos centros de emprego recuou 5,1% em novembro, em termos homólogos, mas subiu 3,4% face a outubro, pelo segundo mês consecutivo, para 284.202, segundo o IEFP.",
+      "title": "Medicare paga prémio de mil euros aos 450 colaboradores",
+      "summary": "Medicare atribui mil euros a cada trabalhador e prepara internacionalização em 2027, além de criar uma fundação para dar continuidade à intervenção social e solidária.",
       "source": "ECO",
-      "date": "Mon, 21 Dec 2026 13:44:15 +0000",
-      "url": "https://eco.sapo.pt/2026/12/21/desemprego-registado-recua-51-em-novembro/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-15115148-scaled-1.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "e0c4a776",
-      "cat": "tecnologia",
-      "title": "BdP vai estudar sustentabilidade da Segurança Social em 2027",
-      "summary": "O Governo só prevê os primeiros défices na década de 2040, mas há peritos que já veem um buraco nas contas das pensões. Álvaro Santos Pereira quer dar uma contribuição técnica ao debate.",
-      "source": "ECO",
-      "date": "Mon, 21 Dec 2026 12:50:20 +0000",
-      "url": "https://eco.sapo.pt/2026/12/21/banco-de-portugal-vai-estudar-sustentabilidade-da-seguranca-social-ate-ao-final-de-2027/",
-      "img": "https://eco.imgix.net/uploads/2026/06/cropped-doc20260527471860121ra-5507.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "fdd137bb",
-      "cat": "tecnologia",
-      "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-      "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated weekly column appearing in over a hundred publications. He is",
-      "source": "Good News Network",
-      "date": "Sat, 19 Dec 2026 20:54:38 +0000",
-      "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "f4cf6fea",
-      "cat": "tecnologia",
-      "title": "US braces for storm that could bring Christmas travel disruption",
-      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "source": "BBC News",
-      "date": "Mon, 21 Dec 2026 12:46:25 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "13a8662a",
-      "cat": "ciencia",
-      "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-      "source": "BBC News",
-      "date": "Fri, 18 Dec 2026 06:03:26 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg",
+      "date": "Mon, 21 Dec 2026 19:08:15 +0000",
+      "url": "https://eco.sapo.pt/2026/12/21/medicare-paga-premio-de-mil-euros-aos-450-colaboradores-diretos/",
+      "img": "https://eco.imgix.net/uploads/2021/08/cropped-david-legrant-medicare-1-2.jpg",
       "score": 0.73
     },
     {
@@ -223,69 +245,14 @@
       "score": 0.73
     },
     {
-      "id": "7033e6ba",
-      "cat": "tecnologia",
-      "title": "Projecto imobiliário milionário Benfica District mantém parecer negativo na câmara",
-      "summary": "Após apreciação desfavorável, Benfica alterou projecto. Mas serviços de urbanismo mantêm avaliação negativa. Volumetria excessiva e redução de áreas permeáveis são razões. Clube terá de as emendar.",
+      "id": "a1e4561f",
+      "cat": "geral",
+      "title": "O que não se ultrapassa",
+      "summary": "Um luto de anos não se trata em consultas de 15 minutos. Também não se trata só por uma linha telefónica, por melhor que seja. Opinião de Ricardo Gusmão",
       "source": "Público",
-      "date": "Mon, 21 Dec 2026 14:14:04 GMT",
-      "url": "https://www.publico.pt/2026/12/21/local/noticia/projecto-imobiliario-milionario-benfica-district-mantem-parecer-negativo-camara-2198848",
+      "date": "Tue, 22 Dec 2026 00:20:00 GMT",
+      "url": "https://www.publico.pt/2026/12/22/opiniao/opiniao/nao-ultrapassa-2199009",
       "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "ba343e78",
-      "cat": "tecnologia",
-      "title": "Protestos “sem limites” no Líbano: Estado é incapaz de conter Israel, diz o Hezbollah",
-      "summary": "Naim Qassem, líder do Hezbollah, diz que a incapacidade do Estado, que está “sob a tutela americana”, faz do grupo armado o último reduto de defesa do Líbano contra as incursões militares israelitas.",
-      "source": "Público",
-      "date": "Mon, 21 Dec 2026 14:00:09 GMT",
-      "url": "https://www.publico.pt/2026/12/21/mundo/noticia/protestos-limites-libano-estado-incapaz-conter-israel-hezbollah-2199025",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "e494be85",
-      "cat": "tecnologia",
-      "title": "Acampada exige reunião à Câmara do Porto sobre sem-abrigo",
-      "summary": "Acampada do Porto conta \"30 a 60\" pessoas sem-abrigo a pernoitar diariamente na praça D. João I. Propuseram reunião para 28, 29 ou 30 de dezembro e um \"abrigo municipal aberto durante todo o inverno\".",
-      "source": "Observador",
-      "date": "Mon, 21 Dec 2026 14:30:53 +0000",
-      "url": "https://observador.pt/2026/12/21/habitacao-acampada-exige-reuniao-a-camara-do-porto-para-ajudar-os-sem-abrigo/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2298:nowe:0:22/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/10/22143305/dventura-manif-acampada-22out-17-scaled.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "a762822f",
-      "cat": "tecnologia",
-      "title": "Anafre quer mais financiamento e participação em impostos",
-      "summary": "Associação Nacional de Freguesias está a rever a Lei das Finanças Locais e pede um aumento de 5% da participação nos impostos de base territorial, com o objetivo de adquirir mais receita.",
-      "source": "Observador",
-      "date": "Mon, 21 Dec 2026 14:25:01 +0000",
-      "url": "https://observador.pt/2026/12/21/associacao-nacional-de-freguesias-quer-mais-financiamento-e-maior-participacao-das-freguesias-nos-impostos/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1067:599:nowe:0:122/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/02/01165039/1000007785.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "6af014ce",
-      "cat": "economia",
-      "title": "Wall Street em alta com investidores otimistas. Ações da dona da Google saltam 5%",
-      "summary": "Acompanhe, ao minuto, a evolução dos mercados nesta segunda-feira.",
-      "source": "Jornal de Negócios",
-      "date": "Mon, 21 Dec 2026 14:46:00 Z",
-      "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/entusiasmo-com-a-ia-pinta-asia-de-verde-europa-e-wall-street-apontam-para-ganhos",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-21-14-46-55-535056.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "6da779e6",
-      "cat": "tecnologia",
-      "title": "Cetelem corta custos do CaixaBank em 20 milhões. Impacto seria \"difícil de replicar organicamente\"",
-      "summary": "O banco norte-americano Jefferies vê uma \"justificação estratégica convincente\" no negócio, mas considera \"surpreendente\" a decisão do CaixaBank de adquirir a operação portuguesa da Cetelem sem comprar a espanhola.",
-      "source": "Jornal de Negócios",
-      "date": "Mon, 21 Dec 2026 14:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/cetelem-corta-custos-do-caixabank-em-20-milhoes-impacto-seria-dificil-de-replicar-organicamente",
-      "img": "https://cdn.jornaldenegocios.pt/images/2024-12/img_100x100uu2024-12-08-01-46-31-491877.jpg",
       "score": 0.7
     },
     {
@@ -311,25 +278,25 @@
       "score": 0.7
     },
     {
-      "id": "aff7350b",
-      "cat": "tecnologia",
-      "title": "Nuno Santos anuncia final de carreira aos 31 anos",
-      "summary": "Nuno Santos anunciou hoje e de forma surpreendente o final da carreira.",
+      "id": "acabd051",
+      "cat": "desporto",
+      "title": "FPF atenta ao debate sobre publicidade a apostas desportivas",
+      "summary": "A Federação Portuguesa de Futebol (FPF) assegurou hoje estar atenta ao debate sobre eventuais alterações ao regime de publicidade e patrocínios a apostas desportivas no setor.",
       "source": "RTP",
-      "date": "Mon, 21 Dec 2026 14:09:47 +0000",
-      "url": "https://www.rtp.pt/noticias/desporto/nuno-santos-anuncia-final-de-carreira-aos-31-anos_v1787109",
-      "img": "https://cdn-images.rtp.pt/icm/images/17/171206af6314d4408d37055d4cc3ef11_N.jpg?",
+      "date": "Mon, 21 Dec 2026 22:27:28 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-nacional/fpf-atenta-ao-debate-sobre-publicidade-a-apostas-desportivas_d1787184",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/98/989db78a3ae26a55c2f77399ef6da17f?w=350&amp;q=50&amp;rect=0,18,1434,786&amp;auto=format",
       "score": 0.7
     },
     {
-      "id": "d303bb2a",
+      "id": "8265d995",
       "cat": "tecnologia",
-      "title": "Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All",
-      "summary": "Christmas decorations that faithfully replicated the drawings of kindergarteners are lighting up the streets of Prague’s third district. Seven new designs joined five installations introduced last year, continuing a project that gives the district’s youngest residents a chance to help shape the appe",
+      "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+      "summary": "The Amazon driver whose Christmas carol rang out from a Georgia family&#8217;s doorbell camera has received more than $5,170 from the family and strangers who were touched by his song. Richard and Natasha Dunn, along with their daughter, Bailey, had set out snacks on their porch in Canton, Georgia, ",
       "source": "Good News Network",
-      "date": "Mon, 21 Dec 2026 14:00:49 +0000",
-      "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Prague-3-municipal-district-e1797844078503.jpg",
+      "date": "Mon, 21 Dec 2026 16:40:35 +0000",
+      "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-23.jpg",
       "score": 0.7
     }
   ]
