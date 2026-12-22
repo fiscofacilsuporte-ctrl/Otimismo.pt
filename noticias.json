@@ -1,6 +1,6 @@
 {
-  "last_update": "22/12/2026 00:20 UTC",
-  "total": 27,
+  "last_update": "22/12/2026 13:49 UTC",
+  "total": 30,
   "news": [
     {
       "id": "80eb9740",
@@ -22,6 +22,17 @@
       "date": "Mon, 21 Dec 2026 19:30:28 +0000",
       "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
       "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Limas-2MW-floating-solar-panel-array-credit-retrieved-from-D3Energy.jpg",
+      "score": 0.79
+    },
+    {
+      "id": "caea6058",
+      "cat": "tecnologia",
+      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+      "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
+      "source": "BBC News",
+      "date": "Tue, 22 Dec 2026 11:04:36 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
       "score": 0.79
     },
     {
@@ -47,25 +58,14 @@
       "score": 0.79
     },
     {
-      "id": "69c65841",
+      "id": "13a8d18d",
       "cat": "tecnologia",
-      "title": "Governo aprova segundo troço do TGV. \"Obra pode avançar\"",
-      "summary": "Executivo confirma vitória do consórcio da Sacyr, DST e ACA para a ligação entre Oiã e Soure. Investimento ronda os 1.600 milhões de euros. Obras só deverão arrancar em 2028.",
+      "title": "Continente e Arena lideram investimento em novembro",
+      "summary": "No acumulado dos primeiros 11 meses, o Modelo Continente ocupa agora a primeira posição. Nas agências de meios o primeiro lugar é da Arena e, nas criativas, da VML.",
       "source": "ECO",
-      "date": "Mon, 21 Dec 2026 19:17:32 +0000",
-      "url": "https://eco.sapo.pt/2026/12/21/governo-aprova-relatorio-final-do-segundo-troco-da-alta-velocidade-obra-pode-avancar/",
-      "img": "https://eco.imgix.net/uploads/2025/11/cropped-doc2024011042120735pn298520240110-2.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "bfa828a6",
-      "cat": "ciencia",
-      "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
-      "summary": "Walnuts have been linked to lowering cholesterol, boosting heart health, and may could even prevent Alzheimer’s disease. Now, a new study shows that eating the tree nut can lower the risk of diabetes. Researchers at Harvard found that regularly munching the festive favorite is linked to particular g",
-      "source": "Good News Network",
-      "date": "Sun, 20 Dec 2026 17:21:55 +0000",
-      "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Walnuts-in-bowl-SWNS.jpeg",
+      "date": "Tue, 22 Dec 2026 13:43:41 +0000",
+      "url": "https://eco.sapo.pt/2026/12/22/continente-e-o-maior-anunciante-de-novembro-arena-lidera-nas-agencias/",
+      "img": "https://eco.imgix.net/uploads/2026/11/cropped-continente-scaled-1.jpg",
       "score": 0.76
     },
     {
@@ -74,31 +74,20 @@
       "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
       "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
       "source": "BBC News",
-      "date": "Mon, 21 Dec 2026 23:06:49 GMT",
+      "date": "Tue, 22 Dec 2026 12:25:25 GMT",
       "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
       "score": 0.76
     },
     {
-      "id": "2a6a0018",
+      "id": "1d48fbdc",
       "cat": "ciencia",
-      "title": "SpaceX successfully catches booster after Starship rocket launch",
-      "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+      "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
       "source": "BBC News",
-      "date": "Mon, 21 Dec 2026 22:13:31 GMT",
-      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "a12d38f4",
-      "cat": "ciencia",
-      "title": "Discovering birdsong's secret language during my painful year",
-      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
-      "source": "BBC News",
-      "date": "Sun, 20 Dec 2026 00:17:49 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg",
+      "date": "Tue, 22 Dec 2026 01:03:42 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
       "score": 0.76
     },
     {
@@ -124,58 +113,47 @@
       "score": 0.76
     },
     {
-      "id": "544ea3bf",
+      "id": "dba9575b",
       "cat": "tecnologia",
-      "title": "Aranda ainda assustou o FC Porto em noite de fúria espanhola",
-      "summary": "Hat-trick do avançado do Famalicão obrigou o campeão nacional a um esforço extra para manter distância no topo da Liga. Pablo Rosario foi decisivo.",
+      "title": "Dois ursos-polares chegaram à Islândia. A polícia abateu-os",
+      "summary": "Autoridades acreditam que se tratava de uma fêmea e da sua cria. Espécie é protegida no país, mas pode ser abatida se representar uma ameaça.",
       "source": "Público",
-      "date": "Mon, 21 Dec 2026 22:43:12 GMT",
-      "url": "https://www.publico.pt/2026/12/21/desporto/cronica_de_jogo/aranda-assustou-fc-porto-noite-furia-espanhola-2199125",
+      "date": "Tue, 22 Dec 2026 12:41:56 GMT",
+      "url": "https://www.publico.pt/2026/12/22/azul/noticia/dois-ursospolares-chegaram-islandia-policia-abateuos-2199173",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "658d83f5",
+      "id": "391e9515",
       "cat": "tecnologia",
-      "title": "Catherine Pollard indicada para secretária-geral interina da ONU",
-      "summary": "Ainda em impasse em relação ao sucessor de Guterres, as Nações Unidas designam a diplomata da Guiana para liderar até 28 de Fevereiro de 2027.",
+      "title": "Polícia realiza buscas em investigação por branqueamento de capitais que envolve Flávio Bolsonaro",
+      "summary": "Flávio Bolsonaro fugiu para os Estados Unidos depois de ter perdido as eleições para Lula da Silva.",
       "source": "Público",
-      "date": "Mon, 21 Dec 2026 22:08:53 GMT",
-      "url": "https://www.publico.pt/2026/12/21/mundo/noticia/catherine-pollard-indicada-secretariageral-interina-onu-2199123",
+      "date": "Tue, 22 Dec 2026 12:18:44 GMT",
+      "url": "https://www.publico.pt/2026/12/22/mundo/noticia/policia-realiza-buscas-investigacao-branqueamento-capitais-envolve-flavio-bolsonaro-2199178",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "40c045e1",
+      "id": "d32881e5",
       "cat": "tecnologia",
-      "title": "Nazaré: estaremos perante um novo recorde de maior onda?",
-      "summary": "O surfista norte-americano foi um dos responsáveis por colocar a localidade portuguesa no circuito mundial das ondas gigantes, tendo estabelecido um recorde entretanto ultrapassado em 2011.",
+      "title": "Reitor vê criação da Universidade de Bragança com satisfação",
+      "summary": "Governo aprovou esta semana o decreto-lei que cria a Universidade de Bragança e do Norte Interior, reforçando o estatuto da Universidade Politécnica, que manterá quatro escolas nesse regime.",
       "source": "Observador",
-      "date": "Mon, 21 Dec 2026 23:22:19 +0000",
-      "url": "https://observador.pt/2026/12/21/mcnamara-diz-que-kalani-lattanzi-pode-ter-surfado-a-maior-onda-de-sempre-este-domingo-na-nazare/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2303:nowe:0:214/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/21200037/doc2026122048326438cmb-20261220-633578-scaled.jpg",
+      "date": "Tue, 22 Dec 2026 13:38:11 +0000",
+      "url": "https://observador.pt/2026/12/22/reitor-ve-criacao-da-universidade-de-braganca-com-grande-satisfacao/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2082:1175:nowe:18:161/q:70/plain/https://s3.observador.pt/wp-content/uploads/2020/01/17130210/28028255-scaled.jpg",
       "score": 0.73
     },
     {
-      "id": "db540de8",
+      "id": "82e52df2",
       "cat": "tecnologia",
-      "title": "O dragão foi à Vila encontrar o Rosario de Stranger Things",
-      "summary": "Num dos jogos mais espectaculares deste Campeonato, com golos de um lado e do outro, um hat-trick de Aranda e vários golaços, o FC Porto somou mais uma vitória sofrida, com Rosario como herói (3-4).",
+      "title": "PRR. Portugal recebe última tranche de 4.700 milhões",
+      "summary": "Pagamento, que corresponde ao décimo e último pedido do Plano de Recuperação e Resiliência, surge na sequência do cumprimento bem-sucedido de todas as etapas e metas previstas no plano nacional.",
       "source": "Observador",
-      "date": "Mon, 21 Dec 2026 23:06:25 +0000",
-      "url": "https://observador.pt/2026/12/21/o-dragao-foi-a-vila-encontrar-o-rosario-desta-nova-temporada-de-stranger-things-a-cronica-do-famalicao-fc-porto/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2299:nowe:0:60/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/21225420/gettyimages-2310417745-scaled.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "3310e468",
-      "cat": "tecnologia",
-      "title": "PS quer ouvir ministros, PSP e PJ sobre repórter detido",
-      "summary": "De acordo com o deputado do PS, Pedro Delgado Alves, é preciso um esclarecimento sobre a forma como as forças de segurança ou a Polícia Judiciária atuam, porque há um contexto sobre estas matérias.",
-      "source": "Observador",
-      "date": "Mon, 21 Dec 2026 22:56:51 +0000",
-      "url": "https://observador.pt/2026/12/21/ps-quer-ouvir-ministros-da-administracao-interna-justica-psp-e-pj-sobre-reporter-detido/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/03/23163917/45754361.jpg",
+      "date": "Tue, 22 Dec 2026 13:27:04 +0000",
+      "url": "https://observador.pt/2026/12/22/portugal-recebe-ultima-tranche-de-4-700-milhoes-de-euros-de-euros-e-completa-execucao-do-prr/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:125/q:70/plain/https://s3.observador.pt/wp-content/uploads/2024/07/08170607/42585608.jpg",
       "score": 0.73
     },
     {
@@ -212,25 +190,36 @@
       "score": 0.73
     },
     {
-      "id": "f8dc9990",
+      "id": "2ad85e23",
       "cat": "tecnologia",
-      "title": "SATA recebeu quatro propostas firmes pela Azores Airlines",
-      "summary": "Entre as entidades que apresentaram propostas há duas gestores de investimentos, a alemã Mutares e a portuguesa GK Capital. Segue-se o processo de avaliação.",
+      "title": "Stellantis Mangualde prevê bater recorde de produção em 2026",
+      "summary": "A fábrica de Mangualde deverá produzir 93 mil veículos este ano, mais 1,5% do que em 2025. A unidade representa quase 30% da produção automóvel nacional.",
       "source": "ECO",
-      "date": "Mon, 21 Dec 2026 21:14:02 +0000",
-      "url": "https://eco.sapo.pt/2026/12/21/dona-da-efacec-entre-as-quatro-candidatas-a-privatizacao-da-azores-airlines/",
-      "img": "https://eco.imgix.net/uploads/2025/01/cropped-cropped-doc-20231011-41656341-sata22-1.jpg",
+      "date": "Tue, 22 Dec 2026 13:17:09 +0000",
+      "url": "https://eco.sapo.pt/2026/12/22/stellantis-mangualde-preve-bater-recorde-historico-com-producao-de-93-mil-veiculos-em-2026/",
+      "img": "https://eco.imgix.net/uploads/2026/12/cropped-tzc00614a.jpg",
       "score": 0.73
     },
     {
-      "id": "dfa6891e",
+      "id": "6a053476",
       "cat": "tecnologia",
-      "title": "Medicare paga prémio de mil euros aos 450 colaboradores",
-      "summary": "Medicare atribui mil euros a cada trabalhador e prepara internacionalização em 2027, além de criar uma fundação para dar continuidade à intervenção social e solidária.",
+      "title": "Operadoras criticam Anacom por alargar licenças só até 2028",
+      "summary": "Empresas de telecomunicações consideram que a prorrogação por apenas um ano dos direitos de utilização de radiofrequências arrasta mais \"o cenário de imprevisibilidade\" e trava investimentos na rede.",
       "source": "ECO",
-      "date": "Mon, 21 Dec 2026 19:08:15 +0000",
-      "url": "https://eco.sapo.pt/2026/12/21/medicare-paga-premio-de-mil-euros-aos-450-colaboradores-diretos/",
-      "img": "https://eco.imgix.net/uploads/2021/08/cropped-david-legrant-medicare-1-2.jpg",
+      "date": "Tue, 22 Dec 2026 13:13:37 +0000",
+      "url": "https://eco.sapo.pt/2026/12/22/operadoras-criticam-anacom-por-estender-licencas-so-ate-2028-prazo-conduz-ao-desvio-de-recursos/",
+      "img": "https://eco.imgix.net/uploads/2022/06/cropped-5g-rock-in-rio04.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "241a7d74",
+      "cat": "tecnologia",
+      "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+      "summary": "Three fifth graders raised more than $4,500 for their teacher&#8217;s family with a hot chocolate stand. On the first day of school at Polk Elementary School in Ogden, Utah, teacher Melissa Port told her class that her husband, Jeremie, had been diagnosed with a grade 3 astrocytoma, a form of brain ",
+      "source": "Good News Network",
+      "date": "Tue, 22 Dec 2026 13:30:33 +0000",
+      "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-21.jpg",
       "score": 0.73
     },
     {
@@ -245,14 +234,58 @@
       "score": 0.73
     },
     {
-      "id": "a1e4561f",
-      "cat": "geral",
-      "title": "O que não se ultrapassa",
-      "summary": "Um luto de anos não se trata em consultas de 15 minutos. Também não se trata só por uma linha telefónica, por melhor que seja. Opinião de Ricardo Gusmão",
+      "id": "8bf74f95",
+      "cat": "tecnologia",
+      "title": "Hackers chineses usurparam linha de denúncias do The Intercept para obter informações confidenciais",
+      "summary": "Atacantes apropriaram-se de um nome de utilizador que tinha ficado inactivo e fizeram-se passar por jornalistas. O objectivo seria conseguir obter informações sobre os serviços secretos dos EUA.",
       "source": "Público",
-      "date": "Tue, 22 Dec 2026 00:20:00 GMT",
-      "url": "https://www.publico.pt/2026/12/22/opiniao/opiniao/nao-ultrapassa-2199009",
+      "date": "Tue, 22 Dec 2026 13:41:22 GMT",
+      "url": "https://www.publico.pt/2026/12/22/mundo/noticia/hackers-chineses-usurparam-linha-denuncias-the-intercept-obter-informacoes-confidenciais-2199186",
       "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "dc63b8cb",
+      "cat": "tecnologia",
+      "title": "Princesa Eugenie prepara mudança para o Dubai",
+      "summary": "Ida da família para os Emirados Árabes Unidos estará \"iminente\", avança a imprensa britânica. Entre os motivos estão os novos negócios do marido, que já motivaram a mudança para Melides em 2022.",
+      "source": "Observador",
+      "date": "Tue, 22 Dec 2026 13:37:01 +0000",
+      "url": "https://observador.pt/2026/12/22/princesa-eugenie-prepara-mudanca-para-o-dubai/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2731:1532:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/22132500/gettyimages-2308786695-scaled.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "90799847",
+      "cat": "tecnologia",
+      "title": "Apritel pede que Anacom aproveite prorrogação para avaliar licenças de 40 anos",
+      "summary": "A associação dos operadores de telecomunicações, que representa os incumbentes, entende que o regulador tem uma oportunidade para se alinhar com o Digital Networks Act e definir licenças por 40 anos, dando previsibilidade ao setor.",
+      "source": "Jornal de Negócios",
+      "date": "Tue, 22 Dec 2026 13:27:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/telecomunicacoes/detalhe/apritel-pede-que-anacom-aproveite-prorrogacao-para-avaliar-licencas-de-40-anos",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-22-13-17-00-535139.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "2139f021",
+      "cat": "tecnologia",
+      "title": "Bettina Orlopp abandona comando do Commerzbank para evitar confronto com Orcel",
+      "summary": "A presidente executiva do Commerzbank, Bettina Orlopp, vai deixar o caminho livre ao UniCredit, colocando o lugar à disposição juntamente com três outros administradores.",
+      "source": "Jornal de Negócios",
+      "date": "Tue, 22 Dec 2026 13:16:45 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/bettina-orlopp-abandona-comando-do-commerzbank-para-evitar-confronto-com-orcel",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-03/img_100x100uu2026-03-17-10-52-00-520429.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "1da171a8",
+      "cat": "tecnologia",
+      "title": "Como transformar obrigações laborais em poupança fiscal e contributiva",
+      "summary": "A lei portuguesa tem hoje vários mecanismos que fazem o contrário e recompensam a empresa por fazer o que já quer fazer: pagar melhor, premiar quem se destaca e reter talento.",
+      "source": "Jornal de Negócios",
+      "date": "Tue, 22 Dec 2026 13:09:40 Z",
+      "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/como-transformar-obrigacoes-laborais-em-poupanca-fiscal-e-contributiva",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_394x514uu2026-12-22-12-06-08-535136.png",
       "score": 0.7
     },
     {
@@ -278,25 +311,25 @@
       "score": 0.7
     },
     {
-      "id": "acabd051",
-      "cat": "desporto",
-      "title": "FPF atenta ao debate sobre publicidade a apostas desportivas",
-      "summary": "A Federação Portuguesa de Futebol (FPF) assegurou hoje estar atenta ao debate sobre eventuais alterações ao regime de publicidade e patrocínios a apostas desportivas no setor.",
+      "id": "e54ce847",
+      "cat": "tecnologia",
+      "title": "Sporting recebe lanterna-vermelha Estoril Praia antes de visitar rival",
+      "summary": "O Sporting recebe esta terça-feira o Estoril Praia, 18.º e último classificado da I Liga portuguesa de futebol, no encerramento da 15.ª jornada, antes de visitar o rival Benfica, na próxima ronda.",
       "source": "RTP",
-      "date": "Mon, 21 Dec 2026 22:27:28 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-nacional/fpf-atenta-ao-debate-sobre-publicidade-a-apostas-desportivas_d1787184",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/98/989db78a3ae26a55c2f77399ef6da17f?w=350&amp;q=50&amp;rect=0,18,1434,786&amp;auto=format",
+      "date": "Tue, 22 Dec 2026 08:05:58 +0000",
+      "url": "https://www.rtp.pt/noticias/sporting/sporting-recebe-lanterna-vermelha-estoril-praia-antes-de-visitar-rival_d1787215",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/d1/d16211b9a4fdbb58f54fe1f38c00a3dc?w=350&amp;q=50&amp;rect=0,0,1499,822&amp;auto=format",
       "score": 0.7
     },
     {
-      "id": "8265d995",
+      "id": "c50feffb",
       "cat": "tecnologia",
-      "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
-      "summary": "The Amazon driver whose Christmas carol rang out from a Georgia family&#8217;s doorbell camera has received more than $5,170 from the family and strangers who were touched by his song. Richard and Natasha Dunn, along with their daughter, Bailey, had set out snacks on their porch in Canton, Georgia, ",
+      "title": "New York Becomes Second US City to Ban Surveillance Pricing",
+      "summary": "New York City became the second city in the nation to ban &#8216;personalized&#8217; pricing practices by online retailers after legislation passed in mid-December. Personalized or dynamic pricing is often referred to by critics as &#8216;surveillance&#8217; pricing, as it&#8217;s characterized by s",
       "source": "Good News Network",
-      "date": "Mon, 21 Dec 2026 16:40:35 +0000",
-      "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-23.jpg",
+      "date": "Tue, 22 Dec 2026 12:00:45 +0000",
+      "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/04/Grocery-shopping-by-Ramses-Cervantes-For-Unsplash-ALJenyLIJXg.jpg",
       "score": 0.7
     }
   ]
