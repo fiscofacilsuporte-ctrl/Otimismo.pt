@@ -1,6 +1,6 @@
 {
-  "last_update": "23/12/2026 05:43 UTC",
-  "total": 30,
+  "last_update": "23/12/2026 13:31 UTC",
+  "total": 27,
   "news": [
     {
       "id": "fd7cc63b",
@@ -11,17 +11,6 @@
       "date": "Tue, 22 Dec 2026 08:59:40 EST",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
       "img": "https://www.sciencedaily.com/images/1920/apollo-17-harrison-schmitt-on-moon.webp",
-      "score": 0.82
-    },
-    {
-      "id": "80eb9740",
-      "cat": "cultura",
-      "title": "The Traveling Museum of Palestinian Nature",
-      "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation. A white Nissan pickup truck winds through the desert of the West Bank, inching along the 40-kilometer (25-mile) route from Bethlehem City (or Bayt Laḩm) to the J",
-      "source": "Reasons to be Cheerful",
-      "date": "Fri, 18 Dec 2026 08:00:27 +0000",
-      "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
-      "img": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/header-palestine-museum.jpg",
       "score": 0.82
     },
     {
@@ -36,17 +25,6 @@
       "score": 0.79
     },
     {
-      "id": "caea6058",
-      "cat": "tecnologia",
-      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-      "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
-      "source": "BBC News",
-      "date": "Tue, 22 Dec 2026 11:04:36 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg",
-      "score": 0.79
-    },
-    {
       "id": "145e6ebc",
       "cat": "ciencia",
       "title": "Scientists discover a better way to make materials glow in the dark",
@@ -56,28 +34,6 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
       "img": "https://www.sciencedaily.com/images/1920/organic-glow-in-the-dark-materials.webp",
       "score": 0.79
-    },
-    {
-      "id": "35ddd1d8",
-      "cat": "tecnologia",
-      "title": "Trump: \"Não há plano imediato para o Irão\"",
-      "summary": "Primeiro encontro entre os dois líderes abordou o Irão, os Acordos de Abraão e o futuro dos Montes Golã. Trump garantiu não haver \"planos imediatos\" para Teerão, mas avisou: \"Devem comportar-se\".",
-      "source": "Observador",
-      "date": "Wed, 23 Dec 2026 00:48:36 +0000",
-      "url": "https://observador.pt/2026/12/23/trump-recebe-eisenkot-em-mar-a-lago-irao-deve-comportar-se-gola-podera-voltar-a-siria-e-israel-ja-nao-precisa-de-ajuda-dos-eua/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2305:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23000347/gettyimages-2310539474-scaled.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "adfce3c5",
-      "cat": "tecnologia",
-      "title": "Elon Musk vai dar 18 mil milhões em ações aos jovens dos EUA. O que são as \"contas Trump\"?",
-      "summary": "O multimilionário sul-africano Elon Musk cumpriu a promessa de fazer uma doação para as contas de poupança e investimento criadas durante a presidência de Donald Trump. Há muitas outras empresas e empreendedores que também vão fazer contributos. Crianças nascidas entre 2025 e 2028 recebem ainda mil ",
-      "source": "Jornal de Negócios",
-      "date": "Tue, 22 Dec 2026 21:25:54 Z",
-      "url": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/elon-musk-vai-dar-18-mil-milhoes-em-acoes-aos-jovens-dos-eua-o-que-sao-as-contas-trump",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-22-19-17-57-535174.jpg",
-      "score": 0.76
     },
     {
       "id": "8ac9e3b9",
@@ -91,25 +47,14 @@
       "score": 0.76
     },
     {
-      "id": "a8865d63",
-      "cat": "saude",
-      "title": "IEFP lança plataforma para facilitar procura de emprego",
-      "summary": "Ferramenta RUMO - Recomendações Úteis para Melhores Oportunidades permite acesso a ofertas de trabalho adequadas a cada perfil. Para acederem, os candidatos têm de estar inscritos no IEFPonline.",
-      "source": "ECO",
-      "date": "Tue, 22 Dec 2026 18:20:47 +0000",
-      "url": "https://eco.sapo.pt/2026/12/22/iefp-lanca-plataforma-digital-para-facilitar-procura-de-emprego/",
-      "img": "https://eco.imgix.net/uploads/2026/07/cropped-doc2024081443403207-ps07953.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "76f9e57a",
-      "cat": "ambiente",
-      "title": "TVDE com paragem e acesso limitados ao centro do Porto",
-      "summary": "A solução será apresentada e assinada em breve com os diferentes operadores, que passa por limitar a paragem e acesso de TVDE ao centro histórico.",
-      "source": "ECO",
-      "date": "Tue, 22 Dec 2026 18:18:35 +0000",
-      "url": "https://eco.sapo.pt/2026/12/22/veiculos-tvde-com-paragem-e-acesso-limitados-ao-centro-historico-do-porto/",
-      "img": "https://eco.imgix.net/uploads/2025/12/cropped-doc202509264573195406hg-8955.jpg",
+      "id": "e450d1a3",
+      "cat": "tecnologia",
+      "title": "Good News in History, December 23",
+      "summary": "40 years ago today, The Voyager landed after 9 days, becoming the first airplane to fly non-stop around the world without refueling—setting a world record that remains unchallenged today. It was envisioned and sketched on the back of a napkin by brothers Dick and Burt Rutan, of the Rutan Aircraft Fa",
+      "source": "Good News Network",
+      "date": "Wed, 23 Dec 2026 08:00:00 +0000",
+      "url": "https://www.goodnewsnetwork.org/events061223/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/12/Voyager-Rutan-Aircraft.jpg",
       "score": 0.76
     },
     {
@@ -121,17 +66,6 @@
       "date": "Tue, 22 Dec 2026 19:30:06 +0000",
       "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
       "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Peat-reef-habitat-fauna-with-a-bluebanded-snapper-credit-Bazaruto-Center-for-Scientific-Studies-BCSS-Ocean-Observatory.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "e045eb61",
-      "cat": "tecnologia",
-      "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
-      "summary": "With the price of gold up 50% since 2024, this year&#8217;s tradition of anonymously dropping gold coins into Salvation Army kettles is particularly inspiring. Volunteers with the Army at a kettle outside a Hobby Lobby in Cranberry Township, Pennsylvania, noticed that someone dropped a gold Liberty ",
-      "source": "Good News Network",
-      "date": "Tue, 22 Dec 2026 16:30:48 +0000",
-      "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Salvation-Army-of-Springfield.jpg",
       "score": 0.76
     },
     {
@@ -157,6 +91,17 @@
       "score": 0.76
     },
     {
+      "id": "f7a8214c",
+      "cat": "tecnologia",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "source": "BBC News",
+      "date": "Tue, 22 Dec 2026 12:25:25 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+      "score": 0.76
+    },
+    {
       "id": "42b544c8",
       "cat": "ciencia",
       "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
@@ -168,69 +113,69 @@
       "score": 0.76
     },
     {
-      "id": "25d40ba5",
-      "cat": "ciencia",
-      "title": "Nature Has Been Talking All Along. We’re Finally Learning to Listen.",
-      "summary": "At a Bionic and the Wires concert, the headliners aren’t human. Instead, mushrooms — lion’s mane, oyster and button — generate the signals that drive a band of bionic arms. Environmentalist Jon Ross and keyboardist Andy Kidd, the duo behind the artistic endeavor, translate subtle bioelectrical chang",
-      "source": "Reasons to be Cheerful",
-      "date": "Thu, 17 Dec 2026 08:00:32 +0000",
-      "url": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
-      "img": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/ei_svalbard.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "dc1d0fef",
-      "cat": "tecnologia",
-      "title": "Dopamina para o Natal",
-      "summary": "Frequentar sites para procurar a satisfação de uma compra que se sabe não ser real parece-me uma distopia que se alia a uma ironia. O Natal fala-nos de outra coisa, inteiramente diferente. Opinião de Ana Rita Bessa",
+      "id": "2241766a",
+      "cat": "saude",
+      "title": "Aumento dos custos e incerteza em relação a 2027 levam ao fim do restaurante Almeja, no Porto",
+      "summary": "Proprietários do restaurante confessam-se tristes com o fim marcado para o último dia do ano, mas olham para o futuro: João Cura irá chefiar um restaurante, já Sofia Amaral Gomes regressa à saúde.",
       "source": "Público",
-      "date": "Wed, 23 Dec 2026 00:25:00 GMT",
-      "url": "https://www.publico.pt/2026/12/23/opiniao/opiniao/dopamina-natal-2199146",
+      "date": "Wed, 23 Dec 2026 11:07:01 GMT",
+      "url": "https://www.publico.pt/2026/12/23/fugas/noticia/aumento-custos-incerteza-relacao-2027-levam-fim-restaurante-almeja-porto-2199243",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "51059ee4",
+      "id": "dd3eba2a",
       "cat": "tecnologia",
-      "title": "Posso confiar neste banco?",
-      "summary": "A confiança é o sangue da vida de um banco. Investir na compreensão daquilo que a influencia, da sua preservação ou da sua falta é urgente para se navegar com segurança o mundo contemporâneo. Opinião de Nuno Sampayo Ribeiro",
-      "source": "Público",
-      "date": "Wed, 23 Dec 2026 00:10:00 GMT",
-      "url": "https://www.publico.pt/2026/12/23/opiniao/opiniao/confiar-neste-banco-2199212",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "dd0d37b6",
-      "cat": "tecnologia",
-      "title": "A memória das cerejas",
-      "summary": "As pessoas já sonham com o primeiro dia em que os dias deixarão de crescer e começarão a mirrar: o primeiro dia de Verão. Crónica de Miguel Esteves Cardoso",
-      "source": "Público",
-      "date": "Wed, 23 Dec 2026 00:05:00 GMT",
-      "url": "https://www.publico.pt/2026/12/23/opiniao/cronica/memoria-cerejas-2199165",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "e73a1b1e",
-      "cat": "tecnologia",
-      "title": "2h. Trump admite que não tem \"um plano imediato\" para o Irão",
-      "summary": "Declarações que surgem depois do primeiro encontro presencial entre o presidente norte-americano e o novo primeiro-ministro israelita. Ainda, Sporting venceu o Estoril Praia por 3-1 em Alvalade.",
+      "title": "Idade da reforma aumenta para 67 anos em 2028",
+      "summary": "Idade da reforma aumenta em um mês. Subida deve-se ao cálculo da esperança média de vida aos 65 anos, no último triénio (2024-2026), que cresceu em 1,2 meses relativamente ao anterior (2023-2025).",
       "source": "Observador",
-      "date": "Wed, 23 Dec 2026 02:15:00 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2506/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "date": "Wed, 23 Dec 2026 12:11:04 +0000",
+      "url": "https://observador.pt/2026/12/23/idade-da-reforma-aumenta-para-67-anos-em-2028/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1897:1066:nowe:88:11/q:70/plain/https://s3.observador.pt/wp-content/uploads/2023/07/11082617/38965034.jpg",
       "score": 0.73
     },
     {
-      "id": "5c0c7f86",
+      "id": "84a33e74",
+      "cat": "economia",
+      "title": "Portugal com excedente orçamental de 2,1% até setembro",
+      "summary": "No terceiro trimestre, o saldo orçamental ficou nos 4,9% do PIB. Segundo os números divulgados esta quarta-feira pelo INE, nos primeiros nove meses do ano o país registou um excedente de 2,1% do PIB.",
+      "source": "Observador",
+      "date": "Wed, 23 Dec 2026 11:19:32 +0000",
+      "url": "https://observador.pt/2026/12/23/portugal-com-excedente-orcamental-de-21-ate-setembro/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:88/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/11/12124443/48082183.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "bb478545",
       "cat": "tecnologia",
-      "title": "Seis em cada dez trabalhadores dependentes passaram à reforma antes da idade legal",
-      "summary": "O peso já foi maior, mas entre trabalhadores por conta de outrem que passaram diretamente do emprego à reforma no ano passado mais de metade (59%) fê-lo antes da idade legal. Só 30% passaram à pensão de velhice na idade legal e 11% depois disso, mostram dados analisados pelo Banco de Portugal.",
+      "title": "Letra minúscula e miudinha",
+      "summary": "O plano repete, num nível sonoro exponencialmente elevado, tudo aquilo que até agora nos manteve num registo de subdesenvolvimento face à UE. É um plano de poder e não de país. Só na aparência defende os mais pobres. Na realidade, traz uma prática política realmente insustentável.",
       "source": "Jornal de Negócios",
-      "date": "Tue, 22 Dec 2026 23:30:00 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/seis-em-cada-dez-trabalhadores-dependentes-passaram-a-reforma-antes-da-idade-legal",
-      "img": "https://cdn.jornaldenegocios.pt/images/2013-08/img_100x100uu2013-08-15-15-23-00-205514.jpg",
+      "date": "Wed, 23 Dec 2026 13:15:00 Z",
+      "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/mao-visivel/carlos-albuquerque/detalhe/letra-minuscula-e-miudinha",
+      "img": "https://cdn.jornaldenegocios.pt/images/2023-07/img_394x514uu2023-07-05-16-01-09-456291.png",
+      "score": 0.73
+    },
+    {
+      "id": "a954a2d7",
+      "cat": "tecnologia",
+      "title": "Geopolítica, tecnologia e clima testam competitividade da Europa",
+      "summary": "A Europa está perante um conjunto de riscos que vão da instabilidade geopolítica às alterações climáticas, passando pela transformação tecnológica e pela crescente complexidade regulatória. O desafio consiste em preparar empresas e instituições para um mundo mais imprevisível, sem comprometer a comp",
+      "source": "Jornal de Negócios",
+      "date": "Wed, 23 Dec 2026 12:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/sustentabilidade/detalhe/geopolitica-tecnologia-e-clima-testam-competitividade-da-europa",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-23-07-22-18-535188.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "ef4d1bed",
+      "cat": "tecnologia",
+      "title": "Zelensky promulga Orçamento para 2027 com despesas militares recorde",
+      "summary": "O orçamento prevê ainda a necessidade de obter 48,5 mil milhões de euros em financiamento externo dos países que apoiam a Ucrânia, em 2027.",
+      "source": "Jornal de Negócios",
+      "date": "Wed, 23 Dec 2026 12:14:40 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-promulga-orcamento-para-2027-com-despesas-militares-recorde",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-23-11-58-11-535225.jpg",
       "score": 0.73
     },
     {
@@ -256,58 +201,47 @@
       "score": 0.73
     },
     {
-      "id": "2352bccc",
+      "id": "13c967f3",
       "cat": "tecnologia",
-      "title": "Rio Ave queixa-se da arbitragem no jogo com o Benfica",
-      "summary": "Já o treinador das águias considerou a vitória justa.",
-      "source": "RTP",
-      "date": "Tue, 22 Dec 2026 14:10:47 +0000",
-      "url": "https://www.rtp.pt/noticias/desporto/rio-ave-queixa-se-da-arbitragem-no-jogo-com-o-benfica_v1787289",
-      "img": "https://cdn-images.rtp.pt/icm/images/62/6258bb6ea04b264de416cf625aab14c2_N.jpg?",
-      "score": 0.73
-    },
-    {
-      "id": "c83cde59",
-      "cat": "ambiente",
-      "title": "Netanyahu está \"a tentar sabotar o novo Governo\" israelita",
-      "summary": "Antigo primeiro-ministro tinha criticado o novo executivo de Eisenkot por cancelar uma operação contra o Irão, mesmo sem apoio de Washington, durante a transição de poder em Israel.",
+      "title": "Estado com excedente de 2,1% nos primeiros nove meses do ano",
+      "summary": "Até ao terceiro trimestre, o saldo das administrações públicas fixou-se em 2,1% do PIB, ligeiramente mais elevado do que em 2025. Considerando os valores trimestrais também aumentou.",
       "source": "ECO",
-      "date": "Tue, 22 Dec 2026 21:13:10 +0000",
-      "url": "https://eco.sapo.pt/2026/12/22/trump-diz-que-netanyahu-esta-a-tentar-sabotar-o-novo-governo-israelita/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48332192-scaled-1.jpg",
+      "date": "Wed, 23 Dec 2026 11:25:06 +0000",
+      "url": "https://eco.sapo.pt/2026/12/23/saldo-das-administracoes-publicas-com-excedente-de-49-do-pib-no-terceiro-trimestre/",
+      "img": "https://eco.imgix.net/uploads/2026/10/cropped-mirandasarmentooe27.jpeg",
       "score": 0.73
     },
     {
-      "id": "fdd37ac6",
+      "id": "41721606",
       "cat": "tecnologia",
-      "title": "Why Teachers Are Bringing Food Into Classrooms",
-      "summary": "Last year, when Samuel Hill was a junior in high school, he tried Quorn, a meat substitute made from fungus, for the first time. Ordinarily, the Chicago teenager says, he’s not a mushroom fan. But cooked up in a vegetarian version of turkey tetrazzini, it impressed him. “It makes me... The post Why ",
-      "source": "Reasons to be Cheerful",
-      "date": "Mon, 14 Dec 2026 08:00:38 +0000",
-      "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
-      "img": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_0369-2-scaled.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "62c2512b",
-      "cat": "tecnologia",
-      "title": "Morre aos 96 anos o gigante de Hollywood: Clint Eastwood",
-      "summary": "Com \"Imperdoável\" venceu os Óscares de Melhor Realizador e Melhor Filme em 1993 e com \"Million Dollar Baby\" foi distinguido nas mesmas categorias em 2005.",
-      "source": "Observador",
-      "date": "Wed, 23 Dec 2026 02:37:37 +0000",
-      "url": "https://observador.pt/2026/12/23/morreu-aos-96-anos-o-gigante-de-hollywood-clint-eastwood/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:103/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23021133/48337076.jpg",
+      "title": "Decretados serviços mínimos para greves da higiene urbana em Lisboa nos próximos dias",
+      "summary": "Acórdão do colégio arbitral dita afectação de 204 motoristas e 427 trabalhadores para dias de greve. Decisão corresponde a 98,6% dos efectivos pedidos pelo município, que mantém plano de contingência.",
+      "source": "Público",
+      "date": "Wed, 23 Dec 2026 10:40:08 GMT",
+      "url": "https://www.publico.pt/2026/12/23/local/noticia/decretados-servicos-minimos-greves-higiene-urbana-lisboa-proximos-dias-2199285",
+      "img": null,
       "score": 0.7
     },
     {
-      "id": "291bace8",
+      "id": "d448e2bd",
       "cat": "tecnologia",
-      "title": "Componentes fabricados pela Nvidia encontrados em drones iranianos",
-      "summary": "Com a ajuda de Estados aliados, os EUA determinaram que estes produtos tinham sido encaminhados para o Irão através do sudeste asiático e da China, por intermediários.",
-      "source": "Jornal de Negócios",
-      "date": "Wed, 23 Dec 2026 00:35:44 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/componentes-fabricados-pela-nvidia-encontrados-em-drones-iranianos",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-16-08-55-08-534668.jpg",
+      "title": "Como evitar que os restos de comida deixem maus cheiros em casa neste Natal?",
+      "summary": "O Natal traz mais comida e também mais lixo. Pequenos gestos ajudam a evitar maus cheiros e insectos, mesmo quando é necessário guardar os resíduos durante vários dias.",
+      "source": "Público",
+      "date": "Wed, 23 Dec 2026 10:39:00 GMT",
+      "url": "https://www.publico.pt/2026/12/23/azul/noticia/evitar-restos-comida-deixem-maus-cheiros-casa-neste-natal-2199224",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "b1b7067d",
+      "cat": "tecnologia",
+      "title": "Coreia do Sul muda dezenas de instituições para fora de Seul",
+      "summary": "Governo aponta a sobrecarga da região de Seul — onde metade da população sul-coreana vive em 12% do território — como principal motivo. 27 das instituições foram movidas para a cidade de Sejong.",
+      "source": "Observador",
+      "date": "Wed, 23 Dec 2026 12:13:59 +0000",
+      "url": "https://observador.pt/2026/12/23/coreia-do-sul-muda-banco-central-e-dezenas-de-instituicoes-para-fora-de-seul/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:37/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23040912/48337008.jpg",
       "score": 0.7
     },
     {
@@ -330,6 +264,39 @@
       "date": "Tue, 09 Jan 2024 07:30:00 Z",
       "url": "https://www.tsf.pt/portugal/cultura/dancar-com-voz-os-sons-do-corpo-17627520.html",
       "img": "https://static.globalnoticias.pt/tsf/image.jpg?brand=TSF&type=generate&guid=c60ff793-efb2-4627-b086-918048a763aa&w=600&h=232&t=20240201072011",
+      "score": 0.7
+    },
+    {
+      "id": "f3da4536",
+      "cat": "desporto",
+      "title": "12h30 Festas (pouco) felizes para a arbitragem",
+      "summary": "",
+      "source": "RTP",
+      "date": "Wed, 23 Dec 2026 12:54:02 +0000",
+      "url": "https://www.rtp.pt/noticias/noticiario-desporto/12h30-festas-pouco-felizes-para-a-arbitragem_a1_1787443",
+      "img": "https://cdn-images.rtp.pt/noticias/images/antena1_default.png?w=350&amp;q=50&amp;auto=format",
+      "score": 0.7
+    },
+    {
+      "id": "e4eee3e6",
+      "cat": "tecnologia",
+      "title": "Gondomar reforça em 10,5 milhões verbas para freguesias",
+      "summary": "Verbas destinadas à manutenção corrente aumentam 10%. Novo modelo prevê uma bolsa anual até 150 mil euros por freguesia para pequenas obras, e simplifica os contratos de delegação de competências.",
+      "source": "ECO",
+      "date": "Wed, 23 Dec 2026 12:53:11 +0000",
+      "url": "https://eco.sapo.pt/2026/12/23/gondomar-reforca-financiamento-as-freguesias-em-105-milhoes-ate-2029/",
+      "img": "https://eco.imgix.net/uploads/2025/10/cropped-camara-edificio14.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "3164580c",
+      "cat": "tecnologia",
+      "title": "Caças finlandeses abatem drone na região central do país",
+      "summary": "A Força Aérea finlandesa abateu um drone suspeito no centro do país, num novo incidente que aumenta a preocupação de Helsínquia com incursões no seu espaço aéreo.",
+      "source": "ECO",
+      "date": "Wed, 23 Dec 2026 12:38:54 +0000",
+      "url": "https://eco.sapo.pt/2026/12/23/cacas-finlandeses-abatem-drone-na-regiao-central-do-pais/",
+      "img": "https://eco.imgix.net/uploads/2023/12/cropped-25944548-scaled-1.jpg",
       "score": 0.7
     }
   ]
