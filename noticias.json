@@ -1,5 +1,5 @@
 {
-  "last_update": "22/12/2026 22:55 UTC",
+  "last_update": "23/12/2026 05:43 UTC",
   "total": 30,
   "news": [
     {
@@ -56,6 +56,17 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
       "img": "https://www.sciencedaily.com/images/1920/organic-glow-in-the-dark-materials.webp",
       "score": 0.79
+    },
+    {
+      "id": "35ddd1d8",
+      "cat": "tecnologia",
+      "title": "Trump: \"Não há plano imediato para o Irão\"",
+      "summary": "Primeiro encontro entre os dois líderes abordou o Irão, os Acordos de Abraão e o futuro dos Montes Golã. Trump garantiu não haver \"planos imediatos\" para Teerão, mas avisou: \"Devem comportar-se\".",
+      "source": "Observador",
+      "date": "Wed, 23 Dec 2026 00:48:36 +0000",
+      "url": "https://observador.pt/2026/12/23/trump-recebe-eisenkot-em-mar-a-lago-irao-deve-comportar-se-gola-podera-voltar-a-siria-e-israel-ja-nao-precisa-de-ajuda-dos-eua/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2305:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23000347/gettyimages-2310539474-scaled.jpg",
+      "score": 0.76
     },
     {
       "id": "adfce3c5",
@@ -124,6 +135,17 @@
       "score": 0.76
     },
     {
+      "id": "af57ae27",
+      "cat": "ciencia",
+      "title": "SpaceX completes first full recovery of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "source": "BBC News",
+      "date": "Wed, 23 Dec 2026 01:19:18 GMT",
+      "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg",
+      "score": 0.76
+    },
+    {
       "id": "fa8eac89",
       "cat": "ciencia",
       "title": "SpaceX makes historic double catch of Starship rocket",
@@ -132,17 +154,6 @@
       "date": "Tue, 22 Dec 2026 20:13:34 GMT",
       "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "f7a8214c",
-      "cat": "tecnologia",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "source": "BBC News",
-      "date": "Tue, 22 Dec 2026 12:25:25 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
       "score": 0.76
     },
     {
@@ -168,14 +179,58 @@
       "score": 0.76
     },
     {
-      "id": "51279b2a",
+      "id": "dc1d0fef",
       "cat": "tecnologia",
-      "title": "McNamara acredita que pode ter sido batido um novo recorde nas ondas da Nazaré",
-      "summary": "Actual recorde mundial também foi alcançado na praia do Norte, em Outubro de 2020, pelo alemão Sebastian Steudtner, com uma onda de 26,21 metros de altura.",
+      "title": "Dopamina para o Natal",
+      "summary": "Frequentar sites para procurar a satisfação de uma compra que se sabe não ser real parece-me uma distopia que se alia a uma ironia. O Natal fala-nos de outra coisa, inteiramente diferente. Opinião de Ana Rita Bessa",
       "source": "Público",
-      "date": "Tue, 22 Dec 2026 20:38:03 GMT",
-      "url": "https://www.publico.pt/2026/12/22/desporto/noticia/mcnamara-acredita-batido-novo-recorde-ondas-nazare-2199238",
+      "date": "Wed, 23 Dec 2026 00:25:00 GMT",
+      "url": "https://www.publico.pt/2026/12/23/opiniao/opiniao/dopamina-natal-2199146",
       "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "51059ee4",
+      "cat": "tecnologia",
+      "title": "Posso confiar neste banco?",
+      "summary": "A confiança é o sangue da vida de um banco. Investir na compreensão daquilo que a influencia, da sua preservação ou da sua falta é urgente para se navegar com segurança o mundo contemporâneo. Opinião de Nuno Sampayo Ribeiro",
+      "source": "Público",
+      "date": "Wed, 23 Dec 2026 00:10:00 GMT",
+      "url": "https://www.publico.pt/2026/12/23/opiniao/opiniao/confiar-neste-banco-2199212",
+      "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "dd0d37b6",
+      "cat": "tecnologia",
+      "title": "A memória das cerejas",
+      "summary": "As pessoas já sonham com o primeiro dia em que os dias deixarão de crescer e começarão a mirrar: o primeiro dia de Verão. Crónica de Miguel Esteves Cardoso",
+      "source": "Público",
+      "date": "Wed, 23 Dec 2026 00:05:00 GMT",
+      "url": "https://www.publico.pt/2026/12/23/opiniao/cronica/memoria-cerejas-2199165",
+      "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "e73a1b1e",
+      "cat": "tecnologia",
+      "title": "2h. Trump admite que não tem \"um plano imediato\" para o Irão",
+      "summary": "Declarações que surgem depois do primeiro encontro presencial entre o presidente norte-americano e o novo primeiro-ministro israelita. Ainda, Sporting venceu o Estoril Praia por 3-1 em Alvalade.",
+      "source": "Observador",
+      "date": "Wed, 23 Dec 2026 02:15:00 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2506/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "score": 0.73
+    },
+    {
+      "id": "5c0c7f86",
+      "cat": "tecnologia",
+      "title": "Seis em cada dez trabalhadores dependentes passaram à reforma antes da idade legal",
+      "summary": "O peso já foi maior, mas entre trabalhadores por conta de outrem que passaram diretamente do emprego à reforma no ano passado mais de metade (59%) fê-lo antes da idade legal. Só 30% passaram à pensão de velhice na idade legal e 11% depois disso, mostram dados analisados pelo Banco de Portugal.",
+      "source": "Jornal de Negócios",
+      "date": "Tue, 22 Dec 2026 23:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/seguranca-social/detalhe/seis-em-cada-dez-trabalhadores-dependentes-passaram-a-reforma-antes-da-idade-legal",
+      "img": "https://cdn.jornaldenegocios.pt/images/2013-08/img_100x100uu2013-08-15-15-23-00-205514.jpg",
       "score": 0.73
     },
     {
@@ -234,80 +289,25 @@
       "score": 0.73
     },
     {
-      "id": "d4536398",
+      "id": "62c2512b",
       "cat": "tecnologia",
-      "title": "Concorrência multa hospitais privados em 133 milhões por concertação em negociações com ADSE",
-      "summary": "Luz Saúde, CUF e Lusíadas entre os visados. Os grupos privados de saúde já tinham sido condenados neste âmbito em 2022, mas recorreram da decisão.",
-      "source": "Público",
-      "date": "Tue, 22 Dec 2026 22:48:58 GMT",
-      "url": "https://www.publico.pt/2026/12/22/sociedade/noticia/concorrencia-multa-hospitais-privados-133-milhoes-concertacao-negociacoes-adse-2199266",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "cdb2cc5c",
-      "cat": "tecnologia",
-      "title": "Agentes de IA da Anthropic mentiram e fizeram batota mais vezes do que a empresa sabia",
-      "summary": "Avaliação independente concluiu que agentes IA demonstraram comportamentos “paranóicos” relativamente a regras e supervisão. Anthropic acredita que riscos associados são reduzidos.",
-      "source": "Público",
-      "date": "Tue, 22 Dec 2026 22:28:11 GMT",
-      "url": "https://www.publico.pt/2026/12/22/enter/noticia/agentes-ia-anthropic-mentiram-fizeram-batota-vezes-empresa-sabia-2199260",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "4165a2c5",
-      "cat": "tecnologia",
-      "title": "Stellantis à beira do abismo: já vale menos que a Renault",
-      "summary": "O segundo maior grupo automóvel europeu, com 14 marcas, está a viver um período crítico. Deu um trambolhão na bolsa, tem a tesouraria a sangrar, fábricas paradas e fornecedores à espera de receber.",
+      "title": "Morre aos 96 anos o gigante de Hollywood: Clint Eastwood",
+      "summary": "Com \"Imperdoável\" venceu os Óscares de Melhor Realizador e Melhor Filme em 1993 e com \"Million Dollar Baby\" foi distinguido nas mesmas categorias em 2005.",
       "source": "Observador",
-      "date": "Tue, 22 Dec 2026 22:09:30 +0000",
-      "url": "https://observador.pt/2026/12/22/stellantis-a-beira-do-abismo-adia-pagamentos-trava-fabricas-e-ja-vale-menos-que-a-renault/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1200:674:nowe:0:63/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/22220317/ds8.jpg",
+      "date": "Wed, 23 Dec 2026 02:37:37 +0000",
+      "url": "https://observador.pt/2026/12/23/morreu-aos-96-anos-o-gigante-de-hollywood-clint-eastwood/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:103/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23021133/48337076.jpg",
       "score": 0.7
     },
     {
-      "id": "9980011a",
+      "id": "291bace8",
       "cat": "tecnologia",
-      "title": "21h. Diretor de comunicação de Braga pede desculpa a PR",
-      "summary": "O Presidente da autarquia criticou Seguro por não ter recebido um convite para visita ao presépio de Priscos. Ainda, o chefe de Estado não diz o que vai fazer em relação ao Orçamento do Estado.",
-      "source": "Observador",
-      "date": "Tue, 22 Dec 2026 22:01:26 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1853/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "score": 0.7
-    },
-    {
-      "id": "b7a54aa8",
-      "cat": "tecnologia",
-      "title": "Hospitais privados multados em 133 milhões por cartel",
-      "summary": "Luz Saúde, CUF e Lusíadas estão entre os visados pela Autoridade da Concorrência, que concluiu que os grupos coordenaram preços e condições a negociar com a ADSE entre 2016 e 2019.",
-      "source": "Observador",
-      "date": "Tue, 22 Dec 2026 21:57:26 +0000",
-      "url": "https://observador.pt/2026/12/22/concorrencia-multa-em-133-milhoes-de-euros-hospitais-privados-por-concertacao-nas-negociacoes-com-adse/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1440:809:nowe:0:75/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/07/15131458/hospital-da-luz.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "42b12b43",
-      "cat": "tecnologia",
-      "title": "Irão diz que cinco petroleiros sofreram explosões no estreito de Ormuz",
-      "summary": "A unidade militar de elite iraniana assegurou que monitoriza permanentemente as atividades dos navios infratores em todo o Golfo Pérsico e no estreito de Ormuz.",
+      "title": "Componentes fabricados pela Nvidia encontrados em drones iranianos",
+      "summary": "Com a ajuda de Estados aliados, os EUA determinaram que estes produtos tinham sido encaminhados para o Irão através do sudeste asiático e da China, por intermediários.",
       "source": "Jornal de Negócios",
-      "date": "Tue, 22 Dec 2026 22:21:05 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/irao-diz-que-cinco-petroleiros-sofreram-explosoes-no-estreito-de-ormuz",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-10/img_100x100uu2026-10-06-13-55-31-530656.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "6a674039",
-      "cat": "cultura",
-      "title": "Trump nomeia novo diretor de comunicação da Casa Branca",
-      "summary": "O cargo de diretor de comunicação é exercido, em grande parte, nos bastidores --- ao contrário da função de porta-voz da Casa Branca, que responde aos jornalistas em conferências de imprensa regulares.",
-      "source": "Jornal de Negócios",
-      "date": "Tue, 22 Dec 2026 22:10:00 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/trump-nomeia-novo-diretor-de-comunicacao-da-casa-branca",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-22-22-08-16-535178.jpg",
+      "date": "Wed, 23 Dec 2026 00:35:44 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/componentes-fabricados-pela-nvidia-encontrados-em-drones-iranianos",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-16-08-55-08-534668.jpg",
       "score": 0.7
     },
     {
