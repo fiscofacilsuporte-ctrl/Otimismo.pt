@@ -1,5 +1,5 @@
 {
-  "last_update": "24/12/2026 05:46 UTC",
+  "last_update": "24/12/2026 13:38 UTC",
   "total": 30,
   "news": [
     {
@@ -36,14 +36,14 @@
       "score": 0.79
     },
     {
-      "id": "d31a57a7",
+      "id": "771675a3",
       "cat": "tecnologia",
-      "title": "CGI aponta atrasos significativos na transformação da RTP",
-      "summary": "Apesar de apontar melhoria dos resultados económicos, o CGI sublinha que a transformação estrutural da RTP permanece \"aquém dos compromissos e prazos originais\".",
-      "source": "ECO",
-      "date": "Wed, 23 Dec 2026 20:29:45 +0000",
-      "url": "https://eco.sapo.pt/2026/12/23/cgi-aponta-atrasos-significativos-na-transformacao-da-rtp-e-adia-conclusao-de-projetos-estruturantes-para-2028/",
-      "img": "https://eco.imgix.net/uploads/2026/08/cropped-doc200502116210303lis602360-1-2-4.jpg",
+      "title": "Europa fecha sessão reduzida no verde com queda do crude a impulsionar apetite. Imperial Brands dispara 5%",
+      "summary": "Num dia em que vários mercados da região estiveram encerrados, um menor volume de negociação não impediu um avanço dos índices europeus. Uma valorização do ouro e do euro, bem como uma retração dos preços do petróleo, marcaram a negociação.",
+      "source": "Jornal de Negócios",
+      "date": "Thu, 24 Dec 2026 13:37:27 Z",
+      "url": "https://www.jornaldenegocios.pt/mercados/detalhe/europa-fecha-sessao-reduzida-no-verde-com-queda-do-crude-a-impulsionar-apetite-imperial-brands-dispara-5",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-01/img_100x100uu2026-01-20-19-25-11-516862.jpg",
       "score": 0.76
     },
     {
@@ -124,25 +124,47 @@
       "score": 0.76
     },
     {
-      "id": "395cccb6",
-      "cat": "ciencia",
-      "title": "A touca e o taco",
-      "summary": "Não, não vou nem posso acabar com uma frase de esperança natalícia, para um “alívio brutal” das consciências. Entre a touca e o taco, a luta não acabou. Opinião de Luísa Semedo",
+      "id": "2a8ab738",
+      "cat": "geral",
+      "title": "A minha avó já era sustentável antes de a palavra estar na moda",
+      "summary": "",
       "source": "Público",
-      "date": "Thu, 24 Dec 2026 00:15:00 GMT",
-      "url": "https://www.publico.pt/2026/12/24/opiniao/opiniao/touca-taco-2199344",
+      "date": "Thu, 24 Dec 2026 13:10:26 GMT",
+      "url": "https://www.publico.pt/2026/12/24/newsletter/azul",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "b6db0fb4",
+      "id": "f0731df5",
       "cat": "cultura",
-      "title": "OE2027: Livre saúda decisão \"prudente e sensata\" do Presidente da República",
-      "summary": "Apesar de considerar positivo que o país tenha um orçamento em vigor a partir do próximo ano, Paulo Muacho insistiu nas críticas ao documento, que mereceu o voto contra do Livre.",
+      "title": "Arroja aposta em rostos que trabalharam com 5 presidentes",
+      "summary": "Figuras com histórico em várias direções da IL fazem parte da aposta de Ricardo Arroja, que conta também com o atual presidente do Conselho Nacional.",
+      "source": "Observador",
+      "date": "Thu, 24 Dec 2026 11:27:21 +0000",
+      "url": "https://observador.pt/especiais/da-fundacao-a-direcao-atual-ricardo-arroja-aposta-em-rostos-que-trabalharam-com-cinco-presidentes-da-il/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2024/06/03201132/26297567.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "3900d33a",
+      "cat": "tecnologia",
+      "title": "Greve dos trabalhadores do comércio com \"adesão significativa\", diz sindicato",
+      "summary": "A presidente do CESP avançou que, nos dias de protesto, os responsáveis das lojas costumam incluir nas escalas de folgas os trabalhadores que habitualmente fazem greve, tornando mais difícil quantificar a adesão.",
       "source": "Jornal de Negócios",
-      "date": "Wed, 23 Dec 2026 18:33:17 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/oe2027-livre-sauda-decisao-prudente-e-sensata-do-presidente-da-republica",
-      "img": "https://cdn.jornaldenegocios.pt/images/2024-12/img_100x100uu2024-12-25-23-03-36-492887.jpg",
+      "date": "Thu, 24 Dec 2026 12:21:16 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/greve-dos-trabalhadores-do-comercio-com-adesao-significativa-diz-sindicato",
+      "img": "https://cdn.jornaldenegocios.pt/images/2024-07/img_100x100uu2024-07-09-19-14-15-480954.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "be42b3ad",
+      "cat": "tecnologia",
+      "title": "Após chumbo da Concorrência, líder mundial dos rebocadores volta à carga mas deixa Sines de fora",
+      "summary": "O grupo espanhol Boluda chegou a acordo para a compra das operações da galega Remolcanosa em Portugal, mas excluindo a operação em Sines, que tinha estado na origem do chumbo da Concorrência, em maio, à aquisição da Remolcanosa.",
+      "source": "Jornal de Negócios",
+      "date": "Thu, 24 Dec 2026 11:41:07 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/apos-chumbo-da-concorrencia-lider-mundial-dos-rebocadores-volta-a-carga-mas-deixa-sines-de-fora",
+      "img": "https://cdn.jornaldenegocios.pt/images/2025-08/img_100x100uu2025-08-01-17-35-00-506802.jpg",
       "score": 0.73
     },
     {
@@ -190,14 +212,14 @@
       "score": 0.73
     },
     {
-      "id": "57c8bb04",
+      "id": "7f80f96e",
       "cat": "tecnologia",
-      "title": "ONU. Assembleia Geral aprova sucessora interina de Guterres",
-      "summary": "A Assembleia Geral das Nações Unidas nomeou Catherine Pollard como secretária-geral interina da organização, tornando-a a primeira mulher a dirigir a organização.",
+      "title": "Da compra ao impacto: o valor das escolhas sustentáveis",
+      "summary": "Ser sustentável não significa necessariamente gastar mais. Significa questionar a forma como compramos, utilizamos recursos e avaliamos o verdadeiro custo das nossas escolhas.",
       "source": "ECO",
-      "date": "Wed, 23 Dec 2026 20:49:13 +0000",
-      "url": "https://eco.sapo.pt/2026/12/23/assembleia-geral-da-onu-aprova-sucessora-interina-de-antonio-guterres/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48340806-scaled-1.jpg",
+      "date": "Thu, 24 Dec 2026 10:00:38 +0000",
+      "url": "https://eco.sapo.pt/opiniao/da-compra-ao-impacto-o-valor-das-escolhas-sustentaveis/",
+      "img": "https://ecoonline.s3.amazonaws.com/uploads/2026/12/patricia-reis-opiniao.png",
       "score": 0.73
     },
     {
@@ -223,80 +245,47 @@
       "score": 0.73
     },
     {
-      "id": "bc039c97",
-      "cat": "cultura",
-      "title": "Cartas ao director",
-      "summary": "",
+      "id": "e0369a87",
+      "cat": "tecnologia",
+      "title": "Pierre Hermé, 50 anos de carreira: “A pastelaria existe para ser comida, não apenas para o Instagram”",
+      "summary": "O mais influente chef pasteleiro da sua geração luta pelo saber-fazer francês a património da UNESCO e reivindica uma pastelaria feita para dar prazer, não para alimentar as redes sociais.",
       "source": "Público",
-      "date": "Thu, 24 Dec 2026 05:20:00 GMT",
-      "url": "https://www.publico.pt/2026/12/24/opiniao/opiniao/cartas-director-2199335",
+      "date": "Thu, 24 Dec 2026 13:17:07 GMT",
+      "url": "https://www.publico.pt/2026/12/24/fugas/noticia/pierre-herme-50-anos-carreira-pastelaria-existe-comida-nao-apenas-instagram-2198698",
       "img": null,
       "score": 0.7
     },
     {
-      "id": "647471f9",
-      "cat": "tecnologia",
-      "title": "O pouco que cabe no sapatinho dos políticos",
-      "summary": "Esqueçamos a gritaria da AR, as falhas do seu presidente, a expressão manhosa de Montenegro, o inefável semblante de cera de Carneiro quando erra ou a cara de pau de Ventura e dêmos-lhes uma prenda. Opinião de Manuel Carvalho",
+      "id": "756617d7",
+      "cat": "geral",
+      "title": "Segurança alimentar no Natal: como evitar intoxicações com bacalhau, peru e outras sobras",
+      "summary": "Ovos, temperaturas, cozedura e reaproveitamento são pontos a ter em atenção para festas boas e seguras. Não queremos que lhe calhe a fava.",
       "source": "Público",
-      "date": "Thu, 24 Dec 2026 00:20:00 GMT",
-      "url": "https://www.publico.pt/2026/12/24/opiniao/opiniao/cabe-sapatinho-politicos-2199317",
+      "date": "Thu, 24 Dec 2026 11:29:00 GMT",
+      "url": "https://www.publico.pt/2026/12/24/impar/noticia/seguranca-alimentar-natal-evitar-intoxicacoes-bacalhau-peru-sobras-2199374",
       "img": null,
       "score": 0.7
     },
     {
-      "id": "441c54da",
-      "cat": "tecnologia",
-      "title": "Acabou finalmente o drama do Orçamento?",
-      "summary": "António José Seguro deu luz verde ao Orçamento, mas as normas polémicas seguem para o Tribunal Constitucional. Rui Pedro Antunes analisa os sinais e as consequências da decisão.",
+      "id": "c87eb90b",
+      "cat": "economia",
+      "title": "O Natal também foi apanhado pelo wokismo? — Debate",
+      "summary": "Mercados de Natal que passam a mercados de Inverno e presépios contestados. Há quem fale em cancelar o Natal. Está o politicamente correto a mudar aquilo que entendemos por Natal?",
       "source": "Observador",
-      "date": "Thu, 24 Dec 2026 05:03:09 +0000",
-      "url": "https://observador.pt/programas/a-hist-ria-do-dia/acabou-finalmente-o-drama-do-orcamento/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/01/05143431/770-podcast-a-historia-do-dia-com-pedro-benevides.jpg",
+      "date": "Thu, 24 Dec 2026 12:18:33 +0000",
+      "url": "https://observador.pt/programas/contra-corrente/o-natal-tambem-foi-apanhado-pelo-wokismo-debate/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/12/16133246/770-podcast-contra-corrente-zmf-hm-hg.jpg",
       "score": 0.7
     },
     {
-      "id": "982205c1",
+      "id": "9e4a887a",
       "cat": "tecnologia",
-      "title": "As notícias das 4h",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "title": "Os 21 filmes de que mais gostámos em 2026 (e as desilusões)",
+      "summary": "Num ano em que os grandes fenómenos de bilheteira estiveram muito longe do consenso, a unanimidade veio do cinema sobre as dores europeias e da filmografia asiática, tão emocional quanto vanguardista.",
       "source": "Observador",
-      "date": "Thu, 24 Dec 2026 04:15:51 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2497/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "score": 0.7
-    },
-    {
-      "id": "20718799",
-      "cat": "tecnologia",
-      "title": "3h. CGD: canais eletrónicos vão estar disponíveis em breve",
-      "summary": "Em comunicado, o banco garante que não houve constrangimentos no património dos clientes, nem nas respetivas contas. Ainda, já entrou em vigor a primeira trégua de Natal acordada entre Moscovo e Kiev.",
-      "source": "Observador",
-      "date": "Thu, 24 Dec 2026 03:13:27 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2534/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "score": 0.7
-    },
-    {
-      "id": "16f5cabb",
-      "cat": "tecnologia",
-      "title": "Tréguas comerciais entre China e EUA levam Wall Street ao verde",
-      "summary": "As bolsas de Nova Iorque encerraram o dia em alta, animadas pelo anúncio, já perto do fecho, de que Washington e Pequim acordaram manter as tréguas comerciais por mais seis meses.",
-      "source": "Jornal de Negócios",
-      "date": "Wed, 23 Dec 2026 21:29:00 Z",
-      "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/treguas-comerciais-entre-china-e-eua-levam-wall-street-ao-verde",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-06/img_100x100uu2026-06-15-20-43-40-525211.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "6f3340df",
-      "cat": "tecnologia",
-      "title": "Suprimidos 359 comboios até às 19:00 devido à greve dos maquinistas",
-      "summary": "Os maquinistas da CP iniciaram na sexta-feira, dia 18, com efeitos já na quinta-feira, vários períodos de paralisação, total ou parcial.",
-      "source": "Jornal de Negócios",
-      "date": "Wed, 23 Dec 2026 20:49:31 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/suprimidos-359-comboios-ate-as-19-00-devido-a-greve-dos-maquinistas",
-      "img": "https://cdn.jornaldenegocios.pt/images/2020-10/img_100x100uu2020-10-22-21-09-00-387186.jpg",
+      "date": "Thu, 24 Dec 2026 12:16:33 +0000",
+      "url": "https://observador.pt/especiais/o-cinema-em-2026-os-21-filmes-que-mais-gostamos-de-ver-este-ano-e-as-maiores-desilusoes/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1540:866:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/22134559/770filmes26.jpg",
       "score": 0.7
     },
     {
@@ -322,14 +311,25 @@
       "score": 0.7
     },
     {
-      "id": "7c4e7433",
+      "id": "f9e0f151",
       "cat": "tecnologia",
-      "title": "Plataformas digitais da Justiça em manutenção durante 9 dias",
-      "summary": "As plataformas digitais da Justiça vão estar em manutenção entre 24 de dezembro e 2 de janeiro, podendo registar períodos de indisponibilidade total ou parcial dos serviços.",
+      "title": "Restaurantes e hotéis mais pessimistas com Natal e réveillon",
+      "summary": "Os proprietários de restaurantes e de alojamentos turísticos baixaram as expectativas em termos de reservas e receitas para este ano, mesmo com o Natal e a passagem de ano, concluiu a AHRESP.",
       "source": "ECO",
-      "date": "Wed, 23 Dec 2026 20:48:50 +0000",
-      "url": "https://eco.sapo.pt/2026/12/23/plataformas-digitais-da-justica-vao-estar-em-manutencao-durante-nove-dias/",
-      "img": "https://eco.imgix.net/uploads/2026/09/cropped-23461580-scaled-3.jpg",
+      "date": "Thu, 24 Dec 2026 12:16:53 +0000",
+      "url": "https://eco.sapo.pt/2026/12/24/empresarios-da-restauracao-e-hoteis-estao-mais-pessimistas-sobre-natal-e-reveillon/",
+      "img": "https://eco.imgix.net/uploads/2024/12/cropped-champagne-4410758_1280.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "36baf3ca",
+      "cat": "tecnologia",
+      "title": "O Estado que se desliga para se defender",
+      "summary": "Juízes sem plataformas, Justiça em “manutenção” e um banco público dias sem app. Desligar pode ser prudente durante uma semana, mas não responde a uma ameaça que irá agravar-se.",
+      "source": "ECO",
+      "date": "Thu, 24 Dec 2026 11:45:20 +0000",
+      "url": "https://eco.sapo.pt/opiniao/o-estado-que-se-desliga-para-se-defender/",
+      "img": "https://ecoonline.s3.amazonaws.com/uploads/2026/11/flavio-nunes-opiniao.png",
       "score": 0.7
     }
   ]
