@@ -1,5 +1,5 @@
 {
-  "last_update": "24/12/2026 22:41 UTC",
+  "last_update": "25/12/2026 05:36 UTC",
   "total": 30,
   "news": [
     {
@@ -25,24 +25,13 @@
       "score": 0.82
     },
     {
-      "id": "be737f53",
-      "cat": "tecnologia",
-      "title": "Atleta Tiago Luís Pereira reforça FC Barcelona",
-      "summary": "Tiago Luís Pereira, medalha de bronze no triplo salto nos Mundiais em pista curta de 2024, foi anunciado como reforço da equipa de atletismo do FC Barcelona.",
-      "source": "Observador",
-      "date": "Thu, 24 Dec 2026 19:20:29 +0000",
-      "url": "https://observador.pt/2026/12/24/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:33/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/24190902/43478555.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "8e9a1afc",
+      "id": "9ee6e87a",
       "cat": "tecnologia",
       "title": "Tiago Luís Pereira, bronze no triplo nos Mundiais indoor, reforça FC Barcelona",
       "summary": "Tiago Luís Pereira, medalha de bronze no triplo salto nos Mundiais em pista curta de 2024, foi hoje anunciado como reforço da equipa de atletismo do FC Barcelona.",
       "source": "RTP",
       "date": "Thu, 24 Dec 2026 18:37:38 +0000",
-      "url": "https://www.rtp.pt/noticias/outras-modalidades/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona_d1787657",
+      "url": "https://www.rtp.pt/noticias/atletismo/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona_d1787657",
       "img": "https://cdn-images.rtp.pt/icm/noticias/images/f1/f1d648a782075e62232601cb4c3a7bce.JPG?w=350&amp;q=50&amp;auto=format",
       "score": 0.76
     },
@@ -110,6 +99,17 @@
       "date": "Thu, 24 Dec 2026 17:22:25 GMT",
       "url": "https://www.publico.pt/2026/12/24/local/noticia/noite-mercado-camara-funchal-recolheu-17-toneladas-lixo-2199421",
       "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "5720f89e",
+      "cat": "tecnologia",
+      "title": "1h. Natal. Ministra da Saúde admite constrangimentos",
+      "summary": "Ana Paula Martins admite que este ano não trouxe particulares melhorias no que toca à disponibilidade de médicos no Natal. Ainda, Papa Leão XIV deseja que a \"paz do Natal\" se espalhe pelo mundo.",
+      "source": "Observador",
+      "date": "Fri, 25 Dec 2026 01:13:27 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2484/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.73
     },
     {
@@ -234,24 +234,24 @@
       "score": 0.73
     },
     {
-      "id": "10aff756",
+      "id": "efb96c50",
       "cat": "tecnologia",
-      "title": "As notícias das 22h",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "title": "3h. Marcelo Rebelo de Sousa elogia estabilidade do país",
+      "summary": "Sem falar da atualidade politica, o antigo Presidente da República defendeu apenas que a estabilidade e previsibilidade são sempre boas noticias. Ainda, Patriarca de Lisboa pede mais humanidade.",
       "source": "Observador",
-      "date": "Thu, 24 Dec 2026 22:13:50 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1920/",
+      "date": "Fri, 25 Dec 2026 03:12:16 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2535/",
       "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.7
     },
     {
-      "id": "ef4d6094",
+      "id": "d19cd1a8",
       "cat": "tecnologia",
-      "title": "As notícias das 21h",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "title": "2h. Papa deseja que a \"paz do Natal\" se espalhe pelo mundo",
+      "summary": "Na homília da Missa da Noite de Natal, no Vaticano, o Papa defendeu que \"o caminho da vida está na caridade\". Ainda, este Natal há cinco urgências de ginecologia e obstétricia encerradas.",
       "source": "Observador",
-      "date": "Thu, 24 Dec 2026 21:14:19 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1855/",
+      "date": "Fri, 25 Dec 2026 02:13:53 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2508/",
       "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.7
     },
