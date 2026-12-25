@@ -1,5 +1,5 @@
 {
-  "last_update": "25/12/2026 05:36 UTC",
+  "last_update": "25/12/2026 13:29 UTC",
   "total": 30,
   "news": [
     {
@@ -25,14 +25,36 @@
       "score": 0.82
     },
     {
-      "id": "9ee6e87a",
+      "id": "49e009af",
+      "cat": "tecnologia",
+      "title": "Governo do Japão dá luz verde a orçamento com gastos recorde em defesa",
+      "summary": "O orçamento, que ainda tem de ser aprovado pelo parlamento, é o maior da história, totalizando mais de 151 biliões de ienes (872 mil milhões de euros).",
+      "source": "Jornal de Negócios",
+      "date": "Fri, 25 Dec 2026 11:31:22 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/defesa/detalhe/governo-do-japao-da-luz-verde-a-orcamento-com-gastos-recorde-em-defesa",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-09/img_100x100uu2026-09-18-07-10-29-529676.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "8e9a1afc",
       "cat": "tecnologia",
       "title": "Tiago Luís Pereira, bronze no triplo nos Mundiais indoor, reforça FC Barcelona",
       "summary": "Tiago Luís Pereira, medalha de bronze no triplo salto nos Mundiais em pista curta de 2024, foi hoje anunciado como reforço da equipa de atletismo do FC Barcelona.",
       "source": "RTP",
       "date": "Thu, 24 Dec 2026 18:37:38 +0000",
-      "url": "https://www.rtp.pt/noticias/atletismo/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona_d1787657",
+      "url": "https://www.rtp.pt/noticias/outras-modalidades/tiago-luis-pereira-bronze-no-triplo-nos-mundiais-indoor-reforca-fc-barcelona_d1787657",
       "img": "https://cdn-images.rtp.pt/icm/noticias/images/f1/f1d648a782075e62232601cb4c3a7bce.JPG?w=350&amp;q=50&amp;auto=format",
+      "score": 0.76
+    },
+    {
+      "id": "158baaff",
+      "cat": "tecnologia",
+      "title": "Japão aprova orçamento com gastos recorde em defesa",
+      "summary": "O orçamento, que ainda tem de ser aprovado pelo parlamento, é o maior da história, totalizando mais de 151 biliões de ienes (872 mil milhões de euros).",
+      "source": "ECO",
+      "date": "Fri, 25 Dec 2026 10:02:22 +0000",
+      "url": "https://eco.sapo.pt/2026/12/25/japao-da-luz-verde-a-orcamento-com-gastos-recorde-em-defesa/",
+      "img": "https://eco.imgix.net/uploads/2025/10/cropped-doc202510214588862912470069.jpg",
       "score": 0.76
     },
     {
@@ -69,58 +91,47 @@
       "score": 0.76
     },
     {
-      "id": "401ae8b6",
-      "cat": "saude",
-      "title": "Dois membros de organização criminosa internacional detidos pela PJ no Algarve",
-      "summary": "Os dois homens, de 39 e 40 anos, estavam alojados num parque de autocaravanas quando foram localizados e detidos. São procurados em França para cumprimento de penas de prisão de oito e seis anos.",
+      "id": "3da99b6e",
+      "cat": "geral",
+      "title": "Governo do Japão dá luz verde a orçamento com gastos recorde em defesa",
+      "summary": "São 151 biliões de ienes (872 mil milhões de euros), que o Governo prevê gastar em defesa.",
       "source": "Público",
-      "date": "Thu, 24 Dec 2026 18:08:08 GMT",
-      "url": "https://www.publico.pt/2026/12/24/sociedade/noticia/dois-membros-organizacao-criminosa-internacional-detidos-pj-algarve-2199419",
+      "date": "Fri, 25 Dec 2026 11:34:17 GMT",
+      "url": "https://www.publico.pt/2026/12/25/mundo/noticia/governo-japao-luz-verde-orcamento-gastos-recorde-defesa-2199433",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "b382635b",
-      "cat": "tecnologia",
-      "title": "Economia portuguesa cresceu em 2025 com menos consumo de materiais",
-      "summary": "Uso de combustíveis fósseis está no nível mais baixo desde 2000. INE admite que parte da melhoria possa dever-se à deslocação da produção para outros países.",
-      "source": "Público",
-      "date": "Thu, 24 Dec 2026 17:26:00 GMT",
-      "url": "https://www.publico.pt/2026/12/24/azul/noticia/economia-portuguesa-cresceu-2025-menos-consumo-materiais-2199334",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "70099876",
-      "cat": "tecnologia",
-      "title": "Noite do Mercado: Câmara do Funchal recolheu 17 toneladas de lixo",
-      "summary": "Presidente da autarquia realçou que foram recolhidas menos duas toneladas do que no ano anterior, “um dado positivo” uma vez que a Câmara estima que houve “muito mais pessoas a participar”.",
-      "source": "Público",
-      "date": "Thu, 24 Dec 2026 17:22:25 GMT",
-      "url": "https://www.publico.pt/2026/12/24/local/noticia/noite-mercado-camara-funchal-recolheu-17-toneladas-lixo-2199421",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "5720f89e",
-      "cat": "tecnologia",
-      "title": "1h. Natal. Ministra da Saúde admite constrangimentos",
-      "summary": "Ana Paula Martins admite que este ano não trouxe particulares melhorias no que toca à disponibilidade de médicos no Natal. Ainda, Papa Leão XIV deseja que a \"paz do Natal\" se espalhe pelo mundo.",
+      "id": "70d9d606",
+      "cat": "ciencia",
+      "title": "12h. Papa Leão XIV alerta para os perigos da IA",
+      "summary": "O líder da Igreja Católica pede às pessoas para que não percam a consciência do que significa ser humano e agir com humanidade, alertando para o avanço tecnológico. \"Deus tornou-se Homem por nós\".",
       "source": "Observador",
-      "date": "Fri, 25 Dec 2026 01:13:27 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2484/",
+      "date": "Fri, 25 Dec 2026 12:13:14 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2536/",
       "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.73
     },
     {
-      "id": "7b011b7f",
+      "id": "3c3d0735",
       "cat": "tecnologia",
-      "title": "Wall Street celebra Natal vestida de verde",
-      "summary": "As bolsas de Nova Iorque encerraram a sessão mais curta, devido à véspera de Natal, em terreno positivo. O prolongamento das tréguas comerciais entre China e EUA animou os investidores.",
+      "title": "Escalada do preço do petróleo e venda na Namíbia. Galp Energia é a ação nacional do ano",
+      "summary": "A subida dos preços do petróleo nos mercados internacionais e dos refinados ditou a evolução dos títulos, que atingiram um recorde em 2017. Mopane e Moeve contribuíram em sentidos contrários.",
       "source": "Jornal de Negócios",
-      "date": "Thu, 24 Dec 2026 18:12:17 Z",
-      "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-celebra-natal-vestida-de-verde",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-10/img_100x100uu2026-10-27-19-35-43-531901.jpg",
+      "date": "Fri, 25 Dec 2026 11:01:00 Z",
+      "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/escalada-do-preco-petroleo-e-a-venda-na-namibia-galp-energia-e-a-acao-nacional-do-ano",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-22-08-06-00-535107.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "6ff6746d",
+      "cat": "tecnologia",
+      "title": "Greves afetam recolha de lixo em Lisboa a partir desta sexta-feira",
+      "summary": "As paralisações do Dia de Natal e do primeiro dia de 2027 abrangem todos os trabalhadores da carreira de assistente operacional do Departamento de Higiene Urbana.",
+      "source": "Jornal de Negócios",
+      "date": "Fri, 25 Dec 2026 10:53:00 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/greves-afetam-recolha-de-lixo-em-lisboa-a-partir-de-hoje",
+      "img": "https://cdn.jornaldenegocios.pt/images/2024-05/img_100x100uu2024-05-06-20-09-14-476656.jpg",
       "score": 0.73
     },
     {
@@ -157,6 +168,28 @@
       "score": 0.73
     },
     {
+      "id": "c1439dd8",
+      "cat": "tecnologia",
+      "title": "⛽Combustíveis vão subir na próxima semana",
+      "summary": "O preço por litro do gasóleo deverá subir dois cêntimos e o da gasolina 1,5 cêntimos na próxima semana, de acordo com a estimativa da Associação Nacional de Revendedores de Combustíveis.",
+      "source": "ECO",
+      "date": "Fri, 25 Dec 2026 12:39:54 +0000",
+      "url": "https://eco.sapo.pt/2026/12/25/combustiveis-vao-subir-na-proxima-semana/",
+      "img": "https://eco.imgix.net/uploads/2026/03/cropped-doc2026030746705971ma-19303.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "cb89f94b",
+      "cat": "tecnologia",
+      "title": "Good News in History, December 25",
+      "summary": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25. The post Good News in History, December 25 appeared first on Good News Network .",
+      "source": "Good News Network",
+      "date": "Fri, 25 Dec 2026 08:00:00 +0000",
+      "url": "https://www.goodnewsnetwork.org/events061225/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/02/Washington_Crossing_the_Delaware_by_Emanuel_Leutze_MMA-NYC_1851-Copy.jpg",
+      "score": 0.73
+    },
+    {
       "id": "b9b29658",
       "cat": "tecnologia",
       "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
@@ -179,14 +212,14 @@
       "score": 0.73
     },
     {
-      "id": "bc4d0518",
-      "cat": "tecnologia",
-      "title": "Good News in History, December 24",
-      "summary": "58 years ago today, the crew of Apollo 8 entered orbit around the Moon, the first humans to do so. While onboard, three astronauts—Frank Borman, Jim Lovell, and William Anders, saw the vaunted &#8220;far side&#8221; of the Moon, and took the Earthrise picture. The crew orbited the Moon 10 times over",
-      "source": "Good News Network",
-      "date": "Thu, 24 Dec 2026 08:00:00 +0000",
-      "url": "https://www.goodnewsnetwork.org/events061224/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/Earthrise-taken-by-Apollo-8-credit-public-domain.jpg",
+      "id": "f947746a",
+      "cat": "ciencia",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+      "source": "BBC News",
+      "date": "Fri, 25 Dec 2026 09:14:22 GMT",
+      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
       "score": 0.73
     },
     {
@@ -212,17 +245,6 @@
       "score": 0.73
     },
     {
-      "id": "d195672b",
-      "cat": "tecnologia",
-      "title": "Why a very early Alzheimer's jab trial is showing promise",
-      "summary": "The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.",
-      "source": "BBC News",
-      "date": "Mon, 21 Dec 2026 14:44:25 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a40/live/0d539bf0-fd45-11f1-846a-eb263a05727a.jpg",
-      "score": 0.73
-    },
-    {
       "id": "fdd37ac6",
       "cat": "tecnologia",
       "title": "Why Teachers Are Bringing Food Into Classrooms",
@@ -234,47 +256,47 @@
       "score": 0.73
     },
     {
-      "id": "efb96c50",
+      "id": "5a4b6f27",
       "cat": "tecnologia",
-      "title": "3h. Marcelo Rebelo de Sousa elogia estabilidade do país",
-      "summary": "Sem falar da atualidade politica, o antigo Presidente da República defendeu apenas que a estabilidade e previsibilidade são sempre boas noticias. Ainda, Patriarca de Lisboa pede mais humanidade.",
+      "title": "O jogo em que cumprir as regras de trânsito é que é fixe",
+      "summary": "Um mundo de Minecraft que é o oposto do GTA pode ajudar os mais novos a aprenderem regras de segurança rodoviária? A Brisa e o Visionarium acreditam que sim.",
+      "source": "Público",
+      "date": "Fri, 25 Dec 2026 11:16:00 GMT",
+      "url": "https://www.publico.pt/2026/12/25/p3/noticia/jogo-cumprir-regras-transito-fixe-2199312",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "be4c5c14",
+      "cat": "tecnologia",
+      "title": "Rural, com 29 piscinas",
+      "summary": "Na Comporta, está em avaliação um Hotel Rural que leva a palavra mais longe do que o legislador terá sonhado. Chamar rural a isto é gato escondido com o rabo de fora, e aqui o rabo cheira a cloro. Opinião de Ana Inês Patrício",
+      "source": "Público",
+      "date": "Fri, 25 Dec 2026 11:00:00 GMT",
+      "url": "https://www.publico.pt/2026/12/25/opiniao/opiniao/rural-29-piscinas-2199358",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "959ea81a",
+      "cat": "tecnologia",
+      "title": "Patriarca de Lisboa defende condições para as famílias",
+      "summary": "Na missa de Natal, Rui Valério defendeu que as famílias precisam de condições para criar e educar os filhos. E o país deve dar aos jovens \"razões para se comprometerem\".",
       "source": "Observador",
-      "date": "Fri, 25 Dec 2026 03:12:16 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2535/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "date": "Fri, 25 Dec 2026 12:42:41 +0000",
+      "url": "https://observador.pt/2026/12/25/patriarca-de-lisboa-defende-condicoes-para-as-familias-durante-homilia-de-natal/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:105/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/10/14104819/45652712.jpg",
       "score": 0.7
     },
     {
-      "id": "d19cd1a8",
+      "id": "bc640900",
       "cat": "tecnologia",
-      "title": "2h. Papa deseja que a \"paz do Natal\" se espalhe pelo mundo",
-      "summary": "Na homília da Missa da Noite de Natal, no Vaticano, o Papa defendeu que \"o caminho da vida está na caridade\". Ainda, este Natal há cinco urgências de ginecologia e obstétricia encerradas.",
+      "title": "Estas são as 29 séries mais aguardadas de 2027",
+      "summary": "Há estreias e há novas temporadas, há novos desafios para antigos protagonistas. Algumas destas novas produções já têm imagens, outras estão em segredos. Elencamos as que nos deixam mais curiosos.",
       "source": "Observador",
-      "date": "Fri, 25 Dec 2026 02:13:53 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2508/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "score": 0.7
-    },
-    {
-      "id": "eac4ca44",
-      "cat": "tecnologia",
-      "title": "Conversas que marcaram 2026: Olhares sobre os paradoxos do nosso tempo",
-      "summary": "A humanidade nunca teve tanto poder para transformar o mundo, mas esse poder não nos tornou necessariamente mais seguros, mais felizes ou menos vulneráveis, aponta o filósofo Gilles Lipovetsky, autor de livros como “A Era do Vazio”, “A Felicidade Paradoxal” e “L’Odyssée de la surpuissance”, uma refl",
-      "source": "Jornal de Negócios",
-      "date": "Thu, 24 Dec 2026 19:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/weekend/detalhe/conversas-que-marcaram-2026-olhares-sobre-os-paradoxos-do-nosso-tempo",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-23-10-09-00-535204.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "0f5af9d4",
-      "cat": "tecnologia",
-      "title": "Câmara de Évora dá parecer desfavorável a projeto fotovoltaico de 475 milhões",
-      "summary": "Assinalando que \"a Câmara de Évora não é contra as energias renováveis, nem contra a exploração da energia solar\", Carlos Zorrinho considerou porém que, neste tipo de processos, é preciso haver transparência em relação aos impactos.",
-      "source": "Jornal de Negócios",
-      "date": "Thu, 24 Dec 2026 18:20:00 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/camara-de-evora-da-parecer-desfavoravel-a-projeto-fotovoltaico-de-475-milhoes",
-      "img": "https://cdn.jornaldenegocios.pt/images/2021-10/img_100x100uu2021-10-13-14-49-22-414350.jpg",
+      "date": "Fri, 25 Dec 2026 12:36:53 +0000",
+      "url": "https://observador.pt/especiais/da-nova-the-spot-ao-regresso-de-the-studio-estas-sao-as-29-series-mais-aguardadas-de-2027/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2892:1626:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23121752/the-spot-tv.webp",
       "score": 0.7
     },
     {
@@ -300,36 +322,14 @@
       "score": 0.7
     },
     {
-      "id": "5932561b",
+      "id": "6a50c970",
       "cat": "tecnologia",
-      "title": "Certidão para nacionalidade já pode ser pedida online",
-      "summary": "Os cidadãos estrangeiros que pretendam pedir a nacionalidade portuguesa já podem solicitar pela Internet a certidão que comprova os períodos de residência legal em Portugal.",
+      "title": "Imperial Brands \"inclinada a recomendar\" negócio com Altria",
+      "summary": "Depois de receber cinco propostas diferentes, o conselho de administração da empresa britânica está \"inclinado a recomendar\" a oferta das concorrentes Altria e Japan Tobacco.",
       "source": "ECO",
-      "date": "Thu, 24 Dec 2026 15:28:50 +0000",
-      "url": "https://eco.sapo.pt/2026/12/24/certidao-da-aima-para-nacionalidade-portuguesa-ja-pode-ser-pedida-online/",
-      "img": "https://eco.imgix.net/uploads/2025/09/cropped-doc2024041842705816miguel-a-lopes-11.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "d4c842a3",
-      "cat": "tecnologia",
-      "title": "Zelensky acusa Rússia de violar cessar-fogo de Natal",
-      "summary": "As declarações do líder ucraniano surgem depois de a Rússia acusar também a Ucrânia de ter violado 346 vezes o cessar-fogo acordado entre os dois países.",
-      "source": "ECO",
-      "date": "Thu, 24 Dec 2026 14:54:19 +0000",
-      "url": "https://eco.sapo.pt/2026/12/24/zelensky-acusa-russia-de-violar-cessar-fogo-de-natal/",
-      "img": "https://eco.imgix.net/uploads/2026/05/cropped-doc202605244716861012989772.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "1f3c1c31",
-      "cat": "tecnologia",
-      "title": "Governo autoriza recrutamento de 550 oficiais de justiça",
-      "summary": "A autorização foi concedida pelo ministro de Estado e das Finanças, na quarta-feira, e, segundo o Ministério da Justiça, os trabalhos preparatórios para a abertura dos concursos já foram iniciados.",
-      "source": "ECO",
-      "date": "Thu, 24 Dec 2026 14:38:40 +0000",
-      "url": "https://eco.sapo.pt/2026/12/24/governo-autoriza-recrutamento-de-550-oficiais-de-justica/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48280485-1-scaled-2.jpg",
+      "date": "Fri, 25 Dec 2026 12:55:04 +0000",
+      "url": "https://eco.sapo.pt/2026/12/25/imperial-brands-da-presente-de-natal-as-donas-da-marlboro-e-camel-tabaqueiras-mais-perto-de-negocio-de-30-mil-milhoes/",
+      "img": "https://eco.imgix.net/uploads/2016/10/cropped-smoking-3621_960_720.jpg",
       "score": 0.7
     }
   ]
