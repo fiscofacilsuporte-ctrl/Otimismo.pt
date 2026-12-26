@@ -1,5 +1,5 @@
 {
-  "last_update": "26/12/2026 05:31 UTC",
+  "last_update": "26/12/2026 12:47 UTC",
   "total": 30,
   "news": [
     {
@@ -25,17 +25,6 @@
       "score": 0.82
     },
     {
-      "id": "23c77e68",
-      "cat": "tecnologia",
-      "title": "Morreu Gastão Teixeira, o “Lobo do Mar” que durante 30 anos salvou vidas na Ribeira",
-      "summary": "“Quem me dá o rio dá-me tudo.” Apaixonado pelo Porto e pelo rio, Gastão Teixeira ficará para a história da cidade como o homem que resgatou dezenas de pessoas das águas do Douro.",
-      "source": "Público",
-      "date": "Fri, 25 Dec 2026 23:06:29 GMT",
-      "url": "https://www.publico.pt/2026/12/25/local/noticia/morreu-gastao-teixeira-lobo-mar-durante-30-anos-salvou-vidas-ribeira-2199468",
-      "img": null,
-      "score": 0.76
-    },
-    {
       "id": "1c669610",
       "cat": "tecnologia",
       "title": "PAN diz que Montenegro ficou aquém em \"mostrar caminho\" para o país (C/ÁUDIO)",
@@ -44,28 +33,6 @@
       "date": "Fri, 25 Dec 2026 23:02:19 Z",
       "url": "https://www.jornaldenegocios.pt/economia/detalhe/pan-diz-que-montenegro-ficou-aquem-em-mostrar-caminho-para-o-pais-c-audio",
       "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-25-23-01-45-535259.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "45fbbd16",
-      "cat": "economia",
-      "title": "PSD diz que Montenegro revelou ligação à realidade dos portugueses",
-      "summary": "\"É um primeiro-ministro com esperança, com ambição, que sabe o que tem vindo a fazer para transformar o país\", disse Alexandre Poço.",
-      "source": "Jornal de Negócios",
-      "date": "Fri, 25 Dec 2026 22:31:00 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/psd-diz-que-montenegro-revelou-ligacao-a-realidade-dos-portugueses-c-audio",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-10/img_100x100uu2026-10-20-14-23-00-531461.png",
-      "score": 0.76
-    },
-    {
-      "id": "d530217e",
-      "cat": "tecnologia",
-      "title": "Montenegro aplaude caminho de Portugal e a consolidação do seu lugar no mundo. “Está a valer a pena”",
-      "summary": "Na sua mensagem de Natal, o primeiro-ministro falou das conquistas do país, tanto cá como lá fora, dizendo que \"vale a pena ir mais longe por Portugal e pelos portugueses\". E deixou um recado: \"não contem connosco para adotarmos medidas (...) que possam pôr em risco as nossas contas públicas\".",
-      "source": "Jornal de Negócios",
-      "date": "Fri, 25 Dec 2026 21:04:00 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/montenegro-aplaude-caminho-de-portugal-e-a-consolidacao-do-seu-lugar-no-mundo-esta-a-valer-a-pena",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-25-20-42-48-535255.jpg",
       "score": 0.76
     },
     {
@@ -124,25 +91,80 @@
       "score": 0.76
     },
     {
-      "id": "6d812f86",
-      "cat": "tecnologia",
-      "title": "Mísseis atingem Kiev momentos após o cessar-fogo de Natal",
-      "summary": "O cessar-fogo de 48 horas, mediado pelos EUA, foi o primeiro de três que a Rússia e a Ucrânia acordaram para o Natal.",
+      "id": "9ac0a5f4",
+      "cat": "sociedade",
+      "title": "Pela serra de Sintra, plantar e desbravar: é bom “para si, para a natureza e para o futuro”",
+      "summary": "Uma mão no sacho, outra no azevinho, eis os “Guardiões da Serra”. O património pede, Sintra agradece e os voluntários regressam, muitos em família.",
       "source": "Público",
-      "date": "Fri, 25 Dec 2026 23:50:56 GMT",
-      "url": "https://www.publico.pt/2026/12/25/mundo/noticia/misseis-atingem-kiev-momentos-apos-cessarfogo-natal-2199469",
+      "date": "Sat, 26 Dec 2026 11:01:00 GMT",
+      "url": "https://www.publico.pt/2026/12/26/fugas/reportagem/serra-sintra-plantar-desbravar-bom-natureza-futuro-2198946",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "88c5f00c",
+      "id": "d00fe6dd",
       "cat": "tecnologia",
-      "title": "Do “discurso pequenino” à “auto-ajuda”: esquerda critica mensagem de Natal de Montenegro",
-      "summary": "Socialistas não poupam nas críticas à mensagem de Natal do primeiro-ministro: “discurso de auto-ajuda” e “auto-elogio deslocado da vida dos portugueses ”. Chega, IL e PCP deixam reacção para depois.",
+      "title": "Voluntários da Just a Change pintam para combater pobreza habitacional",
+      "summary": "Tudo começou com um grupo de amigos que foi cantar para a Baixa lisboeta com um cartaz com um pedido em inglês: just a change — a palavra serve bem para “uns trocos”, mas também quer dizer “mudança”.",
       "source": "Público",
-      "date": "Fri, 25 Dec 2026 22:52:31 GMT",
-      "url": "https://www.publico.pt/2026/12/25/politica/noticia/discurso-pequenino-autoajuda-esquerda-critica-mensagem-natal-montenegro-2199467",
+      "date": "Sat, 26 Dec 2026 09:34:00 GMT",
+      "url": "https://www.publico.pt/2026/12/26/impar/noticia/voluntarios-just-change-pintam-combater-pobreza-habitacional-2198800",
       "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "c64270ef",
+      "cat": "tecnologia",
+      "title": "Montenegro usou a \"alma\" para disfarçar um país sem corpo?",
+      "summary": "Na análise ao discurso do primeiro-ministro, João Torres (PS) e Miguel Corte-Real (Chega) criticam a falta de soluções e empatia, enquanto Paulo Núncio (CDS) enaltece o realismo e as contas certas.",
+      "source": "Observador",
+      "date": "Sat, 26 Dec 2026 12:07:33 +0000",
+      "url": "https://observador.pt/programas/explicador/montenegro-usou-a-alma-para-disfarcar-um-pais-sem-corpo/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2019/09/24112758/770-podcast-explicador.png",
+      "score": 0.73
+    },
+    {
+      "id": "1444dd73",
+      "cat": "geral",
+      "title": "Contentores cheios e lixo nas ruas por greve em Bragança",
+      "summary": "A greve dos trabalhadores que recolhem lixo em cinco concelhos do distrito de Bragança continua este sábado e está com uma adesão superior a 70%, segundo avançou o sindicato.",
+      "source": "Observador",
+      "date": "Sat, 26 Dec 2026 12:01:48 +0000",
+      "url": "https://observador.pt/2026/12/26/contentores-cheios-e-lixo-nas-ruas-devido-a-greve-em-cinco-concelhos-de-braganca/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2298:nowe:0:432/q:70/plain/https://s3.observador.pt/wp-content/uploads/2024/12/27192631/dventura-lixo-lisboa-4-scaled.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "f96980a0",
+      "cat": "tecnologia",
+      "title": "Bodycams só chegam aos polícias em 2027",
+      "summary": "Governo pretendia que câmaras começassem a ser usadas ainda em 2026, mas ainda decorre avaliação dos testes à plataforma de registo de imagens, pelo que só acontecerá só no primeiro trimestre de 2027.",
+      "source": "Observador",
+      "date": "Sat, 26 Dec 2026 11:27:06 +0000",
+      "url": "https://observador.pt/2026/12/26/bodycams-so-chegam-as-maos-dos-policias-portugueses-no-primeiro-trimestre-de-2027/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:80/q:70/plain/https://s3.observador.pt/wp-content/uploads/2022/05/20211012/22173394.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "a5287721",
+      "cat": "economia",
+      "title": "PCP acusa Montenegro de \"narrativa efabulada\" distante do \"país real\"",
+      "summary": "Os comunistas dizem que Luís Montenegro \"procurou esconder os resultados da sua política\" na mensagem de Natal e teve toda uma intervenção \"muito voltada para o ego do primeiro-ministro\".",
+      "source": "Jornal de Negócios",
+      "date": "Sat, 26 Dec 2026 11:09:35 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/pcp-acusa-montenegro-de-narrativa-efabulada-distante-do-pais-real",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-06/img_100x100uu2026-06-14-20-02-50-525176.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "700a6c8e",
+      "cat": "tecnologia",
+      "title": "Ventura acusa primeiro-ministro de discurso \"absolutamente vazio\"",
+      "summary": "Presidente do Chega diz que a mensagem de Natal é \"um símbolo do fracasso, da ineficácia, da falta de empatia e sensibilidade\" do Governo de Luís Montenegro.",
+      "source": "Jornal de Negócios",
+      "date": "Sat, 26 Dec 2026 10:21:44 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/ventura-acusa-primeiro-ministro-de-discurso-absolutamente-vazio",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-18-19-48-13-534958.jpg",
       "score": 0.73
     },
     {
@@ -179,9 +201,20 @@
       "score": 0.73
     },
     {
+      "id": "6fd31208",
+      "cat": "tecnologia",
+      "title": "Ventura acusa primeiro-ministro de discurso \"absolutamente vazio\"",
+      "summary": "\"Um discurso absolutamente vazio, de palavras vazias, que nada têm a ver com as dificuldades que as pessoas, as famílias, as empresas estão a passar no Portugal de hoje\", criticou André Ventura.",
+      "source": "ECO",
+      "date": "Sat, 26 Dec 2026 10:38:15 +0000",
+      "url": "https://eco.sapo.pt/2026/12/26/ventura-acusa-primeiro-ministro-de-discurso-absolutamente-vazio/",
+      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48329663-scaled-1.jpg",
+      "score": 0.73
+    },
+    {
       "id": "af8b5496",
       "cat": "tecnologia",
-      "title": "Montenegro recusa \"vender ilusões” com \"medidas populistas\"",
+      "title": "PM recusa \"vender ilusões” com \"medidas populistas\"",
       "summary": "Na mensagem natalícia, o primeiro-ministro reconheceu as dificuldades por que passam os portuguesas e frisou que o esforço para manter as contas públicas equilibradas “está a valer a pena”.",
       "source": "ECO",
       "date": "Fri, 25 Dec 2026 21:01:48 +0000",
@@ -198,17 +231,6 @@
       "date": "Fri, 25 Dec 2026 18:05:13 +0000",
       "url": "https://eco.sapo.pt/especiais/__trashed-9/",
       "img": "https://eco.imgix.net/uploads/2026/12/outlook-m-2000x1125-2.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "a87751d5",
-      "cat": "tecnologia",
-      "title": "Rei Carlos III pede que não se deixe a IA ofuscar humanidade",
-      "summary": "O rei de Inglaterra apelou a que não se deixe que os avanços tecnológicos \"ofusquem\" a humanidade, numa mensagem de Natal em que abordou as mudanças provocadas pela IA e as preocupações que suscitam.",
-      "source": "ECO",
-      "date": "Fri, 25 Dec 2026 16:42:40 +0000",
-      "url": "https://eco.sapo.pt/2026/12/25/rei-carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-humanidade/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48109746-scaled-1.jpg",
       "score": 0.73
     },
     {
@@ -278,36 +300,14 @@
       "score": 0.73
     },
     {
-      "id": "c7808e23",
-      "cat": "cultura",
-      "title": "Prepare a carteira para os aumentos de 2027",
-      "summary": "Da habitação à energia e à alimentação, o novo ano traz aumento de despesas. Neste episódio explicamos os aumentos anunciados, dissecamos as más notícias (e ouvimos Taylor Swift, para compensar).",
-      "source": "Observador",
-      "date": "Sat, 26 Dec 2026 05:02:15 +0000",
-      "url": "https://observador.pt/programas/a-hist-ria-do-dia/prepare-a-carteira-para-os-aumentos-de-2027/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/01/05143431/770-podcast-a-historia-do-dia-com-pedro-benevides.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "0eaa771d",
+      "id": "91e98490",
       "cat": "tecnologia",
-      "title": "1h. Novas explosões em Kiev após o fim da trégua de Natal",
-      "summary": "Pelo menos duas explosões foram ouvidas em Kiev após um alerta de mísseis russos. A trégua terminou às 21h00. Ainda, buscas pelo jovem desaparecido na Póvoa de Varzim retomam ao início do dia.",
-      "source": "Observador",
-      "date": "Sat, 26 Dec 2026 01:12:40 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2485/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "score": 0.7
-    },
-    {
-      "id": "1cd4763e",
-      "cat": "tecnologia",
-      "title": "O Ministério Público vai ser posto na ordem. E os arguidos?",
-      "summary": "Os arguidos poderosos podem ficar descansados com a reforma da Justiça engendrada por este Governo: em Portugal, mesmo quando alguma coisa muda, fica sempre tudo na mesma.",
-      "source": "Observador",
-      "date": "Sat, 26 Dec 2026 00:25:45 +0000",
-      "url": "https://observador.pt/opiniao/o-ministerio-publico-vai-ser-posto-na-ordem-e-os-arguidos/",
-      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2124%3A2124%3Anowe%3A955%3A75%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F04%2F23151538%2Fjporfirio-retratos-redacao-2026-01-81-scaled.jpg",
+      "title": "Zohran Mamdani completa um ano de “socialismo do esgoto” em Nova Iorque",
+      "summary": "O presidente da câmara nova-iorquino, que tomou posse as zero horas de 1 de Janeiro, está empenhado em demonstrar que o socialismo democrata é capaz de apresentar resultados concretos.",
+      "source": "Público",
+      "date": "Sat, 26 Dec 2026 12:11:53 GMT",
+      "url": "https://www.publico.pt/2026/12/26/mundo/noticia/zohran-mamdani-completa-ano-socialismo-esgoto-nova-iorque-2199478",
+      "img": null,
       "score": 0.7
     },
     {
