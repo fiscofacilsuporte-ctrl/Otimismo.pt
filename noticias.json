@@ -1,5 +1,5 @@
 {
-  "last_update": "25/12/2026 22:41 UTC",
+  "last_update": "26/12/2026 05:31 UTC",
   "total": 30,
   "news": [
     {
@@ -23,6 +23,28 @@
       "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
       "img": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/header-palestine-museum.jpg",
       "score": 0.82
+    },
+    {
+      "id": "23c77e68",
+      "cat": "tecnologia",
+      "title": "Morreu Gastão Teixeira, o “Lobo do Mar” que durante 30 anos salvou vidas na Ribeira",
+      "summary": "“Quem me dá o rio dá-me tudo.” Apaixonado pelo Porto e pelo rio, Gastão Teixeira ficará para a história da cidade como o homem que resgatou dezenas de pessoas das águas do Douro.",
+      "source": "Público",
+      "date": "Fri, 25 Dec 2026 23:06:29 GMT",
+      "url": "https://www.publico.pt/2026/12/25/local/noticia/morreu-gastao-teixeira-lobo-mar-durante-30-anos-salvou-vidas-ribeira-2199468",
+      "img": null,
+      "score": 0.76
+    },
+    {
+      "id": "1c669610",
+      "cat": "tecnologia",
+      "title": "PAN diz que Montenegro ficou aquém em \"mostrar caminho\" para o país (C/ÁUDIO)",
+      "summary": "Inês Sousa Real acusou o primeiro-ministro de continuar a \"namorar mais aquilo que são os discursos da extrema-direita\". Como ponto positivo da mensagem, considerou que Montenegro \"teve uma primeira palavra para com os mais vulneráveis do nosso país, o que acaba por ser também uma mudança de discurs",
+      "source": "Jornal de Negócios",
+      "date": "Fri, 25 Dec 2026 23:02:19 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/pan-diz-que-montenegro-ficou-aquem-em-mostrar-caminho-para-o-pais-c-audio",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-25-23-01-45-535259.jpg",
+      "score": 0.76
     },
     {
       "id": "45fbbd16",
@@ -102,69 +124,25 @@
       "score": 0.76
     },
     {
-      "id": "1dad3c9e",
-      "cat": "ciencia",
-      "title": "Morreu José Manuel Lopes Cordeiro, referência na história do património industrial",
-      "summary": "Tinha 73 anos e foi fundador e director do Museu da Ciência e da Indústria do Porto e do Museu da Indústria Têxtil da Bacia do Ave, sendo autor da obra de referência 1820. Revolução Liberal do Porto .",
+      "id": "6d812f86",
+      "cat": "tecnologia",
+      "title": "Mísseis atingem Kiev momentos após o cessar-fogo de Natal",
+      "summary": "O cessar-fogo de 48 horas, mediado pelos EUA, foi o primeiro de três que a Rússia e a Ucrânia acordaram para o Natal.",
       "source": "Público",
-      "date": "Fri, 25 Dec 2026 21:30:19 GMT",
-      "url": "https://www.publico.pt/2026/12/25/culturaipsilon/noticia/morreu-jose-manuel-lopes-cordeiro-referencia-historia-patrimonio-industrial-2199466",
+      "date": "Fri, 25 Dec 2026 23:50:56 GMT",
+      "url": "https://www.publico.pt/2026/12/25/mundo/noticia/misseis-atingem-kiev-momentos-apos-cessarfogo-natal-2199469",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "5bd145a7",
+      "id": "88c5f00c",
       "cat": "tecnologia",
-      "title": "Vídeo: Fernando Pessoa e a “alma portuguesa” na mensagem de Natal de Montenegro",
-      "summary": "&ldquo;Tudo vale a pena se a alma n&atilde;o &eacute; pequena&rdquo;, citou o primeiro-ministro, que apelou aos portugueses para seguirem em frente &ldquo;com confian&ccedil;a e com alma&rdquo;.",
+      "title": "Do “discurso pequenino” à “auto-ajuda”: esquerda critica mensagem de Natal de Montenegro",
+      "summary": "Socialistas não poupam nas críticas à mensagem de Natal do primeiro-ministro: “discurso de auto-ajuda” e “auto-elogio deslocado da vida dos portugueses ”. Chega, IL e PCP deixam reacção para depois.",
       "source": "Público",
-      "date": "Fri, 25 Dec 2026 21:12:00 GMT",
-      "url": "https://www.publico.pt/2026/12/25/video/video-montenegro-evoca-fernando-pessoa-alma-portuguesa-mensagem-natal-20261224-165705",
+      "date": "Fri, 25 Dec 2026 22:52:31 GMT",
+      "url": "https://www.publico.pt/2026/12/25/politica/noticia/discurso-pequenino-autoajuda-esquerda-critica-mensagem-natal-montenegro-2199467",
       "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "a5d2a3ea",
-      "cat": "geral",
-      "title": "Evocando “alma portuguesa”, Montenegro promete seguir governação sem “vender ilusões”",
-      "summary": "Na mensagem de Natal, o primeiro-ministro evoca “alma portuguesa” de Fernando Pessoa para defender o rumo do Governo e rejeitar medidas “populistas” da oposição. “Está a valer a pena”, diz Montenegro.",
-      "source": "Público",
-      "date": "Fri, 25 Dec 2026 21:01:00 GMT",
-      "url": "https://www.publico.pt/2026/12/25/politica/noticia/evocando-alma-portuguesa-montenegro-promete-seguir-governacao-vender-ilusoes-2199462",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "a2393d1e",
-      "cat": "tecnologia",
-      "title": "Montenegro volta a falar em Ronaldo mas agarra-se a Pessoa",
-      "summary": "Na mensagem de Natal, o primeiro-ministro fala na alma portuguesa dada a conhecer por Fernando Pessoa mas volta a citar a mentalidade Cristiano Ronaldo para falar sobre a coragem de tomar decisões.",
-      "source": "Observador",
-      "date": "Fri, 25 Dec 2026 21:11:15 +0000",
-      "url": "https://observador.pt/programas/reportagem-observador/montenegro-volta-a-falar-em-ronaldo-mas-agarra-se-a-pessoa/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/08/12170203/770-podcast-reportagem-observador.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "874493ee",
-      "cat": "tecnologia",
-      "title": "A mensagem de Natal de Montenegro nas entrelinhas",
-      "summary": "Sem deixar cair o exemplo de Cristiano Ronaldo, primeiro-ministro aproveita mensagem de Natal para combater PS e Chega e para mostrar aos portugueses que não é indiferente ao aumento do custo de vida.",
-      "source": "Observador",
-      "date": "Fri, 25 Dec 2026 21:02:50 +0000",
-      "url": "https://observador.pt/especiais/a-resposta-a-oposicao-populista-e-a-ideia-de-insensibilidade-social-a-mensagem-de-natal-de-montenegro-nas-entrelinhas/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1590:894:nowe:0:83/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/12/31202045/doc202512244625322745.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "6c2e3287",
-      "cat": "tecnologia",
-      "title": "PS acusa PM de fazer discurso de autoajuda \"deslocado da vida dos portugueses\"",
-      "summary": "\"Esperava, pelo menos, que o senhor primeiro-ministro olhasse para 2027 e dissesse aos portugueses que o futuro pode ser melhor\", afirmou Eurico Brilhante Dias.",
-      "source": "Jornal de Negócios",
-      "date": "Fri, 25 Dec 2026 22:28:48 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/ps-acusa-pm-de-fazer-discurso-de-autoajuda-deslocado-da-vida-dos-portugueses",
-      "img": "https://cdn.jornaldenegocios.pt/images/2025-12/img_100x100uu2025-12-19-19-37-00-515025.jpg",
       "score": 0.73
     },
     {
@@ -300,14 +278,36 @@
       "score": 0.73
     },
     {
-      "id": "039e15e7",
-      "cat": "tecnologia",
-      "title": "Da conta da luz ao carrinho de compras, 2027 traz aumentos",
-      "summary": "Entrada em 2027 traz novos preços em bens e serviços essenciais. Energia volta a pesar no bolso dos portugueses, tal como a alimentação. Incerteza vai marcar o novo ano.",
+      "id": "c7808e23",
+      "cat": "cultura",
+      "title": "Prepare a carteira para os aumentos de 2027",
+      "summary": "Da habitação à energia e à alimentação, o novo ano traz aumento de despesas. Neste episódio explicamos os aumentos anunciados, dissecamos as más notícias (e ouvimos Taylor Swift, para compensar).",
       "source": "Observador",
-      "date": "Fri, 25 Dec 2026 22:04:19 +0000",
-      "url": "https://observador.pt/especiais/da-conta-da-luz-ao-carrinho-de-compras-o-ano-novo-chega-com-aumentos-o-que-vai-mudar-nos-precos-em-2027/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4000:2246:nowe:0:244/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/22124528/gettyimages-2309283919.jpg",
+      "date": "Sat, 26 Dec 2026 05:02:15 +0000",
+      "url": "https://observador.pt/programas/a-hist-ria-do-dia/prepare-a-carteira-para-os-aumentos-de-2027/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/01/05143431/770-podcast-a-historia-do-dia-com-pedro-benevides.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "0eaa771d",
+      "cat": "tecnologia",
+      "title": "1h. Novas explosões em Kiev após o fim da trégua de Natal",
+      "summary": "Pelo menos duas explosões foram ouvidas em Kiev após um alerta de mísseis russos. A trégua terminou às 21h00. Ainda, buscas pelo jovem desaparecido na Póvoa de Varzim retomam ao início do dia.",
+      "source": "Observador",
+      "date": "Sat, 26 Dec 2026 01:12:40 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2485/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "score": 0.7
+    },
+    {
+      "id": "1cd4763e",
+      "cat": "tecnologia",
+      "title": "O Ministério Público vai ser posto na ordem. E os arguidos?",
+      "summary": "Os arguidos poderosos podem ficar descansados com a reforma da Justiça engendrada por este Governo: em Portugal, mesmo quando alguma coisa muda, fica sempre tudo na mesma.",
+      "source": "Observador",
+      "date": "Sat, 26 Dec 2026 00:25:45 +0000",
+      "url": "https://observador.pt/opiniao/o-ministerio-publico-vai-ser-posto-na-ordem-e-os-arguidos/",
+      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A2124%3A2124%3Anowe%3A955%3A75%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F04%2F23151538%2Fjporfirio-retratos-redacao-2026-01-81-scaled.jpg",
       "score": 0.7
     },
     {
