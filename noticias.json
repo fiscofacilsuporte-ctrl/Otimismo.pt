@@ -1,6 +1,6 @@
 {
-  "last_update": "26/12/2026 21:38 UTC",
-  "total": 30,
+  "last_update": "27/12/2026 05:21 UTC",
+  "total": 27,
   "news": [
     {
       "id": "fd7cc63b",
@@ -25,15 +25,15 @@
       "score": 0.82
     },
     {
-      "id": "6bb905f0",
-      "cat": "desporto",
-      "title": "\"Papa-medalhas\". Fernando Pimenta já soma 188 em toda a carreira",
-      "summary": "Ganhou medalhas e repetiu títulos de campeão da Europa e do Mundo. Falta-lhe o ouro olímpico.",
-      "source": "RTP",
-      "date": "Sat, 26 Dec 2026 14:26:49 +0000",
-      "url": "https://www.rtp.pt/noticias/desporto/papa-medalhas-fernando-pimenta-ja-soma-188-em-toda-a-carreira_v1787821",
-      "img": "https://cdn-images.rtp.pt/icm/images/fb/fb41db3985c637daaa6ad0dca9206a80_N.jpg?",
-      "score": 0.79
+      "id": "7c1d8f46",
+      "cat": "tecnologia",
+      "title": "Deixem-nos estar orgulhosos da criação, caramba!",
+      "summary": "O desenvolvimento tecnológico é muito positivo, mas não supera a capacidade humana de questionar e, fundamental, de falhar. Opinião de Pedro Adão e Silva",
+      "source": "Público",
+      "date": "Sun, 27 Dec 2026 00:00:01 GMT",
+      "url": "https://www.publico.pt/2026/12/27/opiniao/opiniao/deixemnos-estar-orgulhosos-criacao-caramba-2199488",
+      "img": null,
+      "score": 0.76
     },
     {
       "id": "46080118",
@@ -91,36 +91,25 @@
       "score": 0.76
     },
     {
-      "id": "228a6a24",
-      "cat": "saude",
-      "title": "Pressão nos hospitais: doentes urgentes no Amadora-Sintra esperam mais de dez horas para serem vistos",
-      "summary": "Bastonário dos médicos considerou que a situação é “preocupante” e criticou a “falta de organização de todo o sistema”, ao mesmo tempo que pediu colaboração entre as diferentes unidades de saúde.",
+      "id": "a9aa2e93",
+      "cat": "tecnologia",
+      "title": "O regresso de Sísifo, talvez?",
+      "summary": "Seja qual for a opinião que se tiver da iniciativa do Presidente da República, estamos perante um desafio que é lançado a todos, de conseguirem chegar a acordo naquilo que há de essencial no SNS. Opinião de Cipriano Justo",
       "source": "Público",
-      "date": "Sat, 26 Dec 2026 19:10:05 GMT",
-      "url": "https://www.publico.pt/2026/12/26/sociedade/noticia/pressao-hospitais-doentes-urgentes-amadorasintra-esperam-dez-horas-serem-vistos-2199508",
+      "date": "Sun, 27 Dec 2026 00:20:00 GMT",
+      "url": "https://www.publico.pt/2026/12/27/opiniao/opiniao/regresso-sisifo-2198666",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "f859c99b",
+      "id": "adb7115c",
       "cat": "tecnologia",
-      "title": "BMW vai ter de chamar até dois milhões de veículos à oficina devido a problema técnico",
-      "summary": "De acordo com o jornal Bild, o problema estará no motor de arranque dos veículos.",
-      "source": "Jornal de Negócios",
-      "date": "Sat, 26 Dec 2026 19:07:40 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/bmw-vai-ter-de-chamar-ate-dois-milhoes-de-veiculos-a-oficina-devido-a-problema-tecnico",
-      "img": "https://cdn.jornaldenegocios.pt/images/2025-11/img_100x100uu2025-11-05-12-02-31-512507.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "a5287721",
-      "cat": "economia",
-      "title": "PCP acusa Montenegro de \"narrativa efabulada\" distante do \"país real\"",
-      "summary": "Os comunistas dizem que Luís Montenegro \"procurou esconder os resultados da sua política\" na mensagem de Natal e teve toda uma intervenção \"muito voltada para o ego do primeiro-ministro\".",
-      "source": "Jornal de Negócios",
-      "date": "Sat, 26 Dec 2026 11:09:35 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/pcp-acusa-montenegro-de-narrativa-efabulada-distante-do-pais-real",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-06/img_100x100uu2026-06-14-20-02-50-525176.jpg",
+      "title": "O futuro económico do Douro em risco – carta aberta",
+      "summary": "Perante estes números, importa questionar a racionalidade económica de uma medida que coloca em causa duas atividades económicas fundamentais para a sustentabilidade da região. Opinião de Jorge Dias",
+      "source": "Público",
+      "date": "Sun, 27 Dec 2026 00:15:00 GMT",
+      "url": "https://www.publico.pt/2026/12/27/opiniao/opiniao/futuro-economico-douro-risco-carta-aberta-2199420",
+      "img": null,
       "score": 0.73
     },
     {
@@ -132,6 +121,17 @@
       "date": "Mon, 08 Jan 2024 14:49:00 Z",
       "url": "https://www.tsf.pt/portugal/sociedade/morreu-arnaldo-trindade-fundador-da-orfeu-17625516.html",
       "img": "https://static.globalnoticias.pt/tsf/image.jpg?brand=TSF&type=generate&guid=f1efa3b6-8573-4486-b03d-10ae87867f13&w=600&h=232&t=20240201072011",
+      "score": 0.73
+    },
+    {
+      "id": "1bbe150f",
+      "cat": "tecnologia",
+      "title": "Manchester City vence em Newcastle",
+      "summary": "O Manchester City conquistou uma importante vitória fora de casa frente ao Newcastle United por 2-1, este sábado, em partida referente à 17.ª jornada da Premier League.",
+      "source": "RTP",
+      "date": "Sat, 26 Dec 2026 22:26:26 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/manchester-city-vence-em-newcastle_d1787864",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/28/28840408f349049691c807a05bef17d7.JPG?w=350&amp;q=50&amp;auto=format",
       "score": 0.73
     },
     {
@@ -154,17 +154,6 @@
       "date": "Sat, 26 Dec 2026 15:35:05 +0000",
       "url": "https://www.rtp.pt/noticias/futebol-internacional/aston-villa-abre-boxing-day-com-vitoria-em-casa-frente-ao-leeds_d1787831",
       "img": "https://cdn-images.rtp.pt/icm/noticias/images/a3/a3eb1d6f3d4965fc59afd497c8a57011.JPG?w=350&amp;q=50&amp;auto=format",
-      "score": 0.73
-    },
-    {
-      "id": "4066ff53",
-      "cat": "tecnologia",
-      "title": "Febre pelo Claude e foguetões levou a dois IPO históricos",
-      "summary": "Este ano fica marcado pelas estreias em bolsa da Anthropic e da SpaceX, que foram recordistas, mas 2026 foi de “contrastes”, até porque houve várias ofertas públicas iniciais que ficaram só à porta.",
-      "source": "ECO",
-      "date": "Sat, 26 Dec 2026 14:55:34 +0000",
-      "url": "https://eco.sapo.pt/especiais/entusiasmo-pelo-claude-e-foguetoes-levou-a-dois-ipo-historicos-em-2026/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-doc202612104827070413442471.jpg",
       "score": 0.73
     },
     {
@@ -223,69 +212,36 @@
       "score": 0.73
     },
     {
-      "id": "4811d35c",
+      "id": "7a4d0b9c",
       "cat": "tecnologia",
-      "title": "Dez anos de Guterres na ONU: um secretário-geral que ficou aquém",
-      "summary": "Seria possível ser um melhor secretário-geral das Nações Unidas num tempo de desmantelamento do multilateralismo e do Presidente dos EUA mais hostil à ONU de que há memória?",
-      "source": "Público",
-      "date": "Sat, 26 Dec 2026 20:15:00 GMT",
-      "url": "https://www.publico.pt/2026/12/26/mundo/noticia/dez-anos-guterres-onu-secretariogeral-ficou-aquem-2199272",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "0dbcc02f",
-      "cat": "geral",
-      "title": "Johan Manzambi é um homem de esquerda. E de direita. E do centrão",
-      "summary": "Como bom canivete suíço, este rapaz de Genebra faz um pouco de tudo. Até à baliza ele gosta de ir, mas, na Liga inglesa, não lhe dão assim tanta liberdade.",
-      "source": "Público",
-      "date": "Sat, 26 Dec 2026 19:40:25 GMT",
-      "url": "https://www.publico.pt/2026/12/26/desporto/noticia/johan-manzambi-homem-esquerda-direita-centrao-2199512",
-      "img": null,
-      "score": 0.7
-    },
-    {
-      "id": "d8227f00",
-      "cat": "tecnologia",
-      "title": "Cheias ameaçam norte de Moçambique",
-      "summary": "Chuvas persistentes nas bacias do Rovuma, Messalo e Monapo preocupam as autoridades. As comunidades ribeirinhas foram aconselhadas a evitar atravessar leitos de rios e redobrar cuidados.",
+      "title": "4h. Sérvia vai hoje às urnas para escolher novo presidente",
+      "summary": "O candidato apoiado pelo movimento estudantil é o favorito às presidenciais, marcadas pelo boicote do partido do ex-presidente Vucic. Ainda, sobe para 74 o número de feridos nos protestos em Israel.",
       "source": "Observador",
-      "date": "Sat, 26 Dec 2026 19:54:04 +0000",
-      "url": "https://observador.pt/2026/12/26/autoridades-mocambicanas-alertam-para-risco-de-inundacoes-no-norte-do-pais/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:25/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/26193507/46460105.jpg",
+      "date": "Sun, 27 Dec 2026 04:13:19 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2500/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.7
     },
     {
-      "id": "dec58222",
-      "cat": "geral",
-      "title": "Bruno Pinheiro suspenso um jogo por protestos ao árbitro",
-      "summary": "O Conselho de Disciplina da FPF puniu o treinador do Académico de Viseu pela expulsão por protestos contra um penálti no jogo da 15.ª jornada, perdido por 3-2 ante o Braga.",
-      "source": "Observador",
-      "date": "Sat, 26 Dec 2026 19:51:30 +0000",
-      "url": "https://observador.pt/2026/12/26/treinador-do-academico-de-viseu-punido-com-um-jogo-de-castigo/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/26194524/48336119.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "c486344e",
+      "id": "85c5031b",
       "cat": "tecnologia",
-      "title": "Pelo menos 21 pessoas morrem esmagadas na Nigéria",
-      "summary": "Elementos da comunidade cristã estavam reunidos para receber presentes e comida de Natal, numa iniciativa para incentivar a harmonia religiosa.",
+      "title": "As notícias das 2h",
+      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
       "source": "Observador",
-      "date": "Sat, 26 Dec 2026 19:27:53 +0000",
-      "url": "https://observador.pt/2026/12/26/pelo-menos-21-pessoas-morrem-esmagadas-na-nigeria-em-evento-para-receber-comida-e-presentes-de-natal/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2024/08/02142352/43329010.jpg",
+      "date": "Sun, 27 Dec 2026 02:14:04 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2510/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.7
     },
     {
-      "id": "10844b5b",
+      "id": "9fb5d9f3",
       "cat": "tecnologia",
-      "title": "Venda da TAP à Lufthansa, Estado na REN e Lego em Estarreja. Os negócios que marcaram o ano em Portugal",
-      "summary": "Acordada a venda da posição minoritária da TAP, Governo prepara saída total do capital.",
-      "source": "Jornal de Negócios",
-      "date": "Sat, 26 Dec 2026 18:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/venda-da-tap-a-lufthansa-estado-na-ren-e-lego-em-estarreja-os-negocios-que-marcaram-o-ano-em-portugal",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-21-23-44-00-535079.jpg",
+      "title": "1h. Buscas por jovem na Póvoa de Varzim retomadas esta manhã",
+      "summary": "O capitão do Porto da Póvoa de Varzim prevê afastar os meios de busca da costa nas operações deste domingo. Ainda, em Israel, manifestação contra o Governo marcada por confrontos violentos.",
+      "source": "Observador",
+      "date": "Sun, 27 Dec 2026 01:11:15 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2486/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.7
     },
     {
@@ -311,25 +267,36 @@
       "score": 0.7
     },
     {
-      "id": "1b569a2a",
+      "id": "aeddc33d",
       "cat": "tecnologia",
-      "title": "Preço real das casas sobe 41,5% em Portugal em quatro anos",
-      "summary": "Portugal lidera a valorização da habitação entre os mercados analisados pelo BIS. No mesmo período, os preços reais das casas caíram 4,1% na Zona Euro e 5,7% a nível mundial.",
+      "title": "Do escritório à microcidade",
+      "summary": "O valor de um escritório é medido pela localização, eficiência, sustentabilidade ou qualidade técnica. Mas será também cada vez mais relevante perceber o que conseguimos fazer dentro dele.",
       "source": "ECO",
-      "date": "Sat, 26 Dec 2026 19:55:11 +0000",
-      "url": "https://eco.sapo.pt/2026/12/26/preco-real-das-casas-sobe-415-em-portugal-em-quatro-anos/",
-      "img": "https://eco.imgix.net/uploads/2026/08/cropped-doc2024102143768909-ps09737.jpg",
+      "date": "Sun, 27 Dec 2026 00:46:53 +0000",
+      "url": "https://eco.sapo.pt/opiniao/do-escritorio-a-microcidade/",
+      "img": "https://ecoonline.s3.amazonaws.com/uploads/2026/12/eco-opiniao-mariana-rosa.jpg",
       "score": 0.7
     },
     {
-      "id": "5820a0f3",
-      "cat": "ambiente",
-      "title": "BMW chama até dois milhões de veículos à oficina",
-      "summary": "Até dois milhões de veículos da BMW terão de voltar à oficina devido a um problema técnico que pode representar um risco de incêndio, revelou uma revista semanal de negócios",
+      "id": "a2492e0a",
+      "cat": "tecnologia",
+      "title": "Lisnard supera Le Pen em influência digital em França",
+      "summary": "O candidato da direita liberal francesa soma 1,34 milhões de seguidores nas redes sociais. Só Mélenchon tem maior influência digital na corrida às presidenciais de 2027.",
       "source": "ECO",
-      "date": "Sat, 26 Dec 2026 19:38:51 +0000",
-      "url": "https://eco.sapo.pt/2026/12/26/bmw-vai-ter-de-chamar-ate-dois-milhoes-de-veiculos-a-oficina/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-48162430-scaled-1.jpg",
+      "date": "Sun, 27 Dec 2026 00:29:20 +0000",
+      "url": "https://eco.sapo.pt/2026/12/27/lisnard-supera-le-pen-em-influencia-digital-em-franca/",
+      "img": "https://eco.imgix.net/uploads/2026/12/triptico-de-lideres-politicos-franceses.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "c2889918",
+      "cat": "tecnologia",
+      "title": "Rendas, luz, portagens e pão. Os preços que aumentam em 2027",
+      "summary": "O virar de 2026 para 2027 traz subidas de preços. O ECO compilou os principais produtos e serviços cujos preços vão aumentar e afetar as contas das famílias e empresas portuguesas.",
+      "source": "ECO",
+      "date": "Sun, 27 Dec 2026 00:12:29 +0000",
+      "url": "https://eco.sapo.pt/especiais/das-rendas-a-luz-das-portagens-ao-pao-os-precos-que-vao-aumentar-em-2027/",
+      "img": "https://eco.imgix.net/uploads/2026/12/radar-de-precos-2000x1125-1.jpg",
       "score": 0.7
     }
   ]
