@@ -1,6 +1,6 @@
 {
-  "last_update": "27/12/2026 05:21 UTC",
-  "total": 27,
+  "last_update": "27/12/2026 12:58 UTC",
+  "total": 30,
   "news": [
     {
       "id": "fd7cc63b",
@@ -23,17 +23,6 @@
       "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
       "img": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/header-palestine-museum.jpg",
       "score": 0.82
-    },
-    {
-      "id": "7c1d8f46",
-      "cat": "tecnologia",
-      "title": "Deixem-nos estar orgulhosos da criação, caramba!",
-      "summary": "O desenvolvimento tecnológico é muito positivo, mas não supera a capacidade humana de questionar e, fundamental, de falhar. Opinião de Pedro Adão e Silva",
-      "source": "Público",
-      "date": "Sun, 27 Dec 2026 00:00:01 GMT",
-      "url": "https://www.publico.pt/2026/12/27/opiniao/opiniao/deixemnos-estar-orgulhosos-criacao-caramba-2199488",
-      "img": null,
-      "score": 0.76
     },
     {
       "id": "46080118",
@@ -91,25 +80,69 @@
       "score": 0.76
     },
     {
-      "id": "a9aa2e93",
+      "id": "4f2c32e2",
       "cat": "tecnologia",
-      "title": "O regresso de Sísifo, talvez?",
-      "summary": "Seja qual for a opinião que se tiver da iniciativa do Presidente da República, estamos perante um desafio que é lançado a todos, de conseguirem chegar a acordo naquilo que há de essencial no SNS. Opinião de Cipriano Justo",
+      "title": "Reflexões natalinas para depois do Natal",
+      "summary": "Acho a celebração do Natal um tanto anti-higiênica. E explico: aqui, no Brasil, importamos a visão natalina europeia, tal qual, lamentando profundamente uma neve que nunca teremos nesta época do ano. Opinião de José Luís Landeira",
       "source": "Público",
-      "date": "Sun, 27 Dec 2026 00:20:00 GMT",
-      "url": "https://www.publico.pt/2026/12/27/opiniao/opiniao/regresso-sisifo-2198666",
+      "date": "Sun, 27 Dec 2026 08:01:00 GMT",
+      "url": "https://www.publico.pt/2026/12/27/publico-brasil/opiniao/reflexoes-natalinas-natal-2199490",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "adb7115c",
-      "cat": "tecnologia",
-      "title": "O futuro económico do Douro em risco – carta aberta",
-      "summary": "Perante estes números, importa questionar a racionalidade económica de uma medida que coloca em causa duas atividades económicas fundamentais para a sustentabilidade da região. Opinião de Jorge Dias",
+      "id": "c35f8d5a",
+      "cat": "saude",
+      "title": "À procura de um “debate vivo” ou para renovar, há sete listas ao Conselho Nacional da IL",
+      "summary": "IL elege novo Conselho Nacional na convenção de 30 e 31 de Janeiro. Candidatos argumentam que o número elevado de candidaturas significa que o partido está “vivo” e não desunião.",
       "source": "Público",
-      "date": "Sun, 27 Dec 2026 00:15:00 GMT",
-      "url": "https://www.publico.pt/2026/12/27/opiniao/opiniao/futuro-economico-douro-risco-carta-aberta-2199420",
+      "date": "Sun, 27 Dec 2026 07:45:00 GMT",
+      "url": "https://www.publico.pt/2026/12/27/politica/noticia/procura-debate-vivo-renovar-ha-sete-listas-conselho-nacional-il-2199220",
       "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "574e368c",
+      "cat": "tecnologia",
+      "title": "Três noites em salas de leilões em Lisboa",
+      "summary": "O Observador assistiu a três sessões de leilões em Lisboa. Da disputa por um Josefa de Óbidos ao recorde nacional numa joia neoclássica, nem tudo é glamour — mas a adrenalina é real.",
+      "source": "Observador",
+      "date": "Sun, 27 Dec 2026 11:19:40 +0000",
+      "url": "https://observador.pt/especiais/entre-um-josefa-de-obidos-as-joias-de-330-mil-euros-e-as-sobras-tres-noites-em-salas-de-leiloes-em-lisboa/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2276:1280:nowe:142:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/22232724/12803leiloes.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "a2f26d05",
+      "cat": "tecnologia",
+      "title": "Pelo menos 100 manifestantes detidos em protestos violentos em Telavive",
+      "summary": "Manifestações em larga escala ocorreram após mais um apelo do ex-primeiro-ministro Benjamin Netanyahu para protestos contra o governo de Gadi Eisenkot.",
+      "source": "Jornal de Negócios",
+      "date": "Sun, 27 Dec 2026 11:13:40 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/pelo-menos-100-manifestantes-detidos-em-protestos-violentos-em-telavive",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-27-11-12-53-535261.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "86afa1cd",
+      "cat": "tecnologia",
+      "title": "IPO recorde da Anthropic e \"assaltos\" na banca europeia. Estes foram os negócios internacionais do ano",
+      "summary": "A criadora do Claude entrou em bolsa com estrondo e tirou a coroa de maior IPO de sempre à SpaceX.",
+      "source": "Jornal de Negócios",
+      "date": "Sun, 27 Dec 2026 10:00:00 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/ipo-recorde-da-anthropic-e-assaltos-na-banca-europeia-estes-foram-os-negocios-internacionais-do-ano",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-22-00-09-00-535086.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "f859c99b",
+      "cat": "tecnologia",
+      "title": "BMW vai ter de chamar até dois milhões de veículos à oficina devido a problema técnico",
+      "summary": "De acordo com o jornal Bild, o problema estará no motor de arranque dos veículos.",
+      "source": "Jornal de Negócios",
+      "date": "Sat, 26 Dec 2026 19:07:40 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/bmw-vai-ter-de-chamar-ate-dois-milhoes-de-veiculos-a-oficina-devido-a-problema-tecnico",
+      "img": "https://cdn.jornaldenegocios.pt/images/2025-11/img_100x100uu2025-11-05-12-02-31-512507.jpg",
       "score": 0.73
     },
     {
@@ -212,36 +245,36 @@
       "score": 0.73
     },
     {
-      "id": "7a4d0b9c",
+      "id": "0cfe6fae",
       "cat": "tecnologia",
-      "title": "4h. Sérvia vai hoje às urnas para escolher novo presidente",
-      "summary": "O candidato apoiado pelo movimento estudantil é o favorito às presidenciais, marcadas pelo boicote do partido do ex-presidente Vucic. Ainda, sobe para 74 o número de feridos nos protestos em Israel.",
-      "source": "Observador",
-      "date": "Sun, 27 Dec 2026 04:13:19 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2500/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "title": "Pelo menos cem manifestantes detidos em protestos violentos contra Eisenkot",
+      "summary": "Foram levados para o hospital 35 feridos, entre eles nove agentes da polícia.",
+      "source": "Público",
+      "date": "Sun, 27 Dec 2026 09:18:53 GMT",
+      "url": "https://www.publico.pt/2026/12/27/mundo/noticia/menos-cem-manifestantes-detidos-protestos-violentos-eisenkot-2199522",
+      "img": null,
       "score": 0.7
     },
     {
-      "id": "85c5031b",
+      "id": "0ac942d3",
       "cat": "tecnologia",
-      "title": "As notícias das 2h",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
+      "title": "Tudo é ilusão? Episódio especial com Ricardo Araújo Pereira",
+      "summary": "O humorista junta-se ao painel do podcast “As Histórias da Bíblia” para falar sobre o livro do Eclesiastes e perguntar: se tudo for uma ilusão, mais vale comer, beber e divertir-nos?",
       "source": "Observador",
-      "date": "Sun, 27 Dec 2026 02:14:04 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2510/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "date": "Sun, 27 Dec 2026 12:07:08 +0000",
+      "url": "https://observador.pt/programas/as-historias-da-biblia/tudo-e-ilusao-episodio-especial-com-ricardo-araujo-pereira-2/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23221437/770-podcast-as-historias-da-bibliaep-especial.jpg",
       "score": 0.7
     },
     {
-      "id": "9fb5d9f3",
+      "id": "3332d6cd",
       "cat": "tecnologia",
-      "title": "1h. Buscas por jovem na Póvoa de Varzim retomadas esta manhã",
-      "summary": "O capitão do Porto da Póvoa de Varzim prevê afastar os meios de busca da costa nas operações deste domingo. Ainda, em Israel, manifestação contra o Governo marcada por confrontos violentos.",
+      "title": "Taiwan pede \"racionalidade e contenção\" à China",
+      "summary": "Após Pequim ter concluído \"operação especial de controlo do tráfego marítimo\" a leste de Taiwan, Taipé pediu à China para \"agir com racionalidade e contenção\".",
       "source": "Observador",
-      "date": "Sun, 27 Dec 2026 01:11:15 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2486/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "date": "Sun, 27 Dec 2026 11:29:21 +0000",
+      "url": "https://observador.pt/2026/12/27/taiwan-pede-racionalidade-e-contencao-a-china-apos-operacao-maritima/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1123:nowe:0:144/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/27045437/48341772.jpg",
       "score": 0.7
     },
     {
@@ -267,36 +300,36 @@
       "score": 0.7
     },
     {
-      "id": "aeddc33d",
+      "id": "14ee180f",
       "cat": "tecnologia",
-      "title": "Do escritório à microcidade",
-      "summary": "O valor de um escritório é medido pela localização, eficiência, sustentabilidade ou qualidade técnica. Mas será também cada vez mais relevante perceber o que conseguimos fazer dentro dele.",
+      "title": "Experiência e personalização: o luxo em 2027",
+      "summary": "Em 2027, a capacidade de justificar o valor de luxo e recuperar a confiança dos clientes poderá separar quem cresce de quem fica para trás. Para Portugal, o desafio é criar marcas com projeção.",
       "source": "ECO",
-      "date": "Sun, 27 Dec 2026 00:46:53 +0000",
-      "url": "https://eco.sapo.pt/opiniao/do-escritorio-a-microcidade/",
-      "img": "https://ecoonline.s3.amazonaws.com/uploads/2026/12/eco-opiniao-mariana-rosa.jpg",
+      "date": "Sun, 27 Dec 2026 12:05:04 +0000",
+      "url": "https://eco.sapo.pt/especiais/experiencia-e-personalizacao-o-luxo-de-que-vamos-ouvir-falar-em-2027/",
+      "img": "https://eco.imgix.net/uploads/2026/12/luxo-trend-2027-2000x1125-1.jpg",
       "score": 0.7
     },
     {
-      "id": "a2492e0a",
+      "id": "1d881cee",
       "cat": "tecnologia",
-      "title": "Lisnard supera Le Pen em influência digital em França",
-      "summary": "O candidato da direita liberal francesa soma 1,34 milhões de seguidores nas redes sociais. Só Mélenchon tem maior influência digital na corrida às presidenciais de 2027.",
+      "title": "Bruxelas põe funcionários no papel de espiões",
+      "summary": "Um jogo de contraespionagem desafia funcionários europeus a descobrir como aceder a dados privados. A formação está aberta a trabalhadores temporários e até a estagiários.",
       "source": "ECO",
-      "date": "Sun, 27 Dec 2026 00:29:20 +0000",
-      "url": "https://eco.sapo.pt/2026/12/27/lisnard-supera-le-pen-em-influencia-digital-em-franca/",
-      "img": "https://eco.imgix.net/uploads/2026/12/triptico-de-lideres-politicos-franceses.jpg",
+      "date": "Sun, 27 Dec 2026 11:02:18 +0000",
+      "url": "https://eco.sapo.pt/2026/12/27/bruxelas-poe-funcionarios-no-papel-de-espioes/",
+      "img": "https://eco.imgix.net/uploads/2026/09/cropped-47547984-scaled-16.jpg",
       "score": 0.7
     },
     {
-      "id": "c2889918",
+      "id": "d51b2f3c",
       "cat": "tecnologia",
-      "title": "Rendas, luz, portagens e pão. Os preços que aumentam em 2027",
-      "summary": "O virar de 2026 para 2027 traz subidas de preços. O ECO compilou os principais produtos e serviços cujos preços vão aumentar e afetar as contas das famílias e empresas portuguesas.",
+      "title": "O paradoxo inflacionista",
+      "summary": "Há indicadores que permitem medir mais diretamente o impacto concreto da subida das taxas de juro, mostrando quem paga o quê da luta mais alargada contra a inflação.",
       "source": "ECO",
-      "date": "Sun, 27 Dec 2026 00:12:29 +0000",
-      "url": "https://eco.sapo.pt/especiais/das-rendas-a-luz-das-portagens-ao-pao-os-precos-que-vao-aumentar-em-2027/",
-      "img": "https://eco.imgix.net/uploads/2026/12/radar-de-precos-2000x1125-1.jpg",
+      "date": "Sun, 27 Dec 2026 10:53:43 +0000",
+      "url": "https://eco.sapo.pt/opiniao/o-paradoxo-inflacionista/",
+      "img": "https://ecoonline.s3.amazonaws.com/uploads/2026/12/nova-economics-club-goncalo-almeida.jpg",
       "score": 0.7
     }
   ]
