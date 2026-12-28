@@ -1,5 +1,5 @@
 {
-  "last_update": "27/12/2026 22:02 UTC",
+  "last_update": "28/12/2026 05:51 UTC",
   "total": 30,
   "news": [
     {
@@ -36,25 +36,14 @@
       "score": 0.79
     },
     {
-      "id": "f4332155",
+      "id": "7f357568",
       "cat": "tecnologia",
-      "title": "Ministro da Defesa israelita acusa Netanayhu de dar ordem ilegal para atacar o Irão",
-      "summary": "Avigdor Liberman pediu à procuradora-geral que investigue o ex-primeiro-ministro. Netanyahu instiga protestos violentos contra Gadi Eisenkot que elogia acção das forças armadas israelitas no Líbano.",
-      "source": "Público",
-      "date": "Sun, 27 Dec 2026 21:04:32 GMT",
-      "url": "https://www.publico.pt/2026/12/27/mundo/noticia/ministro-defesa-israelita-acusa-netanayhu-dar-ordem-ilegal-atacar-irao-2199561",
-      "img": null,
-      "score": 0.76
-    },
-    {
-      "id": "846634cf",
-      "cat": "tecnologia",
-      "title": "As quatro ideias chave para abrir portas na centralização",
-      "summary": "Foi a galinha dos ovos de ouro, atravessa período de quebra, procura soluções \"fora da caixa\": na antecâmara da centralização dos direitos da Liga, o que mostra realidade dos outros top 10 na Europa?",
+      "title": "Da transformação de um país em ruínas",
+      "summary": ".Posso afiançar que, depois do 3 de Janeiro de 2026, e muito longe do sobressalto daquela madrugada, a Venezuela vive um marco histórico e uma narrativa que ambiciona sustentar-se por décadas",
       "source": "Observador",
-      "date": "Sun, 27 Dec 2026 19:28:10 +0000",
-      "url": "https://observador.pt/especiais/chave-de-reparticao-concorrencia-novas-plataformas-e-a-internacionalizacao-as-quatro-ideias-chave-para-abrir-portas-na-centralizacao/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1500:845:nowe:0:53/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23092459/bundesliga.jpg",
+      "date": "Mon, 28 Dec 2026 00:12:18 +0000",
+      "url": "https://observador.pt/opiniao/da-transformacao-de-um-pais-em-ruinas-em-todos-os-sentidos-ao-renascer-de-todos-os-setores-a-nova-economia-protegida-pelos-estados-unidos/",
+      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1170%3A1170%3Anowe%3A0%3A88%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F03%2F10212903%2Fimg-5598.jpeg",
       "score": 0.76
     },
     {
@@ -91,47 +80,69 @@
       "score": 0.76
     },
     {
-      "id": "f5ae184d",
-      "cat": "cultura",
-      "title": "Paulo Duarte deixa selecção da Guiné-Conacri por salários em atraso",
-      "summary": "Treinador português tinha assinado em 2025 um contrato válido por duas temporadas. Abandona o cargo com um balanço de três vitórias e uma derrota.",
+      "id": "950cec95",
+      "cat": "tecnologia",
+      "title": "Contrariar o risco, aumentar a esperança",
+      "summary": "O tumor que se anuncia por uma dor ou um nódulo esteve a formar-se em silêncio durante anos. E, no entanto, os sistemas de saúde continuam organizados quase só em torno desse momento final. Opinião de Paulo Fidalgo",
       "source": "Público",
-      "date": "Sun, 27 Dec 2026 21:10:32 GMT",
-      "url": "https://www.publico.pt/2026/12/27/desporto/noticia/paulo-duarte-deixa-seleccao-guineconacri-salarios-atraso-2199563",
+      "date": "Mon, 28 Dec 2026 00:15:00 GMT",
+      "url": "https://www.publico.pt/2026/12/28/opiniao/opiniao/contrariar-risco-aumentar-esperanca-2199348",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "d72554f5",
+      "id": "d1ca9951",
       "cat": "tecnologia",
-      "title": "Futebol: Donnarumma e uma ode à regularidade - sempre a falhar",
-      "summary": "O guarda-redes tem estado na berlinda: primeiro pelos erros, depois por ser criticado publicamente pelo treinador. O mais óbvio seria culpar o jogo de pés do italiano, mas talvez não seja por aí.",
+      "title": "Craig Thompson: “Nos Estados Unidos, vi pouquíssimas pessoas a superar a classe social em que nasceram”",
+      "summary": "O autor de Blankets está de regresso à infância num livro, Ginseng Roots , em que revela como uma planta pode explicar muitas das tensões do mundo contemporâneo — e o sucesso eleitoral de Donald Trump.",
       "source": "Público",
-      "date": "Sun, 27 Dec 2026 20:53:33 GMT",
-      "url": "https://www.publico.pt/2026/12/27/desporto/noticia/futebol-donnarumma-ode-regularidade-falhar-2199549",
+      "date": "Sun, 27 Dec 2026 21:30:00 GMT",
+      "url": "https://www.publico.pt/2026/12/27/culturaipsilon/entrevista/craig-thompson-estados-unidos-vi-pouquissimas-pessoas-superar-classe-social-nasceram-2199509",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "9c77eb20",
+      "id": "4515bd7e",
       "cat": "tecnologia",
-      "title": "Al Wasl de Rui Vitória vence Al Nassr sem Ronaldo",
-      "summary": "Sem Cristiano Ronaldo, Samu Costa e João Félix, o Al Nassr perdeu em casa por 2-1. Taremi e Serginho marcaram pelos Emirados, que sobem ao quarto lugar da zona Oeste da Liga dos Campeões asiática.",
+      "title": "2h. Cristina Rodrigues alvo de críticas no Chega",
+      "summary": "No partido diz-se mesmo que a postura da deputada está a “cair mal a muita gente.” Ainda, na Sérvia a Lista dos Estudantes reivindica a vitória nas eleições presidenciais.",
       "source": "Observador",
-      "date": "Sun, 27 Dec 2026 20:14:46 +0000",
-      "url": "https://observador.pt/2026/12/27/al-wasl-de-rui-vitoria-derrota-al-nassr-sem-portugueses-na-champions-asiatica/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:155/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/27192102/47929572.jpg",
+      "date": "Mon, 28 Dec 2026 02:13:15 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2511/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.73
     },
     {
-      "id": "1ee4a19c",
+      "id": "5edb686a",
       "cat": "tecnologia",
-      "title": "Montenegro assinala mil dias de Governo com \"resultados\"",
-      "summary": "Primeiro-ministro deixou mensagem para criticar \"promessas desgarradas\" da oposição e assegurar que está seguro do caminho que o Governo está a trilhar -- admitindo que ainda há \"muito a fazer\".",
+      "title": "1h. Cuba. Milei disponibiliza-se para ajudar EUA",
+      "summary": "Milei acusa Cuba de ser \"uma das demonstrações empíricas mais contundentes do fracasso do socialismo\". Ainda, na Sérvia a Lista dos Estudantes reivindica a vitória nas eleições presidenciais.",
       "source": "Observador",
-      "date": "Sun, 27 Dec 2026 19:06:28 +0000",
-      "url": "https://observador.pt/2026/12/27/montenegro-assinala-mil-dias-de-governo-com-resultados-e-sem-calculos-de-circunstancia/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2303:nowe:0:213/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/21183756/jporfirio-cumprimentos-natal-pm-pr-21-12-26-01-19-scaled.jpg",
+      "date": "Mon, 28 Dec 2026 01:13:14 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2487/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "score": 0.73
+    },
+    {
+      "id": "98ed6fba",
+      "cat": "tecnologia",
+      "title": "Agora é que é?",
+      "summary": "O sucesso ou insucesso da medida vai depender da eficácia na distribuição da receita obtida.",
+      "source": "Jornal de Negócios",
+      "date": "Sun, 27 Dec 2026 23:00:00 Z",
+      "url": "https://www.jornaldenegocios.pt/opiniao/editorial/detalhe/20261227-171500-agora-e-que-e",
+      "img": "https://cdn.jornaldenegocios.pt/images/2021-09/img_394x514uu2021-09-29-14-37-44-413474.png",
+      "score": 0.73
+    },
+    {
+      "id": "957e6f51",
+      "cat": "tecnologia",
+      "title": "Governo faz conta a 100 milhões com taxa sobre a Galp",
+      "summary": "Demorou, mas finalmente foi aprovada a Contribuição de Solidariedade Temporária sobre o Setor Petrolífero que vai visar os “lucros extraordinários” que a petrolífera portuguesa obteve em 2026. Modelo definido visa maximizar o encaixe com a taxa.",
+      "source": "Jornal de Negócios",
+      "date": "Sun, 27 Dec 2026 22:45:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/governo-faz-conta-a-100-milhoes-com-taxa-sobre-a-galp",
+      "img": "https://cdn.jornaldenegocios.pt/images/2025-04/img_100x100uu2025-04-29-18-51-02-500464.jpg",
       "score": 0.73
     },
     {
@@ -143,28 +154,6 @@
       "date": "Sun, 27 Dec 2026 21:00:00 Z",
       "url": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/catala-nextil-fecha-acordo-para-ficar-com-51-da-textil-portuguesa-cbi-por-2-8-milhoes",
       "img": "https://cdn.jornaldenegocios.pt/images/2025-09/img_100x100uu2025-09-29-16-42-29-510201.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "3d72d982",
-      "cat": "tecnologia",
-      "title": "O Estado, esse especulador imobiliário",
-      "summary": "O Estado não sabe quantos prédios tem, nem parece capaz de o saber. É uma espécie de especulador imobiliário, por inércia: não especula por cálculo, mas por omissão. Ignora o que possui, mas beneficia da sua valorização.",
-      "source": "Jornal de Negócios",
-      "date": "Sun, 27 Dec 2026 18:00:00 Z",
-      "url": "https://www.jornaldenegocios.pt/opiniao/detalhe/o-estado-esse-especulador-imobiliario",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-04/img_394x514uu2026-04-08-15-59-15-521713.png",
-      "score": 0.73
-    },
-    {
-      "id": "26b9c976",
-      "cat": "tecnologia",
-      "title": "Doentes muito urgentes esperam em média 50 minutos por uma observação nas urgências",
-      "summary": "De acordo com dados do Ministério da Saúde disponibilizados no site do SNS, nenhuma urgência básica se encontra encerrada neste domingo.",
-      "source": "Jornal de Negócios",
-      "date": "Sun, 27 Dec 2026 16:49:42 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/saude/detalhe/doentes-muito-urgentes-esperam-em-media-50-minutos-por-uma-observacao-nas-urgencias",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-08/img_100x100uu2026-08-17-11-53-53-528310.jpg",
       "score": 0.73
     },
     {
@@ -256,6 +245,17 @@
       "score": 0.73
     },
     {
+      "id": "d37135f8",
+      "cat": "saude",
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+      "source": "BBC News",
+      "date": "Mon, 28 Dec 2026 05:25:21 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg",
+      "score": 0.73
+    },
+    {
       "id": "a6cc8a51",
       "cat": "saude",
       "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
@@ -264,17 +264,6 @@
       "date": "Thu, 24 Dec 2026 22:28:24 GMT",
       "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "73ce30dc",
-      "cat": "tecnologia",
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-      "source": "BBC News",
-      "date": "Wed, 23 Dec 2026 22:54:43 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
       "score": 0.73
     },
     {
@@ -287,6 +276,17 @@
       "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
       "img": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/IMG_0369-2-scaled.jpg",
       "score": 0.73
+    },
+    {
+      "id": "e0d45d50",
+      "cat": "tecnologia",
+      "title": "Quem desvaloriza a História?",
+      "summary": "A perda de centralidade da História no sistema educativo é apenas uma das manifestações da sua desvalorização social e institucional. Opinião de Jaime Ricardo Gouveia",
+      "source": "Público",
+      "date": "Mon, 28 Dec 2026 00:30:00 GMT",
+      "url": "https://www.publico.pt/2026/12/28/opiniao/opiniao/desvaloriza-historia-2199184",
+      "img": null,
+      "score": 0.7
     },
     {
       "id": "c8ced442",
@@ -311,6 +311,17 @@
       "score": 0.7
     },
     {
+      "id": "fecdc984",
+      "cat": "tecnologia",
+      "title": "Saiba quais foram os artigos mais lidos do ECO em 2026",
+      "summary": "A habitação liderou as leituras do ECO em 2026, com quase o dobro do tempo da segunda notícia. A discussão da reforma laboral colocou dois artigos entre os dez mais lidos.",
+      "source": "ECO",
+      "date": "Mon, 28 Dec 2026 00:01:15 +0000",
+      "url": "https://eco.sapo.pt/2026/12/28/saiba-quais-foram-os-artigos-mais-lidos-do-eco-em-2026/",
+      "img": "https://eco.imgix.net/uploads/2026/01/cropped-doc2025080645445296-ps05672.jpg",
+      "score": 0.7
+    },
+    {
       "id": "586445dd",
       "cat": "tecnologia",
       "title": "Advogados nos EUA recebem até 320 mil dólares em bónus",
@@ -319,17 +330,6 @@
       "date": "Sun, 27 Dec 2026 20:48:01 +0000",
       "url": "https://eco.sapo.pt/2026/12/27/advogados-nos-eua-recebem-ate-320-mil-dolares-em-bonus/",
       "img": "https://eco.imgix.net/uploads/2026/08/cropped-doc2012092815059530nv0328092012.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "fe167868",
-      "cat": "tecnologia",
-      "title": "Dívida e inflação, as duas prioridades para De Cos",
-      "summary": "Pablo Hernández de Cos assume a presidência do BCE em fevereiro. Dos 81 economistas ouvidos pelo Financial Times, 78% antecipam que os juros terminem 2027 nos atuais 2,75% ou acima deste nível.",
-      "source": "ECO",
-      "date": "Sun, 27 Dec 2026 19:31:44 +0000",
-      "url": "https://eco.sapo.pt/2026/12/27/divida-e-inflacao-as-duas-prioridades-por-esta-ordem-para-o-novo-presidente-do-bce/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-doc202612074825607113435571.jpg",
       "score": 0.7
     }
   ]
