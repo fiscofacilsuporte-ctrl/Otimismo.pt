@@ -1,5 +1,5 @@
 {
-  "last_update": "29/12/2026 14:51 UTC",
+  "last_update": "29/12/2026 23:22 UTC",
   "total": 30,
   "news": [
     {
@@ -36,47 +36,14 @@
       "score": 0.82
     },
     {
-      "id": "5349a25b",
-      "cat": "cultura",
-      "title": "A biodiversidade vai entrar nas nossas carteiras. E nas nossas contas?",
-      "summary": "Medimos o progresso com indicadores que não traduzem a perda de património natural. Podemos aumentar o PIB ao mesmo tempo que o capital natural que o sustenta diminui ou desaparecer Opinião de Mário Carmo",
-      "source": "Público",
-      "date": "Tue, 29 Dec 2026 13:51:00 GMT",
-      "url": "https://www.publico.pt/2026/12/29/azul/opiniao/biodiversidade-vai-entrar-carteiras-contas-2199555",
-      "img": null,
-      "score": 0.76
-    },
-    {
-      "id": "d8e9639d",
-      "cat": "tecnologia",
-      "title": "Ilarina Querub aceita acordo para continuar na casa, novo contrato ainda por assinar",
-      "summary": "Ilarina Querub terá de assinar um novo contrato de arrendamento, com um prazo de três anos, não renovável, e um aumento da renda. A inquilina irá beneficiar de apoios municipais para suportar a renda.",
-      "source": "Público",
-      "date": "Tue, 29 Dec 2026 13:04:01 GMT",
-      "url": "https://www.publico.pt/2026/12/29/economia/noticia/ilarina-querub-aceita-acordo-continuar-casa-novo-contrato-assinar-2199707",
-      "img": null,
-      "score": 0.76
-    },
-    {
-      "id": "e1b9000e",
-      "cat": "tecnologia",
-      "title": "Neemias Queta marca 16 pontos em vitória dos Celtics",
-      "summary": "Poste português alinhou de início e jogou durante 23 minutos, contando, além dos 16 pontos, sete ressaltos, quatro dos quais ofensivos, uma assistência e um desarme de lançamento.",
-      "source": "Observador",
-      "date": "Tue, 29 Dec 2026 13:21:53 +0000",
-      "url": "https://observador.pt/2026/12/29/neemias-queta-marca-16-pontos-na-vitoria-dos-celtics-frente-aos-cavaliers/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1121:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/02/25103434/46604444.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "4119480f",
-      "cat": "tecnologia",
-      "title": "Quem é o presidente cubano Miguel Díaz-Canel, \"predileto\" de Raúl Castro e alvo de Trump",
-      "summary": "Filho de imigrantes, é o primeiro presidente de Cuba nascido após a Revolução Cubana. Mantém o modelo socialista implementado pelos irmãos Castro, mas com um cariz menos conservador.",
-      "source": "Jornal de Negócios",
-      "date": "Tue, 29 Dec 2026 12:36:12 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/quem-e-o-presidente-cubano-miguel-diaz-canel-predileto-de-raul-castro-e-alvo-de-trump",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-29-12-34-23-535406.jpg",
+      "id": "5f112711",
+      "cat": "ambiente",
+      "title": "Esta é a chave do Euromilhões. Jackpot é de 17 milhões",
+      "summary": "O jackpot desta terça-feira é de 17 milhões de euros, depois de não terem sido registados vencedores do primeiro prémio na semana anterior.",
+      "source": "ECO",
+      "date": "Tue, 29 Dec 2026 20:36:16 +0000",
+      "url": "https://eco.sapo.pt/2026/12/29/esta-e-a-chave-do-euromilhoes-jackpot-e-de-17-milhoes-de-euros-11/",
+      "img": "https://eco.imgix.net/uploads/2016/09/cropped-mg_2903-2-scaled.jpg",
       "score": 0.76
     },
     {
@@ -102,14 +69,14 @@
       "score": 0.76
     },
     {
-      "id": "42b544c8",
+      "id": "46c1d131",
       "cat": "ciencia",
-      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+      "summary": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
       "source": "ScienceDaily",
-      "date": "Mon, 21 Dec 2026 07:31:27 EST",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
-      "img": "https://www.sciencedaily.com/images/1920/tau-tangles-amyloid-beta-neuron-cells-in-brain-alzheimers-dementia.webp",
+      "date": "Tue, 29 Dec 2026 07:31:37 EST",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "img": "https://www.sciencedaily.com/images/1920/earthquake-fault-wireframe.webp",
       "score": 0.76
     },
     {
@@ -124,25 +91,58 @@
       "score": 0.76
     },
     {
-      "id": "ff54e550",
+      "id": "f00ea27f",
       "cat": "tecnologia",
-      "title": "Tusk confirma que drone caído na Polónia é russo",
-      "summary": "O primeiro-ministro da Polónia confirmou que o 'drone' que caiu no sábado em território polaco é de origem russa e anunciou que vai enviar as provas periciais ao aparelho para o Kremlin.",
-      "source": "Observador",
-      "date": "Tue, 29 Dec 2026 13:58:50 +0000",
-      "url": "https://observador.pt/2026/12/29/donald-tusk-confirma-que-drone-caido-na-polonia-e-russo-e-vai-enviar-provas-ao-kremlin/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/29134458/48355618.jpg",
+      "title": "A “geringonça” espanhola",
+      "summary": "Se não houver um acordo programático, o Vox pode apoiar a investidura de Feijóo e manter-se na oposição, negociando lei a lei. Editorial deHelena Pereira",
+      "source": "Público",
+      "date": "Tue, 29 Dec 2026 21:30:43 GMT",
+      "url": "https://www.publico.pt/2026/12/29/opiniao/editorial/geringonca-espanhola-2199751",
+      "img": null,
       "score": 0.73
     },
     {
-      "id": "fc7375cd",
+      "id": "87ebd513",
+      "cat": "ciencia",
+      "title": "EUA investigam puxadores de portas de 3,7 milhões de modelos Tesla",
+      "summary": "A entidade reguladora de segurança automóvel dos EUA alargou a sua investigação às maçanetas eléctricas da Tesla para incluir 3,7 milhões de automóveis de toda a gama de veículos do fabricante.",
+      "source": "Público",
+      "date": "Tue, 29 Dec 2026 20:51:40 GMT",
+      "url": "https://www.publico.pt/2026/12/29/enter/noticia/eua-investigam-puxadores-portas-37-milhoes-modelos-tesla-2199725",
+      "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "44a5eb49",
+      "cat": "geral",
+      "title": "Rubio ameaça e exige mudança política a neto de Raúl Castro",
+      "summary": "Marco Rubio falou ao telefone na segunda-feira com neto de Raúl Castro, tido como um dos interlocutores com os EUA. Avisou que deseja progressos políticos ou Washington pode atacar novamente Cuba.",
+      "source": "Observador",
+      "date": "Tue, 29 Dec 2026 22:45:34 +0000",
+      "url": "https://observador.pt/2026/12/29/marco-rubio-falou-ao-telefone-com-neto-de-raul-castro-e-avisou-eua-podem-avancar-com-nova-acao-militar-se-nao-houver-progressos-politicos/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1700:953:nowe:0:25/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/28152718/gettyimages-2261803347.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "a53a8b55",
       "cat": "tecnologia",
-      "title": "Rei de Espanha propõe Feijóo como candidato a primeiro-ministro",
-      "summary": "Felipe VI comunicou a decisão à presidente do Congresso, Cayetana Álvarez de Toledo, que a anunciou perante a câmara baixa do Parlamento.",
-      "source": "Jornal de Negócios",
-      "date": "Tue, 29 Dec 2026 14:15:55 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/rei-de-espanha-propoe-feijoo-como-candidato-a-primeiro-ministro",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-11/img_100x100uu2026-11-30-03-51-19-533858.jpg",
+      "title": "Netanyahu recusa sair da residência de primeiro-ministro",
+      "summary": "Netanyahu já não é primeiro-ministro, mas insiste em continuar a viver na residência oficial em Jerusalém, mesmo depois de Eisenkot — que está hospedado num hotel de cinco estrelas — tomar posse.",
+      "source": "Observador",
+      "date": "Tue, 29 Dec 2026 22:05:40 +0000",
+      "url": "https://observador.pt/2026/12/29/netanyahu-recusa-sair-da-residencia-oficial-de-primeiro-ministro-e-leva-eisenkot-a-hospedar-se-num-hotel/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:18/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/08/04214043/47292355.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "b589f11d",
+      "cat": "tecnologia",
+      "title": "Casa Pia arranca empate com Famalicão no último lance",
+      "summary": "Famalicão preparava-se para o regresso às vitórias quando o Casa Pia, no último lance, apontou o golo que confirmou o resultado final em 2-2. Minhotos não vencem há 3 jogos e fecham a jornada em 10º.",
+      "source": "Observador",
+      "date": "Tue, 29 Dec 2026 22:03:22 +0000",
+      "url": "https://observador.pt/2026/12/29/casa-pia-arranca-empate-com-famalicao-no-ultimo-lance/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1685:947:nowe:66:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/29205502/48357590.jpg",
       "score": 0.73
     },
     {
@@ -157,69 +157,25 @@
       "score": 0.73
     },
     {
-      "id": "7e7e5e3b",
-      "cat": "tecnologia",
-      "title": "Neemias Queta marca 16 pontos na vitória dos Celtics frente aos Cavaliers",
-      "summary": "O português Neemias Queta marcou 16 pontos no triunfo caseiro dos Celtics frente aos Cleveland Cavaliers, por 134-120, na 12.ª vitória seguida da formação de Boston na Liga norte-americana de basquetebol (NBA).",
-      "source": "RTP",
-      "date": "Tue, 29 Dec 2026 12:10:30 +0000",
-      "url": "https://www.rtp.pt/noticias/basquetebol/neemias-queta-marca-16-pontos-na-vitoria-dos-celtics-frente-aos-cavaliers_d1788349",
-      "img": "https://cdn-images.rtp.pt/noticias/images/rtp-deporto_default.png?w=350&amp;q=50&amp;auto=format",
-      "score": 0.73
-    },
-    {
-      "id": "93b04576",
+      "id": "f4b31059",
       "cat": "desporto",
-      "title": "Benfica e Sporting defrontam-se na Luz no adeus a 2026",
-      "summary": "Benfica e Sporting despedem-se hoje de 2026 com o histórico dérbi lisboeta, partida da 16.ª jornada da I Liga de futebol em que os ‘encarnados’, segundos classificados, vão entrar em campo a seis pontos do líder FC Porto.",
+      "title": "COP e IPDJ com inédito contrato-programa de preparação para JO Inverno Alpes2030",
+      "summary": "O Comité Olímpico de Portugal e o Instituto Português do Desporto e Juventude assinaram o primeiro contrato-programa da história dedicado à preparação dos Jogos Olímpicos de Inverno, com cerca de 1,2 milhões de euros para 2030.",
       "source": "RTP",
-      "date": "Tue, 29 Dec 2026 09:30:37 +0000",
-      "url": "https://www.rtp.pt/noticias/1a-liga/benfica-e-sporting-defrontam-se-na-luz-no-adeus-a-2026_d1788329",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/5d/5d5d689f016455e24d2c9ea8d50f304d.jpg?w=350&amp;q=50&amp;auto=format",
+      "date": "Tue, 29 Dec 2026 18:15:15 +0000",
+      "url": "https://www.rtp.pt/noticias/outras-modalidades/cop-e-ipdj-com-inedito-contrato-programa-de-preparacao-para-jo-inverno-alpes2030_d1788433",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/d8/d869dcbefdb2c8dcc2a0a48c8b5ef73f?w=350&amp;q=50&amp;rect=0,0,1499,822&amp;auto=format",
       "score": 0.73
     },
     {
-      "id": "c4fae772",
+      "id": "3d807b9a",
       "cat": "tecnologia",
-      "title": "FC Porto-Nacional. Farioli elogia \"maturidade\" do FC Porto",
-      "summary": "O FC Porto soma 15 vitórias em 16 jornadas da Liga, depois de bater o Nacional.",
-      "source": "RTP",
-      "date": "Tue, 29 Dec 2026 09:04:49 +0000",
-      "url": "https://www.rtp.pt/noticias/desporto/fc-porto-nacional-farioli-elogia-maturidade-do-fc-porto_v1788322",
-      "img": "https://cdn-images.rtp.pt/icm/images/8f/8f037627a23cb360657f0525912cbba2_N.jpg?",
-      "score": 0.73
-    },
-    {
-      "id": "20d5e004",
-      "cat": "tecnologia",
-      "title": "Diamantes de laboratório chineses pressionam indústria",
-      "summary": "A procura chinesa por joias com diamantes caiu, mas o país continua a deter 63% da capacidade mundial de produção de diamantes de laboratório em bruto.",
+      "title": "J&J paga 5,2 mil milhões para travar processos do pó talco",
+      "summary": "Cerca de 70 mil pessoas estão abrangidas pelo acordo da Johnson &#038; Johnson sobre uso do seu pó talco ao cancro do ovário. A primeira fatia, de 2,8 mil milhões de euros, é paga no arranque de 2027.",
       "source": "ECO",
-      "date": "Tue, 29 Dec 2026 14:27:08 +0000",
-      "url": "https://eco.sapo.pt/2026/12/29/diamantes-de-laboratorio-chineses-pressionam-industria-global/",
-      "img": "https://eco.imgix.net/uploads/2024/01/cropped-22103780.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "5001d02c",
-      "cat": "tecnologia",
-      "title": "Rei de Espanha indigita Feijóo para primeiro-ministro",
-      "summary": "Líder do Partido Popular vai precisar do apoio parlamentar do Vox para conseguir ter o número de votos necessário para ser confirmado chefe do próximo Governo espanhol.",
-      "source": "ECO",
-      "date": "Tue, 29 Dec 2026 13:51:13 +0000",
-      "url": "https://eco.sapo.pt/2026/12/29/rei-de-espanha-indigita-feijoo-como-candidato-a-primeiro-ministro-espanhol/",
-      "img": "https://eco.imgix.net/uploads/2026/10/cropped-doc202610054788625613282238.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "d8a95068",
-      "cat": "tecnologia",
-      "title": "\"Empreendedorismo não são cupcakes\", diz Bruno Batista",
-      "summary": "O livro, para já em versão digital de autor, pretende desmontar o mito romântico do sucesso fácil e percorre seis histórias reais.",
-      "source": "ECO",
-      "date": "Tue, 29 Dec 2026 13:03:49 +0000",
-      "url": "https://eco.sapo.pt/2026/12/29/empreendedorismo-nao-sao-cupcakes-diz-bruno-batista-em-livro/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-livro-bruno-batista.png",
+      "date": "Tue, 29 Dec 2026 18:34:45 +0000",
+      "url": "https://eco.sapo.pt/2026/12/29/jj-paga-52-mil-milhoes-de-euros-para-travar-processos-do-po-talco/",
+      "img": "https://eco.imgix.net/uploads/2026/12/johnson-and-johnson-410-george-new-brunswick-1.png",
       "score": 0.73
     },
     {
@@ -278,36 +234,47 @@
       "score": 0.73
     },
     {
-      "id": "2415cdac",
-      "cat": "tecnologia",
-      "title": "Festas e romarias, comida e bebida: 12 dicas para o 2027 que aí vem",
-      "summary": "Da fogaça ao Carnaval, do cordeiro ao Alvarinho, entre sardinhas, arraiais, vindimas e castanhas. Eis uma dúzia de tradições de um Portugal genuíno que vale a pena conhecer.",
+      "id": "b39d29c8",
+      "cat": "cultura",
+      "title": "Plataforma Casa para Viver é eleita Personalidade de 2026 pela imprensa estrangeira em Portugal",
+      "summary": "Coletivo que levou milhares de pessoas às ruas pelo direito à habitação vence o Prêmio Martha de la Cal, com destaque à mobilização histórica em 2026.",
       "source": "Público",
-      "date": "Tue, 29 Dec 2026 14:00:00 GMT",
-      "url": "https://www.publico.pt/2026/12/29/fugas/noticia/festas-romarias-comida-bebida-12-dicas-2027-ai-vem-2199676",
+      "date": "Tue, 29 Dec 2026 21:48:30 GMT",
+      "url": "https://www.publico.pt/2026/12/29/publico-brasil/noticia/plataforma-casa-viver-eleita-personalidade-2026-imprensa-estrangeira-portugal-2199762",
       "img": null,
       "score": 0.7
     },
     {
-      "id": "cab7b542",
+      "id": "76bcafd6",
       "cat": "tecnologia",
-      "title": "Empresários: privatrização da Azores Airlines é \"inevitável\"",
-      "summary": "Organismo representativo dos empresários refere que \"nenhum dos grandes grupos europeus de aviação apresentou uma proposta\", o que considera \"um banho de realidade\".",
-      "source": "Observador",
-      "date": "Tue, 29 Dec 2026 13:52:17 +0000",
-      "url": "https://observador.pt/2026/12/29/empresarios-da-ilha-terceira-consideram-privatrizacao-da-azores-airlines-inevitavel/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2025/11/09202327/45614143.jpg",
+      "title": "Benfica vence dérbi com Sporting e mantém-se a três pontos do FC Porto",
+      "summary": "\"Leões\" adiantaram-se logo aos cinco minutos, por Zalazar, mas os \"encarnados\" deram a volta ao resultado ainda na primeira parte, com golos de Pavlidis e de Prestianni. Lukebakio fechou a contagem nos descontos.",
+      "source": "Jornal de Negócios",
+      "date": "Tue, 29 Dec 2026 23:04:08 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/benfica-vence-derbi-com-sporting-e-mantem-se-a-tres-pontos-do-fc-porto",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-29-23-03-21-535524.jpg",
       "score": 0.7
     },
     {
-      "id": "03dbe28a",
+      "id": "3762245d",
       "cat": "economia",
-      "title": "Wall Street morna com juros da dívida a subir e tensão com a China. IonQ dispara 15%",
-      "summary": "Acompanhe, ao minuto, a evolução dos mercados nesta terça-feira.",
+      "title": "Um mundo imprevisível",
+      "summary": "Era grande a incerteza sobre o que nos esperava no ano que agora está a terminar. E o novo não traz, infelizmente, melhoras.",
       "source": "Jornal de Negócios",
-      "date": "Tue, 29 Dec 2026 14:41:00 Z",
-      "url": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-das-tecnologicas",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-16-14-43-58-534715.jpg",
+      "date": "Tue, 29 Dec 2026 23:00:00 Z",
+      "url": "https://www.jornaldenegocios.pt/opiniao/editorial/paulo-moutinho/detalhe/um-mundo-imprevisivel",
+      "img": "https://cdn.jornaldenegocios.pt/images/2024-11/img_394x514uu2024-11-27-15-44-19-490659.png",
+      "score": 0.7
+    },
+    {
+      "id": "d7d70571",
+      "cat": "tecnologia",
+      "title": "Maricarmens em Portugal? Não, obrigado",
+      "summary": "O Estado faz o seu papel: intervém em questões sociais sem condicionar o mecanismo de formação de preços.",
+      "source": "Jornal de Negócios",
+      "date": "Tue, 29 Dec 2026 21:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/opiniao/colunistas/camilo-lourenco/detalhe/maricarmens-em-portugal-nao-obrigado",
+      "img": "https://cdn.jornaldenegocios.pt/images/2016-10/img_394x514uu2016-10-13-12-16-00-296266.png",
       "score": 0.7
     },
     {
@@ -330,6 +297,39 @@
       "date": "Tue, 09 Jan 2024 07:30:00 Z",
       "url": "https://www.tsf.pt/portugal/cultura/dancar-com-voz-os-sons-do-corpo-17627520.html",
       "img": "https://static.globalnoticias.pt/tsf/image.jpg?brand=TSF&type=generate&guid=c60ff793-efb2-4627-b086-918048a763aa&w=600&h=232&t=20240201072011",
+      "score": 0.7
+    },
+    {
+      "id": "85f6057d",
+      "cat": "desporto",
+      "title": "Wolves perdem terreno para o líder do Championship",
+      "summary": "O Wolverhampton, orientado por César Peixoto, empatou a zero na visita ao Watford, em encontro da 24.ª jornada do segundo escalão do futebol inglês.",
+      "source": "RTP",
+      "date": "Tue, 29 Dec 2026 23:01:31 +0000",
+      "url": "https://www.rtp.pt/noticias/futebol-internacional/wolves-perdem-terreno-para-o-lider-do-championship_d1788479",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/87/8759102c31d31d20499a3dbfd8e3070b?w=350&amp;q=50&amp;rect=0,0,1499,822&amp;auto=format",
+      "score": 0.7
+    },
+    {
+      "id": "434ed65a",
+      "cat": "tecnologia",
+      "title": "Polícia ferido devido a rebentamento de petardo antes do início do dérbi",
+      "summary": "Um elemento da unidade de intervenção da PSP ficou ferido na sequência do rebentamento de um petardo antes do início do jogo entre o Benfica e o Sporting.",
+      "source": "RTP",
+      "date": "Tue, 29 Dec 2026 21:59:49 +0000",
+      "url": "https://www.rtp.pt/noticias/desporto/policia-ferido-devido-a-rebentamento-de-petardo-antes-do-inicio-do-derbi_v1788467",
+      "img": "https://cdn-images.rtp.pt/icm/images/ee/ee219d6462822039ebc3dadd2554c6b3_N.jpg?",
+      "score": 0.7
+    },
+    {
+      "id": "ea12c8fb",
+      "cat": "tecnologia",
+      "title": "Bruxelas harmoniza regras para vender plástico reciclado",
+      "summary": "A partir de julho de 2027, o plástico reciclado que cumpra critérios europeus deixa de ser tratado como resíduo e pode ser comercializado como produto em toda a União Europeia.",
+      "source": "ECO",
+      "date": "Tue, 29 Dec 2026 21:37:16 +0000",
+      "url": "https://eco.sapo.pt/2026/12/29/bruxelas-harmoniza-regras-para-vender-plastico-reciclado/",
+      "img": "https://eco.imgix.net/uploads/2022/08/cropped-used-plastic-bottles-recycling-bins-earth-day-campaign.jpg",
       "score": 0.7
     }
   ]
