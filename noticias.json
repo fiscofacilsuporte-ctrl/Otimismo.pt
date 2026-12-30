@@ -1,6 +1,6 @@
 {
-  "last_update": "30/12/2026 05:54 UTC",
-  "total": 27,
+  "last_update": "30/12/2026 13:59 UTC",
+  "total": 30,
   "news": [
     {
       "id": "d010d948",
@@ -36,25 +36,47 @@
       "score": 0.82
     },
     {
-      "id": "5f112711",
-      "cat": "ambiente",
-      "title": "Esta é a chave do Euromilhões. Jackpot é de 17 milhões",
-      "summary": "O jackpot desta terça-feira é de 17 milhões de euros, depois de não terem sido registados vencedores do primeiro prémio na semana anterior.",
-      "source": "ECO",
-      "date": "Tue, 29 Dec 2026 20:36:16 +0000",
-      "url": "https://eco.sapo.pt/2026/12/29/esta-e-a-chave-do-euromilhoes-jackpot-e-de-17-milhoes-de-euros-11/",
-      "img": "https://eco.imgix.net/uploads/2016/09/cropped-mg_2903-2-scaled.jpg",
+      "id": "f1a38268",
+      "cat": "tecnologia",
+      "title": "O risco de investir num negócio que pode deixar de fazer sentido",
+      "summary": "As empresas estão cada vez mais conscientes dos riscos climáticos e tecnológicos, mas continuam a investir sobretudo na melhoria dos modelos de negócio existentes. Adiar a sua transformação também tem um custo.",
+      "source": "Jornal de Negócios",
+      "date": "Wed, 30 Dec 2026 12:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/sustentabilidade/governacao/detalhe/o-risco-de-investir-num-negocio-que-pode-deixar-de-fazer-sentido",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-13-18-19-49-534520.jpg",
       "score": 0.76
     },
     {
-      "id": "e9d7af28",
+      "id": "ed5845f5",
       "cat": "tecnologia",
-      "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
-      "summary": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other &#8220;lost&#8221; waterways in the UK capital. Completed in 2016, the project restored around 500 yards of a tributary of Pymmes Brook",
-      "source": "Good News Network",
-      "date": "Mon, 28 Dec 2026 12:30:19 +0000",
-      "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Londons-River-Fleet-passing-under-Saffron-Hill-credit-Z22-CC-4.0.-BY-SA.jpg",
+      "title": "\"Temos 300 centros de dados no mundo e consomem menos de metade da água dos campos de golfe em Portugal\"",
+      "summary": "Os centros de dados foram um dos grandes temas em 2026 e os investimentos prometem continuar a acelerar no próximo ano. Maior utilização da inteligência artificial sustenta a procura por capacidade de computação. Portugal tem vantagens competitivas para a captação de novos investimentos. Líder da Eq",
+      "source": "Jornal de Negócios",
+      "date": "Wed, 30 Dec 2026 12:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/inteligencia-artificial/detalhe/temos-300-centros-de-dados-no-mundo-e-consomem-menos-de-metade-da-agua-dos-campos-de-golfe-em-portugal",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-30-10-06-51-535552.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "eb2f9c4b",
+      "cat": "tecnologia",
+      "title": "Botija de Gás Solidária mantém apoio de 25 euros até março",
+      "summary": "A persistência de constrangimentos nas cadeias de abastecimento e o aumento da procura do apoio levam o Governo a manter a medida excecional durante o primeiro trimestre de 2027.",
+      "source": "Jornal de Negócios",
+      "date": "Wed, 30 Dec 2026 11:11:39 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/botija-de-gas-solidaria-mantem-apoio-de-25-euros-ate-marco",
+      "img": "https://cdn.jornaldenegocios.pt/images/2024-12/img_100x100uu2024-12-05-15-42-00-491520.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "a2ed44f9",
+      "cat": "tecnologia",
+      "title": "Depósitos a prazo somam mil milhões, maior avanço em 2 anos",
+      "summary": "Stock de aplicações a prazo de particulares voltou a bater recorde no mês passado, superando os 118,2 mil milhões de euros, após maior avanço mensal em dois anos.",
+      "source": "ECO",
+      "date": "Wed, 30 Dec 2026 11:07:18 +0000",
+      "url": "https://eco.sapo.pt/2026/12/30/depositos-a-prazo-somam-mil-milhoes-em-novembro-no-maior-avanco-em-dois-anos/",
+      "img": "https://eco.imgix.net/uploads/2019/11/cropped-bdp_carregado18-2.jpg",
       "score": 0.76
     },
     {
@@ -91,25 +113,47 @@
       "score": 0.76
     },
     {
-      "id": "b82701e1",
+      "id": "c713979a",
       "cat": "tecnologia",
-      "title": "Esperança na Europa e a capacidade de trabalhar por ela",
-      "summary": "Václav Havel, num bar de paredes premonitoriamente forradas a veludo, disse que a esperança não é a previsão de um bom resultado, é a capacidade de trabalhar por algo que é bom. Opinião de Martim Avillez Figueiredo",
+      "title": "Combate à pobreza: Governo propõe-se integrar nove mil pessoas por ano “em projectos socialmente necessários”",
+      "summary": "Estratégia contra a pobreza até 2030 mantém medidas antigas e avança com novas. Reforço do apoio aos mais vulneráveis inclui ainda criar emprego para “2800 pessoas sem abrigo, ciganas ou RSI” por ano",
       "source": "Público",
-      "date": "Wed, 30 Dec 2026 00:15:00 GMT",
-      "url": "https://www.publico.pt/2026/12/30/opiniao/opiniao/esperanca-europa-capacidade-trabalhar-2199716",
+      "date": "Wed, 30 Dec 2026 13:27:28 GMT",
+      "url": "https://www.publico.pt/2026/12/30/sociedade/noticia/combate-pobreza-governo-propoese-integrar-nove-mil-pessoas-ano-projectos-socialmente-necessarios-2199805",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "f00ea27f",
+      "id": "a5e0643c",
       "cat": "tecnologia",
-      "title": "A “geringonça” espanhola",
-      "summary": "Se não houver um acordo programático, o Vox pode apoiar a investidura de Feijóo e manter-se na oposição, negociando lei a lei. Editorial deHelena Pereira",
+      "title": "Director de IA da Meta pede desculpa por ter chamado “atrasados mentais” aos humanos",
+      "summary": "Gravação revelada pelo The New York Times expõe o contraste entre o optimismo oficial da Meta e o diagnóstico severo do director de IA da empresa sobre o futuro do emprego.",
       "source": "Público",
-      "date": "Tue, 29 Dec 2026 21:30:43 GMT",
-      "url": "https://www.publico.pt/2026/12/29/opiniao/editorial/geringonca-espanhola-2199751",
+      "date": "Wed, 30 Dec 2026 12:59:21 GMT",
+      "url": "https://www.publico.pt/2026/12/30/enter/noticia/director-ia-meta-pede-desculpa-chamado-atrasados-mentais-humanos-2199800",
       "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "646434e2",
+      "cat": "tecnologia",
+      "title": "Entre as vinhas, a Mesa e o olival, um novo blend de azeite nasce na Quinta de Lemos",
+      "summary": "Célebre pelos têxteis, os vinhos e o restaurante estrela Michelin, o negócio de família investe cada vez mais na essência do Dão em estado de ouro líquido.",
+      "source": "Público",
+      "date": "Wed, 30 Dec 2026 12:35:00 GMT",
+      "url": "https://www.publico.pt/2026/12/30/fugas/noticia/vinhas-mesa-olival-novo-blend-azeite-nasce-quinta-lemos-2199663",
+      "img": null,
+      "score": 0.73
+    },
+    {
+      "id": "ec15fde7",
+      "cat": "tecnologia",
+      "title": "13h. Véspera de Ano Novo encerra quatro urgências",
+      "summary": "De acordo com as Escalas de Urgências do Serviço Nacional de Saúde, amanhã vão estar fechadas as urgências de Portimão, Portalegre, Santarém e Caldas da Rainha. Ainda, inflação atingiu 3,1% em 2026.",
+      "source": "Observador",
+      "date": "Wed, 30 Dec 2026 13:14:26 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2550/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.73
     },
     {
@@ -124,36 +168,58 @@
       "score": 0.73
     },
     {
-      "id": "f4b31059",
-      "cat": "desporto",
-      "title": "COP e IPDJ com inédito contrato-programa de preparação para JO Inverno Alpes2030",
-      "summary": "O Comité Olímpico de Portugal e o Instituto Português do Desporto e Juventude assinaram o primeiro contrato-programa da história dedicado à preparação dos Jogos Olímpicos de Inverno, com cerca de 1,2 milhões de euros para 2030.",
-      "source": "RTP",
-      "date": "Tue, 29 Dec 2026 18:15:15 +0000",
-      "url": "https://www.rtp.pt/noticias/outras-modalidades/cop-e-ipdj-com-inedito-contrato-programa-de-preparacao-para-jo-inverno-alpes2030_d1788433",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/d8/d869dcbefdb2c8dcc2a0a48c8b5ef73f?w=350&amp;q=50&amp;rect=0,0,1499,822&amp;auto=format",
-      "score": 0.73
-    },
-    {
-      "id": "3d807b9a",
+      "id": "51e1338e",
       "cat": "tecnologia",
-      "title": "J&J paga 5,2 mil milhões para travar processos do pó talco",
-      "summary": "Cerca de 70 mil pessoas estão abrangidas pelo acordo da Johnson &#038; Johnson sobre uso do seu pó talco ao cancro do ovário. A primeira fatia, de 2,8 mil milhões de euros, é paga no arranque de 2027.",
+      "title": "Inspeção fica mais cara em 2027. Saiba os novos preços",
+      "summary": "No próximo ano, ir à inspeção é mais um dos serviços que vai custar mais no bolso dos portugueses, depois de o preçário ter sido atualizado de acordo com a taxa de inflação.",
       "source": "ECO",
-      "date": "Tue, 29 Dec 2026 18:34:45 +0000",
-      "url": "https://eco.sapo.pt/2026/12/29/jj-paga-52-mil-milhoes-de-euros-para-travar-processos-do-po-talco/",
-      "img": "https://eco.imgix.net/uploads/2026/12/johnson-and-johnson-410-george-new-brunswick-1.png",
+      "date": "Wed, 30 Dec 2026 13:10:04 +0000",
+      "url": "https://eco.sapo.pt/2026/12/30/inspecao-fica-mais-cara-em-2027-veiculos-ligeiros-vao-pagar-3854-euros/",
+      "img": "https://eco.imgix.net/uploads/2020/05/cropped-inspecao.jpg",
       "score": 0.73
     },
     {
-      "id": "7e013ea2",
-      "cat": "tecnologia",
-      "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
-      "summary": "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago. It was built specifically to address the three largest obstacles for hospitals in low and middle-income countries to getting an incubator",
+      "id": "02f32331",
+      "cat": "economia",
+      "title": "Autoeuropa investe 224,5 milhões para produzir ID.1",
+      "summary": "Fábrica da Volkswagen de Palmela reviu projeto de adaptação para produzir novo elétrico ID.1. Projeto em consulta pública mantém capacidade de produção e reduz investimentos na eletrificação.",
+      "source": "ECO",
+      "date": "Wed, 30 Dec 2026 11:51:45 +0000",
+      "url": "https://eco.sapo.pt/2026/12/30/autoeuropa-investe-2245-milhoes-para-preparar-fabrica-para-producao-do-novo-eletrico/",
+      "img": "https://eco.imgix.net/uploads/2026/07/cropped-19143548-scaled-3.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "51b3ff23",
+      "cat": "cultura",
+      "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+      "summary": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that&#8217;s collected more than 5 tons of groceries for people in need. Known as the Magic Potty, the attraction is celebrating its 10th season in December 2026, having grown from a father-daught",
       "source": "Good News Network",
-      "date": "Tue, 29 Dec 2026 14:00:45 +0000",
-      "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982.jpg",
+      "date": "Wed, 30 Dec 2026 12:30:15 +0000",
+      "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "7449d93a",
+      "cat": "tecnologia",
+      "title": "Good News in History, December 30",
+      "summary": "161 years ago today, author and poet Rudyard Kipling, was born. Beloved for his children’s stories, he wrote The Jungle Book at age 29 after settling in Vermont. 8 years later he became the world’s youngest Nobel Prize laureate for literature. Born to British parents in India, his novel Kim is full ",
+      "source": "Good News Network",
+      "date": "Wed, 30 Dec 2026 08:00:00 +0000",
+      "url": "https://www.goodnewsnetwork.org/events061230/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rudyard_Kipling_portrait.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "1632593e",
+      "cat": "cultura",
+      "title": "'The space mission that's kept me awake at night'",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "source": "BBC News",
+      "date": "Wed, 30 Dec 2026 06:05:25 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
       "score": 0.73
     },
     {
@@ -165,17 +231,6 @@
       "date": "Tue, 29 Dec 2026 06:58:34 GMT",
       "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "f947746a",
-      "cat": "ciencia",
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-      "source": "BBC News",
-      "date": "Fri, 25 Dec 2026 09:14:22 GMT",
-      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
       "score": 0.73
     },
     {
@@ -201,47 +256,25 @@
       "score": 0.73
     },
     {
-      "id": "6fcd99a2",
-      "cat": "tecnologia",
-      "title": "Façam amor, não horas extraordinárias",
-      "summary": "Se queremos promover a natalidade, temos de valorizar a família a par do trabalho, e isso começa por devolver às famílias um dia por semana. Opinião de Pedro Gomes",
-      "source": "Público",
-      "date": "Wed, 30 Dec 2026 00:25:00 GMT",
-      "url": "https://www.publico.pt/2026/12/30/opiniao/opiniao/facam-amor-nao-horas-extraordinarias-2199216",
-      "img": null,
+      "id": "f9c36bce",
+      "cat": "geral",
+      "title": "Greve ameaça casinos do Estoril e Lisboa a 1 de janeiro",
+      "summary": "Trabalhadores dos casinos do Estoril e Lisboa voltam à greve a 1 de janeiro, depois de uma paralisação no Natal que registou adesões até 100% em algumas secções e poderá repetir os constrangimentos.",
+      "source": "Observador",
+      "date": "Wed, 30 Dec 2026 13:48:08 +0000",
+      "url": "https://observador.pt/2026/12/30/sindicatos-preveem-perturbacoes-nos-casinos-do-estoril-e-lisboa-no-dia-1-devido-a-greve/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:196/q:70/plain/https://s3.observador.pt/wp-content/uploads/2017/01/09140204/6401530.jpg",
       "score": 0.7
     },
     {
-      "id": "333e27da",
+      "id": "22f2d24b",
       "cat": "tecnologia",
-      "title": "4h. EUA terão sido informado sobre drones cubanos por Israel",
-      "summary": "Fontes revelaram à Reuters que o presidente dos EUA recebeu informações no ano passado que indicavam que o Irão tinha entregue drones a Cuba. Ainda, o Benfica venceu o Sporting por 3-1.",
+      "title": "Prestação Social Única paga em janeiro e sem mudanças",
+      "summary": "Discussão e votação das alterações à PSU estava agendada para 16 de dezembro, mas foi adiada. Por isso, a prestação que agrega 13 apoios começa a ser paga nos moldes do Governo já a 1 de janeiro.",
       "source": "Observador",
-      "date": "Wed, 30 Dec 2026 04:15:45 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2503/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "score": 0.7
-    },
-    {
-      "id": "8cb62fa5",
-      "cat": "tecnologia",
-      "title": "3h. Cuba. ONU termina reunião sem adotar medidas",
-      "summary": "Vários membros do Conselho condenaram os bombardeamentos contra um estaleiro naval em Havana. Ainda, o Benfica venceu o Sporting por 3-1 no dérbi no Estádio da Luz.",
-      "source": "Observador",
-      "date": "Wed, 30 Dec 2026 03:14:17 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2540/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "score": 0.7
-    },
-    {
-      "id": "19594268",
-      "cat": "tecnologia",
-      "title": "Pavlidis continua on fire e chegou onde só Eusébio tinha ido",
-      "summary": "Pavlidis marcou 11.º golo nos últimos sete jogos, tornou-se apenas o quinto jogador do Benfica a marcar 30 ou mais golos em três ou mais épocas e alcançou outro patamar onde só Eusébio chegara na Luz.",
-      "source": "Observador",
-      "date": "Wed, 30 Dec 2026 01:36:34 +0000",
-      "url": "https://observador.pt/2026/12/30/pavlidis-continua-on-fire-e-chegou-onde-so-eusebio-tinha-ido-o-que-representa-o-30-o-golo-da-temporada-do-avancado-grego/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2299:nowe:0:432/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/29221929/gettyimages-2311259806-scaled.jpg",
+      "date": "Wed, 30 Dec 2026 13:47:25 +0000",
+      "url": "https://observador.pt/2026/12/30/prestacao-social-unica-comeca-a-ser-paga-em-janeiro-sem-alteracoes-do-parlamento/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1440:809:nowe:0:75/q:70/plain/https://s3.observador.pt/wp-content/uploads/2022/04/19213611/dinheiro.jpg",
       "score": 0.7
     },
     {
@@ -267,6 +300,28 @@
       "score": 0.7
     },
     {
+      "id": "519a710c",
+      "cat": "tecnologia",
+      "title": "Benfica-Sporting. Marco Silva e Paulo Fonseca com leituras distintas após o encontro",
+      "summary": "O Benfica venceu o dérbi da Luz por 3-1 frente ao Sporting e reduziu para três pontos a distância para o FC Porto. Já os leões ficam agora a 13 da liderança.",
+      "source": "RTP",
+      "date": "Wed, 30 Dec 2026 09:28:49 +0000",
+      "url": "https://www.rtp.pt/noticias/desporto/benfica-sporting-marco-silva-e-paulo-fonseca-com-leituras-distintas-apos-o-encontro_v1788533",
+      "img": "https://cdn-images.rtp.pt/icm/images/d9/d9a2366783c6af7a4a1a27aa7350960e_N.jpg?",
+      "score": 0.7
+    },
+    {
+      "id": "783da5ff",
+      "cat": "tecnologia",
+      "title": "Desporto em 2026: o adeus dos ‘melhores do mundo’, as novas promessas e o dia em que Trubin marcou um golo",
+      "summary": "No balanço do ano, Portugal caiu de pé no Mundial e lançou as bases para o futuro, mas já não conta com Cristiano Ronaldo, que encerrou um ciclo de mais de duas décadas. Fora das quatro linhas, uma nova lei e um golo de cabeça causaram furor, mas o mundo também celebrou o regresso do backflip ao gel",
+      "source": "RTP",
+      "date": "Wed, 30 Dec 2026 06:55:42 +0000",
+      "url": "https://www.rtp.pt/noticias/desporto/desporto-em-2026-o-adeus-dos-melhores-do-mundo-as-novas-promessas-e-o-dia-em-que-trubin-marcou-um-golo_es1787528",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/be/bea020fb6733e40e2e2d564a252447e9.jfif?auto=format&amp;q=50&amp;w=350",
+      "score": 0.7
+    },
+    {
       "id": "a7db32ef",
       "cat": "tecnologia",
       "title": "Manchester City vacila na perseguição ao líder",
@@ -275,28 +330,6 @@
       "date": "Tue, 29 Dec 2026 23:28:17 +0000",
       "url": "https://www.rtp.pt/noticias/futebol-internacional/manchester-city-vacila-na-perseguicao-ao-lider_d1788482",
       "img": "https://cdn-images.rtp.pt/icm/noticias/images/a9/a9c725627582ec363409b3b3fd0c5ec7?w=350&amp;q=50&amp;rect=0,0,1499,822&amp;auto=format",
-      "score": 0.7
-    },
-    {
-      "id": "85f6057d",
-      "cat": "desporto",
-      "title": "Wolves perdem terreno para o líder do Championship",
-      "summary": "O Wolverhampton, orientado por César Peixoto, empatou a zero na visita ao Watford, em encontro da 24.ª jornada do segundo escalão do futebol inglês.",
-      "source": "RTP",
-      "date": "Tue, 29 Dec 2026 23:01:31 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/wolves-perdem-terreno-para-o-lider-do-championship_d1788479",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/87/8759102c31d31d20499a3dbfd8e3070b?w=350&amp;q=50&amp;rect=0,0,1499,822&amp;auto=format",
-      "score": 0.7
-    },
-    {
-      "id": "82ed876f",
-      "cat": "economia",
-      "title": "Galp contrata Morgan Stanley para fusão nas renováveis",
-      "summary": "O negócio das renováveis da Galp poderá valer cerca de dois mil milhões de euros. A petrolífera pretende ganhar escala e partilhar o controlo da futura empresa.",
-      "source": "ECO",
-      "date": "Wed, 30 Dec 2026 01:06:26 +0000",
-      "url": "https://eco.sapo.pt/2026/12/30/galp-contrata-morgan-stanley-para-fusao-nas-renovaveis/",
-      "img": "https://eco.imgix.net/uploads/2026/12/cropped-47526862-scaled-2.jpg",
       "score": 0.7
     }
   ]
