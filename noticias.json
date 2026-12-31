@@ -1,5 +1,5 @@
 {
-  "last_update": "31/12/2026 00:14 UTC",
+  "last_update": "31/12/2026 05:55 UTC",
   "total": 30,
   "news": [
     {
@@ -34,6 +34,17 @@
       "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
       "img": "https://reasonstobecheerful.world/wp-content/uploads/2026/12/header-palestine-museum.jpg",
       "score": 0.82
+    },
+    {
+      "id": "ca4141ac",
+      "cat": "tecnologia",
+      "title": "Crónica de um ano político banal",
+      "summary": "Se nos primeiros anos de Costa tivemos uma solução política escangalhada, que avançava mais pelo acaso do que com sentido de destino, o Governo de Montenegro é mais do mesmo mas com traços grossos. Opinião de Manuel Carvalho",
+      "source": "Público",
+      "date": "Thu, 31 Dec 2026 00:05:00 GMT",
+      "url": "https://www.publico.pt/2026/12/31/opiniao/opiniao/cronica-ano-politico-banal-2199873",
+      "img": null,
+      "score": 0.76
     },
     {
       "id": "b07f9c35",
@@ -91,58 +102,47 @@
       "score": 0.76
     },
     {
-      "id": "9e935758",
-      "cat": "tecnologia",
-      "title": "Cerca de duas centenas em vigília solidária com Ilarina Querub, em Lisboa",
-      "summary": "Partidos de esquerda dizem que o acordo alcançado pela Câmara de Lisboa com o senhorio pode vir a ser uma armadilha para a inquilina. Associação diz ter conhecimento de outros casos semelhantes.",
+      "id": "89755884",
+      "cat": "cultura",
+      "title": "A reforma educativa de Fernando Alexandre: reforçar as Humanidades, eis a solução (2.ª parte)",
+      "summary": "Não há nenhum aprofundamento nas aprendizagens quando – como se adivinha por esta reforma – as Humanidades e as Artes são como que acantonadas na lógica didáctica dos programas. Opinião de António Carlos Cortez",
       "source": "Público",
-      "date": "Wed, 30 Dec 2026 23:07:25 GMT",
-      "url": "https://www.publico.pt/2026/12/30/sociedade/noticia/cerca-duas-centenas-vigilia-solidaria-ilarina-querub-lisboa-2199899",
+      "date": "Thu, 31 Dec 2026 00:15:00 GMT",
+      "url": "https://www.publico.pt/2026/12/31/opiniao/opiniao/reforma-educativa-fernando-alexandre-reforcar-humanidades-eis-solucao-2-parte-2199174",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "471afa34",
+      "id": "3a7449d0",
       "cat": "tecnologia",
-      "title": "Depressão Eric traz chuva ao Minho e ao Douro Litoral durante o fim-de-semana",
-      "summary": "A passagem de uma “superfície frontal fria” levará a uma descida das temperaturas. Há sete distritos sob aviso laranja devido à agitação marítima forte.",
+      "title": "Portugal cumpre metas do Portugal 2030 e evita perder fundos europeus",
+      "summary": "Ao longo do ano, foram adoptadas medidas para acelerar a execução dos fundos, incluindo a antecipação de pagamentos e a criação de uma reserva de projectos prontos a avançar.",
       "source": "Público",
-      "date": "Wed, 30 Dec 2026 21:25:24 GMT",
-      "url": "https://www.publico.pt/2026/12/30/azul/noticia/depressao-eric-traz-chuva-minho-douro-litoral-durante-fimdesemana-2199896",
+      "date": "Thu, 31 Dec 2026 00:01:03 GMT",
+      "url": "https://www.publico.pt/2026/12/31/politica/noticia/portugal-cumpre-metas-portugal-2030-evita-perder-fundos-europeus-2199883",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "d9c67f0d",
+      "id": "08e8f554",
       "cat": "tecnologia",
-      "title": "As noites de passagem de ano serão festa nas praças, serão verdadeiros festivais",
-      "summary": "Estrelas da música nacional, drones e fogo-de-artíficio, celebração com música independente, com música dos anos 1980 e 1990, festas em praças e em clubes. Um guia para a passagem de ano.",
-      "source": "Público",
-      "date": "Wed, 30 Dec 2026 21:15:09 GMT",
-      "url": "https://www.publico.pt/2026/12/30/culturaipsilon/noticia/noites-passagem-ano-serao-festa-pracas-serao-verdadeiros-festivais-2199878",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "7089ea2a",
-      "cat": "tecnologia",
-      "title": "Jovem portuguesa premiada nas Iberorquestras 2026",
-      "summary": "Bruna Resende Pereira foi uma das 11 jovens distinguidas pelo mérito artístico e envolvimento em projetos musicais. O prémio contempla instrumentistas e vocalistas entre os 12 e os 22 anos.",
+      "title": "A revolução sexual mais casta de sempre!",
+      "summary": "O sexo dos anjos, mais conhecidos como Geração Z",
       "source": "Observador",
-      "date": "Wed, 30 Dec 2026 23:31:50 +0000",
-      "url": "https://observador.pt/2026/12/30/bruna-resende-pereira-vence-premio-jovens-interpretes-iberorquestras-juvenis/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1280:719:nowe:0:44/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/30232723/captura-de-ecra-2026-12-30-as-232623.jpg",
+      "date": "Thu, 31 Dec 2026 00:24:58 +0000",
+      "url": "https://observador.pt/opiniao/a-revolucao-sexual-mais-casta-de-sempre/",
+      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1280%3A1280%3Anowe%3A141%3A2%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F02%2F11175627%2Fpaulo-nogueira-2026-fevereiro.jpeg",
       "score": 0.73
     },
     {
-      "id": "897fd207",
+      "id": "1cc70211",
       "cat": "tecnologia",
-      "title": "23h. Presidente de Cuba recusa rendição perante EUA",
-      "summary": "Miguel Díaz-Canel afirma que rendição seria um ato de traição e agradece a solidariedade da Rússia e do Brasil. Ainda, André Ventura admite incluir propostas de Passos Coelho num programa eleitoral.",
+      "title": "O povo cubano não existe",
+      "summary": "Há quem continue a olhar para a ditadura castrista com o olhar virginal dos jovens que depositaram em Havana todas as esperanças num socialismo benigno, um socialismo que não os envergonhasse",
       "source": "Observador",
-      "date": "Wed, 30 Dec 2026 23:15:29 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-23h-2234/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "date": "Thu, 31 Dec 2026 00:23:51 +0000",
+      "url": "https://observador.pt/opiniao/o-povo-cubano-nao-existe/",
+      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A816%3A816%3Anowe%3A58%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2016%2F04%2F13144432%2Fbruno-vieira-amaral.jpg",
       "score": 0.73
     },
     {
@@ -236,10 +236,10 @@
     {
       "id": "f54619c8",
       "cat": "tecnologia",
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
       "source": "BBC News",
-      "date": "Wed, 30 Dec 2026 18:09:22 GMT",
+      "date": "Thu, 31 Dec 2026 02:19:56 GMT",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
       "score": 0.73
@@ -267,14 +267,14 @@
       "score": 0.73
     },
     {
-      "id": "f6c7077f",
+      "id": "80964cd4",
       "cat": "tecnologia",
-      "title": "\"Duna 3\" chega à China após polémica com Dalai Lama",
-      "summary": "O cancelamento da pré-estreia surgiu depois de a criadora de figurinos evocar a ligação entre o líder tibetano e uma túnica do protagonista Timothée Chalamet. Pequim manteve, ainda assim, a estreia.",
+      "title": "2027: o ano em que perdemos o controlo da IA?",
+      "summary": "O CEO de Inteligência Artificial da Microsoft traçou 15 previsões para 2027, entre promessas e riscos da inteligência artificial. João Rocha e Melo analisa o que é realista, o que pode ser exagerado e o que deve preocupar-nos.",
       "source": "Observador",
-      "date": "Wed, 30 Dec 2026 23:41:43 +0000",
-      "url": "https://observador.pt/2026/12/30/china-autoriza-estreia-de-duna-3-apos-polemica-envolvendo-dalai-lama/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/30091655/48248507.jpg",
+      "date": "Thu, 31 Dec 2026 05:02:40 +0000",
+      "url": "https://observador.pt/programas/a-hist-ria-do-dia/2027-o-ano-em-que-perdemos-o-controlo-da-ia/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/01/05143431/770-podcast-a-historia-do-dia-com-pedro-benevides.jpg",
       "score": 0.7
     },
     {
@@ -322,14 +322,14 @@
       "score": 0.7
     },
     {
-      "id": "f1a52d7c",
+      "id": "553c03f5",
       "cat": "tecnologia",
-      "title": "PR promulga taxa de 33% sobre petrolíferas",
-      "summary": "A medida, que deverá atingir sobretudo a Galp, prevê uma taxa de 33% sobre os ganhos que ultrapassem em mais de 20% a média dos dois anos anteriores.",
+      "title": "Uma história que começou na Rua do Alecrim",
+      "summary": "O ECO nasceu há dez anos, com um espírito e objetivos que continuam a fazer sentido hoje.",
       "source": "ECO",
-      "date": "Wed, 30 Dec 2026 21:49:46 +0000",
-      "url": "https://eco.sapo.pt/2026/12/30/seguro-promulga-taxa-de-33-sobre-lucros-extraordinarios-das-petroliferas/",
-      "img": "https://eco.imgix.net/uploads/2026/10/cropped-47526862-scaled-5.jpg",
+      "date": "Thu, 31 Dec 2026 00:01:02 +0000",
+      "url": "https://eco.sapo.pt/opiniao/uma-historia-que-comecou-na-rua-do-alecrim/",
+      "img": "https://ecoonline.s3.amazonaws.com/uploads/2020/07/antonio-costa_editorial-01.jpg",
       "score": 0.7
     }
   ]
