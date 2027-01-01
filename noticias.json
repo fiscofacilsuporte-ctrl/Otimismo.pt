@@ -1,5 +1,5 @@
 {
-  "last_update": "01/01/2027 06:21 UTC",
+  "last_update": "01/01/2027 19:42 UTC",
   "total": 30,
   "news": [
     {
@@ -11,17 +11,6 @@
       "date": "Thu, 31 Dec 2026 16:30:19 +0000",
       "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
       "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released.jpg",
-      "score": 0.85
-    },
-    {
-      "id": "b2fb2e65",
-      "cat": "tecnologia",
-      "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
-      "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country&#8217;s northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country&#8217;s ReWild Arabia program which seeks to restore healthy po",
-      "source": "Good News Network",
-      "date": "Wed, 30 Dec 2026 16:30:14 +0000",
-      "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
       "score": 0.85
     },
     {
@@ -47,14 +36,14 @@
       "score": 0.82
     },
     {
-      "id": "16ad8229",
+      "id": "90f4cfdd",
       "cat": "tecnologia",
-      "title": "Foi tudo mau? Não, 2026 teve algumas boas notícias para o clima",
-      "summary": "Apesar dos impasses nas negociações climáticas, 2026 trouxe uma redução das emissões, avanços nas energias limpas e vitórias nos tribunais. Há razões para manter a esperança.",
-      "source": "Público",
-      "date": "Thu, 31 Dec 2026 19:01:00 GMT",
-      "url": "https://www.publico.pt/2026/12/31/azul/noticia/mau-nao-2026-boas-noticias-clima-2199681",
-      "img": null,
+      "title": "Defesa e Espaço em 2027 exigem executar, executar e executar",
+      "summary": "Com investimentos recorde e o fim do PRR, 2027 exige execução a Portugal e à Europa: acelerar a indústria de Defesa com soberania, comercializar o Espaço e estrear lançamentos nos Açores.",
+      "source": "ECO",
+      "date": "Fri, 01 Jan 2027 15:15:47 +0000",
+      "url": "https://eco.sapo.pt/especiais/defesa-e-espaco-entram-em-2027-com-uma-palavra-de-ordem-executar-executar-e-executar/",
+      "img": "https://eco.imgix.net/uploads/2026/12/outlook-eradar-2000x1125-1.jpg",
       "score": 0.79
     },
     {
@@ -69,6 +58,28 @@
       "score": 0.79
     },
     {
+      "id": "a33cbbb4",
+      "cat": "economia",
+      "title": "Portugal bateu recorde de consumo de eletricidade em 2026",
+      "summary": "O consumo de eletricidade aumentou 2,6% face a 2025, atingindo os 54,5 terawatt-hora (TWh) e ultrapassando o anterior máximo histórico de 53,03 TWh, segundo dados da REN.",
+      "source": "Jornal de Negócios",
+      "date": "Fri, 01 Jan 2027 17:30:24 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/portugal-bateu-recorde-de-consumo-de-eletricidade-em-2026",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-08/img_100x100uu2026-08-21-09-14-19-528570.jpg",
+      "score": 0.76
+    },
+    {
+      "id": "0f330419",
+      "cat": "tecnologia",
+      "title": "Exportações da Coreia do Sul atingem valor recorde em 2026 com impulso dos chips",
+      "summary": "Pela primeira vez na história do país asiático, as exportações anuais ultrapassaram um bilião de dólares, graças a um crescimento de 208% nas vendas de semicondutores ao exterior.",
+      "source": "Jornal de Negócios",
+      "date": "Fri, 01 Jan 2027 13:38:07 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/exportacoes-da-coreia-do-sul-atingem-valor-recorde-em-2026-com-impulso-dos-chips",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-03/img_100x100uu2026-03-09-19-27-24-519922.jpg",
+      "score": 0.76
+    },
+    {
       "id": "3b5b83ea",
       "cat": "tecnologia",
       "title": "Abel Ferreira eleito o melhor treinador das Américas",
@@ -80,17 +91,6 @@
       "score": 0.76
     },
     {
-      "id": "b07f9c35",
-      "cat": "tecnologia",
-      "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
-      "summary": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this year. This included a world-first marriage back in March of two forms of infrastructure believed to be",
-      "source": "Good News Network",
-      "date": "Wed, 30 Dec 2026 20:00:07 +0000",
-      "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
-      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-©-SNAPePhoto-released-via-sbp.jpg",
-      "score": 0.76
-    },
-    {
       "id": "f54619c8",
       "cat": "tecnologia",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
@@ -99,17 +99,6 @@
       "date": "Fri, 01 Jan 2027 02:43:08 GMT",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-      "score": 0.76
-    },
-    {
-      "id": "bb7bd741",
-      "cat": "ciencia",
-      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-      "source": "BBC News",
-      "date": "Thu, 31 Dec 2026 00:10:50 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c718/live/d20a88e0-04ee-11f2-857b-116d6e26972c.jpg",
       "score": 0.76
     },
     {
@@ -157,80 +146,47 @@
       "score": 0.76
     },
     {
-      "id": "8ced20c5",
+      "id": "1af604e1",
       "cat": "tecnologia",
-      "title": "Morreu António Damásio, um dos neurocientistas mais relevantes do mundo",
-      "summary": "Tinha 82 anos e uma profícua carreira de investigação, que soube divulgar junto do grande público. A ideia de que corpo e mente não são coisas separadas é central no seu pensamento.",
+      "title": "Escritor que vive em aldeia na Amazônia põe leitor dentro da mente de uma onça",
+      "summary": "O brasileiro Ricardo Dantas quase desistiu de publicar Meia Pata . Treze anos depois do lançamento, o livro é estudado em universidades e busca conscientizar leitores dentro e fora do Brasil.",
       "source": "Público",
-      "date": "Thu, 31 Dec 2026 21:55:27 GMT",
-      "url": "https://www.publico.pt/2026/12/31/ciencia/noticia/morreu-antonio-damasio-neurocientistas-relevantes-mundo-2199929",
+      "date": "Fri, 01 Jan 2027 17:30:16 GMT",
+      "url": "https://www.publico.pt/2027/01/01/publico-brasil/noticia/escritor-vive-aldeia-amazonia-poe-leitor-dentro-mente-onca-2199906",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "b4dd3196",
-      "cat": "sociedade",
-      "title": "Aos 80 anos, Linda é uma das últimas no serviço de ambulância de Hebron, em New Hampshire",
-      "summary": "Tal como muitas comunidades que dependem de voluntários e de trabalhadores a tempo parcial, Hebron, em New Hampshire, com uma população envelhecida, preocupa-se com as emergências médicas.",
+      "id": "c91313f7",
+      "cat": "tecnologia",
+      "title": "Portugal bateu recorde de consumo de electricidade em 2026",
+      "summary": "Consumo atingiu 54,5 terawatt-hora. Saldo importador foi o valor mais elevado de sempre registado no sistema eléctrico nacional, representando 23,9% do consumo, segundo dados divulgados pela REN.",
       "source": "Público",
-      "date": "Thu, 31 Dec 2026 19:02:00 GMT",
-      "url": "https://www.publico.pt/2026/12/31/impar/noticia/80-anos-linda-ultimas-servico-ambulancia-hebron-new-hampshire-2199863",
+      "date": "Fri, 01 Jan 2027 16:00:13 GMT",
+      "url": "https://www.publico.pt/2027/01/01/economia/noticia/portugal-bateu-recorde-consumo-electricidade-2026-2199951",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "84d702b4",
+      "id": "36a16642",
       "cat": "tecnologia",
-      "title": "2h. Min. Saúde garante mudanças na rede de urgências em 2027",
-      "summary": "Ana Paula Martins mostra-se preocupada com a perda de enfermeiros nas urgências. Ainda, BPI diz que tentativas de acesso não autorizado aos sistemas informáticos não tiveram sucesso.",
+      "title": "Ronaldo tentou mas o primeiro foguete do ano bateu na trave",
+      "summary": "Al Nassr podia subir à liderança no dérbi de Riade mas Al Hilal venceu e reforçou primeiro lugar, confirmando que é a equipa mais completa da Liga. Ronaldo acertou na trave mas acabou em branco (0-1).",
       "source": "Observador",
-      "date": "Fri, 01 Jan 2027 02:11:39 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2515/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "date": "Fri, 01 Jan 2027 18:32:10 +0000",
+      "url": "https://observador.pt/2027/01/01/ronaldo-tentou-mas-o-primeiro-foguete-do-ano-bateu-na-trave-al-nassr-perde-com-al-hilal-no-derbi-de-riade-e-fica-mais-longe-do-titulo/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1500:842:nowe:0:130/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/01182735/ronaldo-3.jpg",
       "score": 0.73
     },
     {
-      "id": "71377633",
-      "cat": "cultura",
-      "title": "Cuba e os saudosistas de Che Guevara",
-      "summary": "O regime que sequestra os cubanos há quase três quartos de século, conseguiu mergulhar 95% da população na pobreza, para sustentar a riqueza dos restantes 5% que gerem a fome dos primeiros",
-      "source": "Observador",
-      "date": "Fri, 01 Jan 2027 00:24:49 +0000",
-      "url": "https://observador.pt/opiniao/cuba-e-os-saudosistas-de-che-guevara/",
-      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1254%3A1254%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F31143336%2Feugravata.png",
-      "score": 0.73
-    },
-    {
-      "id": "2d4a736b",
-      "cat": "tecnologia",
-      "title": "A mitologia do safe space (III)",
-      "summary": "Longe dos mitos teológicos fundacionais, ainda mais distante dos relatos do heroísmo ancestral responsáveis pela criação do mundo, o homem moderno assume-se como o herói da normalidade",
-      "source": "Observador",
-      "date": "Fri, 01 Jan 2027 00:20:24 +0000",
-      "url": "https://observador.pt/opiniao/a-mitologia-do-safe-space-o-espirito-da-epoca-e-a-nova-ordem-moral-iii/",
-      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A635%3A635%3Anowe%3A212%3A65%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2025%2F02%2F06000207%2F2696bedd-5924-43c3-9525-6b39c4c58d0a.jpeg",
-      "score": 0.73
-    },
-    {
-      "id": "37728638",
-      "cat": "tecnologia",
-      "title": "João Pinhão sucede a Joaquim Cadete na presidência da Parpública",
-      "summary": "Gestor era vice-presidente da holding que gere as participações do Estado, com o pelouro financeiro. Passou pela banca e por várias empresas públicas e sucede a Joaquim Cadete, cujo mandato termina no final do ano.",
+      "id": "0f93ce3c",
+      "cat": "economia",
+      "title": "Banco Português de Fomento mobilizou 8,2 mil milhões para a economia em 2026",
+      "summary": "Num balanço da atividade do ano passado, o BPF destaca que apoiou o investimento de mais de 25 mil empresas, equivalendo a 2,7% do PIB nacional, o que o coloca no top 3 a nível europeu.",
       "source": "Jornal de Negócios",
-      "date": "Thu, 31 Dec 2026 19:28:37 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/joao-pinhao-sucede-a-joaquim-cadete-na-presidencia-da-parpublica",
-      "img": "https://cdn.jornaldenegocios.pt/images/2024-08/img_100x100uu2024-08-22-20-18-53-483954.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "f71d7f81",
-      "cat": "tecnologia",
-      "title": "BPI deteta \"tentativas de acesso não autorizado\" e bloqueia contas de empresas",
-      "summary": "O banco indicou aos clientes que as tentativas de aceder no BPI NET Empresas \"não tiveram sucesso\", mas as credenciais dos clientes contactados foram bloqueadas \"por precaução\". O novo código de utilizador chega por email e a palavra-passe vai por SMS.",
-      "source": "Jornal de Negócios",
-      "date": "Thu, 31 Dec 2026 17:42:00 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/bpi-deteta-tentativas-de-acesso-nao-autorizado-e-bloqueia-contas-de-empresas",
-      "img": "https://cdn.jornaldenegocios.pt/images/2023-07/img_100x100uu2023-07-06-22-02-15-456432.jpg",
+      "date": "Fri, 01 Jan 2027 14:25:45 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-portugues-de-fomento-mobilizou-8-2-mil-milhoes-para-a-economia-em-2026",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-06/img_100x100uu2026-06-19-17-18-22-525455.jpg",
       "score": 0.73
     },
     {
@@ -256,47 +212,80 @@
       "score": 0.73
     },
     {
-      "id": "2e719cf8",
+      "id": "f8aebc51",
       "cat": "tecnologia",
-      "title": "Inédita segunda vitória consecutiva na temporada para o Manchester United",
-      "summary": "Bruno Fernandes marcou um dos golos e falhou um penálti na vitória do Manchester United sobre o Sunderland (2-0) para a Liga inglesa, resultado que afasta os &#039;red devils&#039; da zona de descida de divisão.",
-      "source": "RTP",
-      "date": "Wed, 30 Dec 2026 23:26:16 +0000",
-      "url": "https://www.rtp.pt/noticias/futebol-internacional/inedita-segunda-vitoria-consecutiva-na-temporada-para-o-manchester-united_d1788678",
-      "img": "https://cdn-images.rtp.pt/icm/noticias/images/6a/6af16e4ab174a2c722ce6795517b36de?w=350&amp;q=50&amp;rect=0,0,1499,822&amp;auto=format",
-      "score": 0.73
-    },
-    {
-      "id": "bcb372da",
-      "cat": "tecnologia",
-      "title": "Bitcoin chega à maioridade depois do pior ano desde 2022",
-      "summary": "O preço do criptoativo mais conhecido caiu 42% em 2026 e está 60% abaixo do máximo histórico. A dias de completar 18 anos, enfrenta juros mais altos, a ameaça quântica e investidores com perdas.",
+      "title": "País bate recorde de consumo de eletricidade em 2026",
+      "summary": "O saldo importador manteve-se no em 2026 a um nível \"particularmente elevado, totalizando 13,3 TWh, o valor mais elevado de sempre registado no sistema elétrico e representando 23,9% do consumo.",
       "source": "ECO",
-      "date": "Thu, 31 Dec 2026 17:00:55 +0000",
-      "url": "https://eco.sapo.pt/2026/12/31/bitcoin-chega-a-maioridade-depois-do-pior-ano-desde-2022/",
-      "img": "https://eco.imgix.net/uploads/2026/02/cropped-bitcoin-1-4.jpg",
+      "date": "Fri, 01 Jan 2027 13:58:21 +0000",
+      "url": "https://eco.sapo.pt/2027/01/01/pais-bate-recorde-de-consumo-de-eletricidade-em-2026/",
+      "img": "https://eco.imgix.net/uploads/2027/01/cropped-39060479-scaled-1.jpg",
       "score": 0.73
     },
     {
-      "id": "e8f4dc24",
+      "id": "d2cee77c",
       "cat": "tecnologia",
-      "title": "Portugal disponibiliza 2 milhões para investigação em Defesa",
-      "summary": "A iniciativa da FCT e do Instituto da Defesa Nacional financia projetos exploratórios em áreas como robótica, sistemas autónomos, tecnologias aeroespaciais e segurança, com apoios até 75 mil euros por",
-      "source": "ECO",
-      "date": "Thu, 31 Dec 2026 16:26:59 +0000",
-      "url": "https://eco.sapo.pt/2026/12/31/portugal-abre-concurso-de-2-milhoes-de-euros-para-projetos-de-investigacao-e-inovacao-na-defesa/",
-      "img": "https://eco.imgix.net/uploads/2025/08/cropped-38023799-scaled-1.jpg",
+      "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+      "summary": "European wildcats have bred in the English countryside for the first time in more than a century, producing kittens in Somerset after 36 animals were released into local woodlands last year. The young cats were spotted by trail cameras in the Forest of Selwood, where the population appears to be thr",
+      "source": "Good News Network",
+      "date": "Fri, 01 Jan 2027 19:30:23 +0000",
+      "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/A-European-wildcat-kitten-in-Rodnei-Romania-credit-Lucian-via-Unsplash.jpg",
       "score": 0.73
     },
     {
-      "id": "c9e81adc",
-      "cat": "ciencia",
-      "title": "António Damásio deixou uma melhor compreensão do cérebro",
-      "summary": "O médio morreu esta noite e deixa um grande legado à ciência.",
-      "source": "Jornal de Negócios",
-      "date": "Thu, 31 Dec 2026 23:49:05 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/antonio-damasio-deixou-uma-melhor-compreensao-do-cerebro",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-31-23-48-33-535642.jpg",
+      "id": "ab6e4b48",
+      "cat": "tecnologia",
+      "title": "Good News in History, January 1",
+      "summary": "126 years ago today, the Federation of Australia was born. The Constitution of Australia came into force, uniting the 6 colonies of Queensland, New South Wales, Victoria, Tasmania, South Australia, and Western Australia under one federal government. The idea of being ‘Australian’ had been celebrated",
+      "source": "Good News Network",
+      "date": "Fri, 01 Jan 2027 08:00:00 +0000",
+      "url": "https://www.goodnewsnetwork.org/events070101/",
+      "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/01/Edmund-Barton-federation-of-Australia-1901-pubdomain.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "ff9dff22",
+      "cat": "tecnologia",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+      "source": "BBC News",
+      "date": "Fri, 01 Jan 2027 16:37:30 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "444ee3dd",
+      "cat": "tecnologia",
+      "title": "Árabes israelitas: “É uma questão de tempo até vermos palestinianos alvejados a tiro na rua”",
+      "summary": "Advogada da associação Adalah lamenta, ao PÚBLICO, que ninguém tenha sido detido: “Sinto que há duas línguas diferentes, uma que aprendi na Faculdade de Direito e outra que os tribunais utilizam.”",
+      "source": "Público",
+      "date": "Fri, 01 Jan 2027 17:57:41 GMT",
+      "url": "https://www.publico.pt/2027/01/01/mundo/noticia/arabes-israelitas-questao-tempo-ate-vermos-palestinianos-alvejados-tiro-rua-2199813",
+      "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "31ea02c9",
+      "cat": "tecnologia",
+      "title": "María Corina Machado apela a manifestações na Venezuela",
+      "summary": "Povo deve exigir eleições em 2027, defende líder da oposição venezuelana. Delcy Rodríguez resiste em anunciar data para ato eleitoral.",
+      "source": "Observador",
+      "date": "Fri, 01 Jan 2027 18:47:20 +0000",
+      "url": "https://observador.pt/2027/01/01/maria-corina-machado-apela-a-manifestacoes-na-venezuela-para-exigir-eleicoes-em-2027/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/28214028/48307008.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "884ae548",
+      "cat": "tecnologia",
+      "title": "\"Há lances que não são percetíveis porque é transmissão BTV\"",
+      "summary": "Paulo Fonseca voltou a mudar de opinião sobre possível expulsão perdoada a Lenglet no dérbi e justificou posição inicial com transmissão no canal do Benfica. BTV refutou insinuações em comunicado.",
+      "source": "Observador",
+      "date": "Fri, 01 Jan 2027 18:24:05 +0000",
+      "url": "https://observador.pt/2027/01/01/primeiro-dia-do-ano-primeiro-caso-do-ano-paulo-fonseca-aponta-a-transmissao-btv-btv-fala-em-insinuacoes-sem-fundamento/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2298:nowe:0:182/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/29221636/gettyimages-2311265295-scaled.jpg",
       "score": 0.7
     },
     {
@@ -322,14 +311,25 @@
       "score": 0.7
     },
     {
-      "id": "6ca7a343",
+      "id": "9a298625",
       "cat": "tecnologia",
-      "title": "Governo justifica subida extra do ISP com desconto em 2027",
-      "summary": "O Ministério das Finanças garante que agravou as taxas do dia 31 de dezembro de 2026 de forma excecional para ganhar flexibilidade para acionar o mecanismo de compensação.",
+      "title": "Milhares de adeptos do Porto foram ao Estádio do Dragão ver o treino da equipa",
+      "summary": "Os dragões preparam o jogo da meia-final da Taça da Liga frente ao Benfica.",
+      "source": "RTP",
+      "date": "Fri, 01 Jan 2027 14:29:48 +0000",
+      "url": "https://www.rtp.pt/noticias/desporto/milhares-de-adeptos-do-porto-foram-ao-estadio-do-dragao-ver-o-treino-da-equipa_v1788918",
+      "img": "https://cdn-images.rtp.pt/icm/images/60/60c4f8c515b2efbc2be516ca973d5ff3_N.jpg?",
+      "score": 0.7
+    },
+    {
+      "id": "88c3cf23",
+      "cat": "ambiente",
+      "title": "As caras do ECO",
+      "summary": "Sem contar com os muitos que passaram por esta redação, hoje o ECO é feito por 48 pessoas. Estes são os rostos do nosso jornal, que cumpre dez anos.",
       "source": "ECO",
-      "date": "Thu, 31 Dec 2026 19:55:57 +0000",
-      "url": "https://eco.sapo.pt/2026/12/31/governo-justifica-subida-extra-do-isp-com-desconto-nos-combustiveis-em-2027/",
-      "img": "https://eco.imgix.net/uploads/2026/08/cropped-doc202603104672431512809299-2.jpg",
+      "date": "Fri, 01 Jan 2027 18:36:12 +0000",
+      "url": "https://eco.sapo.pt/2027/01/01/as-caras-do-eco/",
+      "img": "https://eco.imgix.net/uploads/2026/12/mosaico-equipa-eco.jpg",
       "score": 0.7
     }
   ]
