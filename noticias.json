@@ -1,6 +1,6 @@
 {
-  "last_update": "31/12/2026 23:23 UTC",
-  "total": 27,
+  "last_update": "01/01/2027 06:21 UTC",
+  "total": 30,
   "news": [
     {
       "id": "7ca384ac",
@@ -96,7 +96,7 @@
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
       "source": "BBC News",
-      "date": "Thu, 31 Dec 2026 18:59:27 GMT",
+      "date": "Fri, 01 Jan 2027 02:43:08 GMT",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
       "score": 0.76
@@ -179,25 +179,58 @@
       "score": 0.73
     },
     {
-      "id": "87a53491",
-      "cat": "geral",
-      "title": "Higiene urbana. Sindicatos fazem balanço positivo da greve",
-      "summary": "indicatos que convocaram a greve na higiene urbana da Câmara Municipal de Lisboa fizeram um balanço positivo da adesão, mas lamentaram os serviços mínimos decretados.",
+      "id": "84d702b4",
+      "cat": "tecnologia",
+      "title": "2h. Min. Saúde garante mudanças na rede de urgências em 2027",
+      "summary": "Ana Paula Martins mostra-se preocupada com a perda de enfermeiros nas urgências. Ainda, BPI diz que tentativas de acesso não autorizado aos sistemas informáticos não tiveram sucesso.",
       "source": "Observador",
-      "date": "Thu, 31 Dec 2026 19:13:33 +0000",
-      "url": "https://observador.pt/2026/12/31/sindicatos-fazem-balanco-positivo-da-greve-da-higiene-urbana-em-lisboa/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:105/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/30090633/48355859.jpg",
+      "date": "Fri, 01 Jan 2027 02:11:39 +0000",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-2h-2515/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
       "score": 0.73
     },
     {
-      "id": "55ea2d2c",
-      "cat": "tecnologia",
-      "title": "Demis Hassabis, o Nobel que move peças no xadrez da IA",
-      "summary": "Foi um prodígio infantil do xadrez e, em adolescente, ajudou a criar um videojogo de sucesso. Na DeepMind, ensinou as máquinas a imitar o cérebro humano e a tornarem-se num trunfo da IA da Google.",
+      "id": "71377633",
+      "cat": "cultura",
+      "title": "Cuba e os saudosistas de Che Guevara",
+      "summary": "O regime que sequestra os cubanos há quase três quartos de século, conseguiu mergulhar 95% da população na pobreza, para sustentar a riqueza dos restantes 5% que gerem a fome dos primeiros",
       "source": "Observador",
-      "date": "Thu, 31 Dec 2026 19:09:50 +0000",
-      "url": "https://observador.pt/especiais/demis-hassabis-o-estratega-do-xadrez-vencedor-de-um-nobel-que-ensina-a-ia-da-google-a-pensar/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1540:866:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/21120027/770deepmind.jpg",
+      "date": "Fri, 01 Jan 2027 00:24:49 +0000",
+      "url": "https://observador.pt/opiniao/cuba-e-os-saudosistas-de-che-guevara/",
+      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A1254%3A1254%3Anowe%3A0%3A0%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F12%2F31143336%2Feugravata.png",
+      "score": 0.73
+    },
+    {
+      "id": "2d4a736b",
+      "cat": "tecnologia",
+      "title": "A mitologia do safe space (III)",
+      "summary": "Longe dos mitos teológicos fundacionais, ainda mais distante dos relatos do heroísmo ancestral responsáveis pela criação do mundo, o homem moderno assume-se como o herói da normalidade",
+      "source": "Observador",
+      "date": "Fri, 01 Jan 2027 00:20:24 +0000",
+      "url": "https://observador.pt/opiniao/a-mitologia-do-safe-space-o-espirito-da-epoca-e-a-nova-ordem-moral-iii/",
+      "img": "https://wm.observador.pt/wm-op/wide-circle/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A303%3A303%2Fc%3A635%3A635%3Anowe%3A212%3A65%2Fq%3A100%2Ff%3Apng%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2025%2F02%2F06000207%2F2696bedd-5924-43c3-9525-6b39c4c58d0a.jpeg",
+      "score": 0.73
+    },
+    {
+      "id": "37728638",
+      "cat": "tecnologia",
+      "title": "João Pinhão sucede a Joaquim Cadete na presidência da Parpública",
+      "summary": "Gestor era vice-presidente da holding que gere as participações do Estado, com o pelouro financeiro. Passou pela banca e por várias empresas públicas e sucede a Joaquim Cadete, cujo mandato termina no final do ano.",
+      "source": "Jornal de Negócios",
+      "date": "Thu, 31 Dec 2026 19:28:37 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/joao-pinhao-sucede-a-joaquim-cadete-na-presidencia-da-parpublica",
+      "img": "https://cdn.jornaldenegocios.pt/images/2024-08/img_100x100uu2024-08-22-20-18-53-483954.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "f71d7f81",
+      "cat": "tecnologia",
+      "title": "BPI deteta \"tentativas de acesso não autorizado\" e bloqueia contas de empresas",
+      "summary": "O banco indicou aos clientes que as tentativas de aceder no BPI NET Empresas \"não tiveram sucesso\", mas as credenciais dos clientes contactados foram bloqueadas \"por precaução\". O novo código de utilizador chega por email e a palavra-passe vai por SMS.",
+      "source": "Jornal de Negócios",
+      "date": "Thu, 31 Dec 2026 17:42:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/bpi-deteta-tentativas-de-acesso-nao-autorizado-e-bloqueia-contas-de-empresas",
+      "img": "https://cdn.jornaldenegocios.pt/images/2023-07/img_100x100uu2023-07-06-22-02-15-456432.jpg",
       "score": 0.73
     },
     {
@@ -256,14 +289,14 @@
       "score": 0.73
     },
     {
-      "id": "2932ffa7",
-      "cat": "tecnologia",
-      "title": "As notícias das 22h",
-      "summary": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-      "source": "Observador",
-      "date": "Thu, 31 Dec 2026 22:16:06 +0000",
-      "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1925/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "id": "c9e81adc",
+      "cat": "ciencia",
+      "title": "António Damásio deixou uma melhor compreensão do cérebro",
+      "summary": "O médio morreu esta noite e deixa um grande legado à ciência.",
+      "source": "Jornal de Negócios",
+      "date": "Thu, 31 Dec 2026 23:49:05 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/antonio-damasio-deixou-uma-melhor-compreensao-do-cerebro",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-31-23-48-33-535642.jpg",
       "score": 0.7
     },
     {
