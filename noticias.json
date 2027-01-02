@@ -1,5 +1,5 @@
 {
-  "last_update": "01/01/2027 19:42 UTC",
+  "last_update": "02/01/2027 05:45 UTC",
   "total": 30,
   "news": [
     {
@@ -36,26 +36,37 @@
       "score": 0.82
     },
     {
-      "id": "90f4cfdd",
+      "id": "00ddd074",
       "cat": "tecnologia",
-      "title": "Defesa e Espaço em 2027 exigem executar, executar e executar",
-      "summary": "Com investimentos recorde e o fim do PRR, 2027 exige execução a Portugal e à Europa: acelerar a indústria de Defesa com soberania, comercializar o Espaço e estrear lançamentos nos Açores.",
+      "title": "Seguro dedica Presidência Aberta à criação de riqueza",
+      "summary": "O Presidente da República quer empresas que \"cresçam e ganhem escala\" e um Estado que facilite o investimento. A iniciativa vai decorrer no primeiro trimestre de 2027.",
       "source": "ECO",
-      "date": "Fri, 01 Jan 2027 15:15:47 +0000",
-      "url": "https://eco.sapo.pt/especiais/defesa-e-espaco-entram-em-2027-com-uma-palavra-de-ordem-executar-executar-e-executar/",
-      "img": "https://eco.imgix.net/uploads/2026/12/outlook-eradar-2000x1125-1.jpg",
+      "date": "Fri, 01 Jan 2027 21:49:04 +0000",
+      "url": "https://eco.sapo.pt/2027/01/01/seguro-dedica-presidencia-aberta-a-criacao-de-riqueza/",
+      "img": "https://eco.imgix.net/uploads/2027/01/cropped-seguro1-scaled-1.jpeg",
       "score": 0.79
     },
     {
-      "id": "fe34e755",
+      "id": "6fc45fb6",
       "cat": "tecnologia",
-      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
-      "source": "BBC News",
-      "date": "Thu, 31 Dec 2026 19:11:20 GMT",
-      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg",
-      "score": 0.79
+      "title": "1h. Irão. Eisenkot quer \"nova realidade\" no Médio Oriente",
+      "summary": "Primeiro-ministro de Israel diz que objetivo de ofensiva é causar danos significativos e duradouros às capacidades do regime iraniano. Ainda, Teerão promete \"resposta demolidora e decisiva\".",
+      "source": "Observador",
+      "date": "Sat, 02 Jan 2027 01:54:30 +0000",
+      "url": "https://observador.pt/programas/noticiario/1h-irao-eisenkot-quer-nova-realidade-no-medio-oriente/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
+      "score": 0.76
+    },
+    {
+      "id": "ad2ec6cf",
+      "cat": "tecnologia",
+      "title": "Tão amigos que eles são. Toyota fornece híbridos à Nissan",
+      "summary": "Toyota e Nissan estão em negociações para os segundos adquirirem os motores híbridos dos primeiros, segundo a Reuters, e com a Toyota a poder adquirir uma fatia da Nissan, de acordo com a Nikkei Asia.",
+      "source": "Observador",
+      "date": "Sat, 02 Jan 2027 01:43:47 +0000",
+      "url": "https://observador.pt/2027/01/02/tao-amigos-que-eles-sao-toyota-fornece-hibridos-a-nissan/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2048:1151:nowe:0:192/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/02013207/nissan-quasqai-e-power.webp",
+      "score": 0.76
     },
     {
       "id": "a33cbbb4",
@@ -69,17 +80,6 @@
       "score": 0.76
     },
     {
-      "id": "0f330419",
-      "cat": "tecnologia",
-      "title": "Exportações da Coreia do Sul atingem valor recorde em 2026 com impulso dos chips",
-      "summary": "Pela primeira vez na história do país asiático, as exportações anuais ultrapassaram um bilião de dólares, graças a um crescimento de 208% nas vendas de semicondutores ao exterior.",
-      "source": "Jornal de Negócios",
-      "date": "Fri, 01 Jan 2027 13:38:07 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/exportacoes-da-coreia-do-sul-atingem-valor-recorde-em-2026-com-impulso-dos-chips",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-03/img_100x100uu2026-03-09-19-27-24-519922.jpg",
-      "score": 0.76
-    },
-    {
       "id": "3b5b83ea",
       "cat": "tecnologia",
       "title": "Abel Ferreira eleito o melhor treinador das Américas",
@@ -88,6 +88,17 @@
       "date": "Thu, 31 Dec 2026 14:20:05 +0000",
       "url": "https://www.rtp.pt/noticias/desporto/abel-ferreira-eleito-o-melhor-treinador-das-americas_d1788788",
       "img": "https://cdn-images.rtp.pt/icm/noticias/images/cf/cf7d7874e7fa8e7ee94c825134b2ae12.jpg?w=350&amp;q=50&amp;auto=format",
+      "score": 0.76
+    },
+    {
+      "id": "b6cc9e76",
+      "cat": "tecnologia",
+      "title": "Urgências? “Não podemos continuar assim”, avisa Seguro",
+      "summary": "Na primeira mensagem de Ano Novo como Presidente, Seguro pede compromissos na saúde e na habitação. A próxima Presidência Aberta será dedicada à criação de riqueza, já no primeiro trimestre.",
+      "source": "ECO",
+      "date": "Fri, 01 Jan 2027 21:10:13 +0000",
+      "url": "https://eco.sapo.pt/2027/01/01/urgencias-nao-podemos-continuar-assim-avisa-seguro/",
+      "img": "https://eco.imgix.net/uploads/2027/01/cropped-seguro2-scaled-1.jpeg",
       "score": 0.76
     },
     {
@@ -146,47 +157,47 @@
       "score": 0.76
     },
     {
-      "id": "1af604e1",
+      "id": "67ed54b7",
       "cat": "tecnologia",
-      "title": "Escritor que vive em aldeia na Amazônia põe leitor dentro da mente de uma onça",
-      "summary": "O brasileiro Ricardo Dantas quase desistiu de publicar Meia Pata . Treze anos depois do lançamento, o livro é estudado em universidades e busca conscientizar leitores dentro e fora do Brasil.",
+      "title": "Para que serve a História?",
+      "summary": "Quer-se realmente acabar com o ensino e o conhecimento formativo da História, como parece ser a opção da “revolução” educativa apresentada pelo ministro Fernando Alexandre? Opinião de Irene Flunser Pimentel",
       "source": "Público",
-      "date": "Fri, 01 Jan 2027 17:30:16 GMT",
-      "url": "https://www.publico.pt/2027/01/01/publico-brasil/noticia/escritor-vive-aldeia-amazonia-poe-leitor-dentro-mente-onca-2199906",
+      "date": "Sat, 02 Jan 2027 00:30:00 GMT",
+      "url": "https://www.publico.pt/2027/01/02/opiniao/opiniao/serve-historia-2199527",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "c91313f7",
+      "id": "4438aaab",
       "cat": "tecnologia",
-      "title": "Portugal bateu recorde de consumo de electricidade em 2026",
-      "summary": "Consumo atingiu 54,5 terawatt-hora. Saldo importador foi o valor mais elevado de sempre registado no sistema eléctrico nacional, representando 23,9% do consumo, segundo dados divulgados pela REN.",
-      "source": "Público",
-      "date": "Fri, 01 Jan 2027 16:00:13 GMT",
-      "url": "https://www.publico.pt/2027/01/01/economia/noticia/portugal-bateu-recorde-consumo-electricidade-2026-2199951",
-      "img": null,
-      "score": 0.73
-    },
-    {
-      "id": "36a16642",
-      "cat": "tecnologia",
-      "title": "Ronaldo tentou mas o primeiro foguete do ano bateu na trave",
-      "summary": "Al Nassr podia subir à liderança no dérbi de Riade mas Al Hilal venceu e reforçou primeiro lugar, confirmando que é a equipa mais completa da Liga. Ronaldo acertou na trave mas acabou em branco (0-1).",
+      "title": "Cuba: a passagem de ano que mudou o regime",
+      "summary": "Um regime cai e Fidel Castro anuncia o início da revolução. Neste episódio, revisitamos a passagem de ano de 1958 para 1959, a Cuba que ficou para trás e as promessas por cumprir.",
       "source": "Observador",
-      "date": "Fri, 01 Jan 2027 18:32:10 +0000",
-      "url": "https://observador.pt/2027/01/01/ronaldo-tentou-mas-o-primeiro-foguete-do-ano-bateu-na-trave-al-nassr-perde-com-al-hilal-no-derbi-de-riade-e-fica-mais-longe-do-titulo/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:1500:842:nowe:0:130/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/01182735/ronaldo-3.jpg",
+      "date": "Sat, 02 Jan 2027 05:02:17 +0000",
+      "url": "https://observador.pt/programas/a-hist-ria-do-dia/cuba-a-passagem-de-ano-que-mudou-o-regime/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/01/05143431/770-podcast-a-historia-do-dia-com-pedro-benevides.jpg",
       "score": 0.73
     },
     {
-      "id": "0f93ce3c",
-      "cat": "economia",
-      "title": "Banco Português de Fomento mobilizou 8,2 mil milhões para a economia em 2026",
-      "summary": "Num balanço da atividade do ano passado, o BPF destaca que apoiou o investimento de mais de 25 mil empresas, equivalendo a 2,7% do PIB nacional, o que o coloca no top 3 a nível europeu.",
+      "id": "90c18fea",
+      "cat": "tecnologia",
+      "title": "Livre propõe devolver até 200 euros de IVA para quem está nos dois primeiros escalões de IRS",
+      "summary": "O reembolso pretende \"mitigar o caráter regressivo\" do IVA \"no atual contexto de agravamento do custo de vida\", através de um mecanismo de reembolso do IVA, segundo a iniciativa legislativa.",
       "source": "Jornal de Negócios",
-      "date": "Fri, 01 Jan 2027 14:25:45 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-portugues-de-fomento-mobilizou-8-2-mil-milhoes-para-a-economia-em-2026",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-06/img_100x100uu2026-06-19-17-18-22-525455.jpg",
+      "date": "Fri, 01 Jan 2027 21:38:17 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/livre-propoe-devolver-ate-200-euros-de-iva-para-quem-esta-nos-dois-primeiros-escaloes-de-irs",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-25-22-36-43-535258.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "cc4fccea",
+      "cat": "tecnologia",
+      "title": "Seguro pede “compromissos duradouros” em várias áreas. “Portugal pode e deve entender-se”",
+      "summary": "Na primeira mensagem de Ano Novo como chefe de Estado, António José Seguro apela a entendimentos de longo prazo na saúde, habitação, salários e pensões, chamando também a atenção para a “chaga social” da pobreza e para o aumento do custo de vida.",
+      "source": "Jornal de Negócios",
+      "date": "Fri, 01 Jan 2027 21:09:00 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/seguro-pede-compromissos-duradouros-em-varias-areas-portugal-pode-e-deve-entender-se",
+      "img": "https://cdn.jornaldenegocios.pt/images/2027-01/img_100x100uu2027-01-01-21-16-54-535664.jpg",
       "score": 0.73
     },
     {
@@ -212,14 +223,14 @@
       "score": 0.73
     },
     {
-      "id": "f8aebc51",
+      "id": "4d61a477",
       "cat": "tecnologia",
-      "title": "País bate recorde de consumo de eletricidade em 2026",
-      "summary": "O saldo importador manteve-se no em 2026 a um nível \"particularmente elevado, totalizando 13,3 TWh, o valor mais elevado de sempre registado no sistema elétrico e representando 23,9% do consumo.",
+      "title": "Universidade em Sines sem avanço assegurado",
+      "summary": "Um ano após o ministro Fernando Alexandre ter ido a Sines assegurar financiamento do Governo para a nova escola superior do Politécnico de Setúbal, faltam verbas e compromisso das empresas.",
       "source": "ECO",
-      "date": "Fri, 01 Jan 2027 13:58:21 +0000",
-      "url": "https://eco.sapo.pt/2027/01/01/pais-bate-recorde-de-consumo-de-eletricidade-em-2026/",
-      "img": "https://eco.imgix.net/uploads/2027/01/cropped-39060479-scaled-1.jpg",
+      "date": "Sat, 02 Jan 2027 01:46:17 +0000",
+      "url": "https://eco.sapo.pt/2027/01/02/universidade-em-sines-sem-avanco-assegurado-apesar-do-anuncio-do-governo/",
+      "img": "https://eco.imgix.net/uploads/2026/05/cropped-sines06.jpg",
       "score": 0.73
     },
     {
@@ -247,45 +258,45 @@
     {
       "id": "ff9dff22",
       "cat": "tecnologia",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "source": "BBC News",
-      "date": "Fri, 01 Jan 2027 16:37:30 GMT",
+      "date": "Fri, 01 Jan 2027 21:48:47 GMT",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
       "score": 0.73
     },
     {
-      "id": "444ee3dd",
+      "id": "6cb379fe",
+      "cat": "ciencia",
+      "title": "Why your hangover might feel especially bad - and food swaps to try today",
+      "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
+      "source": "BBC News",
+      "date": "Fri, 01 Jan 2027 01:43:13 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6047/live/4a9a2dd0-051f-11f2-857b-116d6e26972c.jpg",
+      "score": 0.73
+    },
+    {
+      "id": "c8d0b9d1",
       "cat": "tecnologia",
-      "title": "Árabes israelitas: “É uma questão de tempo até vermos palestinianos alvejados a tiro na rua”",
-      "summary": "Advogada da associação Adalah lamenta, ao PÚBLICO, que ninguém tenha sido detido: “Sinto que há duas línguas diferentes, uma que aprendi na Faculdade de Direito e outra que os tribunais utilizam.”",
+      "title": "A Polícia que o Estado desperdiça: Reserva Funcional Policial",
+      "summary": "Na PSP, a pré-aposentação já admite o aproveitamento funcional dos polícias em tarefas compatíveis com as suas capacidades. Importaria aperfeiçoar esse regime. Os ganhos potenciais seriam evidentes. Opinião de Bruno Pereira",
       "source": "Público",
-      "date": "Fri, 01 Jan 2027 17:57:41 GMT",
-      "url": "https://www.publico.pt/2027/01/01/mundo/noticia/arabes-israelitas-questao-tempo-ate-vermos-palestinianos-alvejados-tiro-rua-2199813",
+      "date": "Sat, 02 Jan 2027 05:05:00 GMT",
+      "url": "https://www.publico.pt/2027/01/02/opiniao/opiniao/policia-estado-desperdica-reserva-funcional-policial-2199768",
       "img": null,
       "score": 0.7
     },
     {
-      "id": "31ea02c9",
-      "cat": "tecnologia",
-      "title": "María Corina Machado apela a manifestações na Venezuela",
-      "summary": "Povo deve exigir eleições em 2027, defende líder da oposição venezuelana. Delcy Rodríguez resiste em anunciar data para ato eleitoral.",
-      "source": "Observador",
-      "date": "Fri, 01 Jan 2027 18:47:20 +0000",
-      "url": "https://observador.pt/2027/01/01/maria-corina-machado-apela-a-manifestacoes-na-venezuela-para-exigir-eleicoes-em-2027/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1124:nowe:0:104/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/28214028/48307008.jpg",
-      "score": 0.7
-    },
-    {
-      "id": "884ae548",
-      "cat": "tecnologia",
-      "title": "\"Há lances que não são percetíveis porque é transmissão BTV\"",
-      "summary": "Paulo Fonseca voltou a mudar de opinião sobre possível expulsão perdoada a Lenglet no dérbi e justificou posição inicial com transmissão no canal do Benfica. BTV refutou insinuações em comunicado.",
-      "source": "Observador",
-      "date": "Fri, 01 Jan 2027 18:24:05 +0000",
-      "url": "https://observador.pt/2027/01/01/primeiro-dia-do-ano-primeiro-caso-do-ano-paulo-fonseca-aponta-a-transmissao-btv-btv-fala-em-insinuacoes-sem-fundamento/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2298:nowe:0:182/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/29221636/gettyimages-2311265295-scaled.jpg",
+      "id": "61859b60",
+      "cat": "cultura",
+      "title": "Cartas ao director",
+      "summary": "",
+      "source": "Público",
+      "date": "Sat, 02 Jan 2027 04:48:00 GMT",
+      "url": "https://www.publico.pt/2027/01/02/opiniao/opiniao/cartas-director-2199943",
+      "img": null,
       "score": 0.7
     },
     {
@@ -311,25 +322,14 @@
       "score": 0.7
     },
     {
-      "id": "9a298625",
+      "id": "5df42c7d",
       "cat": "tecnologia",
-      "title": "Milhares de adeptos do Porto foram ao Estádio do Dragão ver o treino da equipa",
-      "summary": "Os dragões preparam o jogo da meia-final da Taça da Liga frente ao Benfica.",
+      "title": "Paulo Fonseca critica a arbitragem do Benfica-Sporting",
+      "summary": "Paulo Fonseca criticou a arbitragem do Benfica-Sporting. O treinador dos leões defendeu agora que Lenglet devia ter sido expulso.",
       "source": "RTP",
-      "date": "Fri, 01 Jan 2027 14:29:48 +0000",
-      "url": "https://www.rtp.pt/noticias/desporto/milhares-de-adeptos-do-porto-foram-ao-estadio-do-dragao-ver-o-treino-da-equipa_v1788918",
-      "img": "https://cdn-images.rtp.pt/icm/images/60/60c4f8c515b2efbc2be516ca973d5ff3_N.jpg?",
-      "score": 0.7
-    },
-    {
-      "id": "88c3cf23",
-      "cat": "ambiente",
-      "title": "As caras do ECO",
-      "summary": "Sem contar com os muitos que passaram por esta redação, hoje o ECO é feito por 48 pessoas. Estes são os rostos do nosso jornal, que cumpre dez anos.",
-      "source": "ECO",
-      "date": "Fri, 01 Jan 2027 18:36:12 +0000",
-      "url": "https://eco.sapo.pt/2027/01/01/as-caras-do-eco/",
-      "img": "https://eco.imgix.net/uploads/2026/12/mosaico-equipa-eco.jpg",
+      "date": "Fri, 01 Jan 2027 21:32:49 +0000",
+      "url": "https://www.rtp.pt/noticias/desporto/paulo-fonseca-critica-a-arbitragem-do-benfica-sporting_v1788947",
+      "img": "https://cdn-images.rtp.pt/icm/noticias/images/99/99076e31b181f7b396359191089c3e42.jpg?w=350&amp;q=50&amp;auto=format",
       "score": 0.7
     }
   ]
