@@ -1,5 +1,5 @@
 {
-  "last_update": "02/01/2027 05:45 UTC",
+  "last_update": "02/01/2027 13:26 UTC",
   "total": 30,
   "news": [
     {
@@ -36,47 +36,14 @@
       "score": 0.82
     },
     {
-      "id": "00ddd074",
-      "cat": "tecnologia",
-      "title": "Seguro dedica Presidência Aberta à criação de riqueza",
-      "summary": "O Presidente da República quer empresas que \"cresçam e ganhem escala\" e um Estado que facilite o investimento. A iniciativa vai decorrer no primeiro trimestre de 2027.",
-      "source": "ECO",
-      "date": "Fri, 01 Jan 2027 21:49:04 +0000",
-      "url": "https://eco.sapo.pt/2027/01/01/seguro-dedica-presidencia-aberta-a-criacao-de-riqueza/",
-      "img": "https://eco.imgix.net/uploads/2027/01/cropped-seguro1-scaled-1.jpeg",
-      "score": 0.79
-    },
-    {
-      "id": "6fc45fb6",
-      "cat": "tecnologia",
-      "title": "1h. Irão. Eisenkot quer \"nova realidade\" no Médio Oriente",
-      "summary": "Primeiro-ministro de Israel diz que objetivo de ofensiva é causar danos significativos e duradouros às capacidades do regime iraniano. Ainda, Teerão promete \"resposta demolidora e decisiva\".",
-      "source": "Observador",
-      "date": "Sat, 02 Jan 2027 01:54:30 +0000",
-      "url": "https://observador.pt/programas/noticiario/1h-irao-eisenkot-quer-nova-realidade-no-medio-oriente/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-      "score": 0.76
-    },
-    {
-      "id": "ad2ec6cf",
-      "cat": "tecnologia",
-      "title": "Tão amigos que eles são. Toyota fornece híbridos à Nissan",
-      "summary": "Toyota e Nissan estão em negociações para os segundos adquirirem os motores híbridos dos primeiros, segundo a Reuters, e com a Toyota a poder adquirir uma fatia da Nissan, de acordo com a Nikkei Asia.",
-      "source": "Observador",
-      "date": "Sat, 02 Jan 2027 01:43:47 +0000",
-      "url": "https://observador.pt/2027/01/02/tao-amigos-que-eles-sao-toyota-fornece-hibridos-a-nissan/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2048:1151:nowe:0:192/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/02013207/nissan-quasqai-e-power.webp",
-      "score": 0.76
-    },
-    {
-      "id": "a33cbbb4",
-      "cat": "economia",
-      "title": "Portugal bateu recorde de consumo de eletricidade em 2026",
-      "summary": "O consumo de eletricidade aumentou 2,6% face a 2025, atingindo os 54,5 terawatt-hora (TWh) e ultrapassando o anterior máximo histórico de 53,03 TWh, segundo dados da REN.",
+      "id": "d8dce0ea",
+      "cat": "cultura",
+      "title": "IDS investe 20 milhões na conversão das Galerias Lumière num Motel One no Porto",
+      "summary": "O grupo de Eduardo Sardo, acionista da Pharol e da Teixeira Duarte, aponta para o final de 2028 a conclusão das obras de transformação do icónico edifício, espaço comercial no Porto que teve o seu auge nos anos 80, num hotel com 118 quartos e uma área de restauração.",
       "source": "Jornal de Negócios",
-      "date": "Fri, 01 Jan 2027 17:30:24 Z",
-      "url": "https://www.jornaldenegocios.pt/empresas/detalhe/portugal-bateu-recorde-de-consumo-de-eletricidade-em-2026",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-08/img_100x100uu2026-08-21-09-14-19-528570.jpg",
+      "date": "Sat, 02 Jan 2027 09:46:00 Z",
+      "url": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/ids-investe-20-milhoes-na-conversao-das-galerias-lumiere-num-motel-one",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-22-16-37-37-535164.jpg",
       "score": 0.76
     },
     {
@@ -88,28 +55,6 @@
       "date": "Thu, 31 Dec 2026 14:20:05 +0000",
       "url": "https://www.rtp.pt/noticias/desporto/abel-ferreira-eleito-o-melhor-treinador-das-americas_d1788788",
       "img": "https://cdn-images.rtp.pt/icm/noticias/images/cf/cf7d7874e7fa8e7ee94c825134b2ae12.jpg?w=350&amp;q=50&amp;auto=format",
-      "score": 0.76
-    },
-    {
-      "id": "b6cc9e76",
-      "cat": "tecnologia",
-      "title": "Urgências? “Não podemos continuar assim”, avisa Seguro",
-      "summary": "Na primeira mensagem de Ano Novo como Presidente, Seguro pede compromissos na saúde e na habitação. A próxima Presidência Aberta será dedicada à criação de riqueza, já no primeiro trimestre.",
-      "source": "ECO",
-      "date": "Fri, 01 Jan 2027 21:10:13 +0000",
-      "url": "https://eco.sapo.pt/2027/01/01/urgencias-nao-podemos-continuar-assim-avisa-seguro/",
-      "img": "https://eco.imgix.net/uploads/2027/01/cropped-seguro2-scaled-1.jpeg",
-      "score": 0.76
-    },
-    {
-      "id": "f54619c8",
-      "cat": "tecnologia",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "source": "BBC News",
-      "date": "Fri, 01 Jan 2027 02:43:08 GMT",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
       "score": 0.76
     },
     {
@@ -157,47 +102,36 @@
       "score": 0.76
     },
     {
-      "id": "67ed54b7",
-      "cat": "tecnologia",
-      "title": "Para que serve a História?",
-      "summary": "Quer-se realmente acabar com o ensino e o conhecimento formativo da História, como parece ser a opção da “revolução” educativa apresentada pelo ministro Fernando Alexandre? Opinião de Irene Flunser Pimentel",
+      "id": "6ff50c1b",
+      "cat": "geral",
+      "title": "EUA lançam “mãe de todas as bombas” no Irão: o que é e por que razão foi usada na ilha de Farsi?",
+      "summary": "Os Estados Unidos lançaram pela segunda vez a GBU-43/B MOAB, agora contra uma base da Guarda da Revolução na ilha de Farsi, no Golfo Pérsico.",
       "source": "Público",
-      "date": "Sat, 02 Jan 2027 00:30:00 GMT",
-      "url": "https://www.publico.pt/2027/01/02/opiniao/opiniao/serve-historia-2199527",
+      "date": "Sat, 02 Jan 2027 12:32:06 GMT",
+      "url": "https://www.publico.pt/2027/01/02/mundo/noticia/eua-lancam-mae-bombas-irao-ilha-farsi-2199982",
       "img": null,
       "score": 0.73
     },
     {
-      "id": "4438aaab",
+      "id": "9e8c0c48",
       "cat": "tecnologia",
-      "title": "Cuba: a passagem de ano que mudou o regime",
-      "summary": "Um regime cai e Fidel Castro anuncia o início da revolução. Neste episódio, revisitamos a passagem de ano de 1958 para 1959, a Cuba que ficou para trás e as promessas por cumprir.",
-      "source": "Observador",
-      "date": "Sat, 02 Jan 2027 05:02:17 +0000",
-      "url": "https://observador.pt/programas/a-hist-ria-do-dia/cuba-a-passagem-de-ano-que-mudou-o-regime/",
-      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/01/05143431/770-podcast-a-historia-do-dia-com-pedro-benevides.jpg",
+      "title": "Temas quentes para 2027 | EDP e Sonae abrem novo ciclo de lideranças em 2027",
+      "summary": "Na Sonae, o sucessor de Cláudia Azevedo está escolhido. Será João Dolores, administrador financeiro desde 2019. Já na EDP permanece a incógnita sobre quem assumirá o comando da elétrica após a saída de Miguel Stilwell d’Andrade.",
+      "source": "Jornal de Negócios",
+      "date": "Sat, 02 Jan 2027 12:30:00 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-edp-e-sonae-abrem-novo-ciclo-de-liderancas-em-2027",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-30-08-20-00-535532.jpg",
       "score": 0.73
     },
     {
-      "id": "90c18fea",
+      "id": "178a56f1",
       "cat": "tecnologia",
-      "title": "Livre propõe devolver até 200 euros de IVA para quem está nos dois primeiros escalões de IRS",
-      "summary": "O reembolso pretende \"mitigar o caráter regressivo\" do IVA \"no atual contexto de agravamento do custo de vida\", através de um mecanismo de reembolso do IVA, segundo a iniciativa legislativa.",
+      "title": "Irão: Portugueses estão bem e nenhum pediu ajuda",
+      "summary": "Portugal apelou este sábado ao fim das hostilidades e restrição das reações no Médio Oriente, de acordo com uma mensagem do Ministério dos Negócios Estrangeiros nas redes sociais.",
       "source": "Jornal de Negócios",
-      "date": "Fri, 01 Jan 2027 21:38:17 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/detalhe/livre-propoe-devolver-ate-200-euros-de-iva-para-quem-esta-nos-dois-primeiros-escaloes-de-irs",
-      "img": "https://cdn.jornaldenegocios.pt/images/2026-12/img_100x100uu2026-12-25-22-36-43-535258.jpg",
-      "score": 0.73
-    },
-    {
-      "id": "cc4fccea",
-      "cat": "tecnologia",
-      "title": "Seguro pede “compromissos duradouros” em várias áreas. “Portugal pode e deve entender-se”",
-      "summary": "Na primeira mensagem de Ano Novo como chefe de Estado, António José Seguro apela a entendimentos de longo prazo na saúde, habitação, salários e pensões, chamando também a atenção para a “chaga social” da pobreza e para o aumento do custo de vida.",
-      "source": "Jornal de Negócios",
-      "date": "Fri, 01 Jan 2027 21:09:00 Z",
-      "url": "https://www.jornaldenegocios.pt/economia/politica/detalhe/seguro-pede-compromissos-duradouros-em-varias-areas-portugal-pode-e-deve-entender-se",
-      "img": "https://cdn.jornaldenegocios.pt/images/2027-01/img_100x100uu2027-01-01-21-16-54-535664.jpg",
+      "date": "Sat, 02 Jan 2027 11:10:20 Z",
+      "url": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/irao-portugueses-estao-bem-e-nenhum-pediu-ajuda",
+      "img": "https://cdn.jornaldenegocios.pt/images/2026-08/img_100x100uu2026-08-23-17-38-22-528624.jpg",
       "score": 0.73
     },
     {
@@ -220,6 +154,17 @@
       "date": "Thu, 31 Dec 2026 21:03:48 +0000",
       "url": "https://www.rtp.pt/noticias/desporto/triatlo-vasco-vilaca-ja-pensa-nos-jogos-olimpicos-de-2028_v1788825",
       "img": "https://cdn-images.rtp.pt/icm/images/79/793f2a8ddeec4fcf3e24b73f2f4b7b75_N.jpg?",
+      "score": 0.73
+    },
+    {
+      "id": "92679b91",
+      "cat": "ambiente",
+      "title": "EUA suspendem proteção a navios no estreito de Ormuz",
+      "summary": "A decisão das forças norte-americanas ameaça comprometer a recuperação das exportações de petróleo e gás do Golfo Pérsico. Vários armadores já cancelaram operações.",
+      "source": "ECO",
+      "date": "Sat, 02 Jan 2027 09:54:13 +0000",
+      "url": "https://eco.sapo.pt/2027/01/02/eua-suspendem-protecao-a-navios-no-estreito-de-ormuz/",
+      "img": "https://eco.imgix.net/uploads/2026/11/cropped-45208322-scaled-3.jpg",
       "score": 0.73
     },
     {
@@ -256,6 +201,17 @@
       "score": 0.73
     },
     {
+      "id": "fa328752",
+      "cat": "ciencia",
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "summary": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+      "source": "BBC News",
+      "date": "Sat, 02 Jan 2027 06:50:25 GMT",
+      "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+      "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6d3/live/563c48a0-fad7-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "score": 0.73
+    },
+    {
       "id": "ff9dff22",
       "cat": "tecnologia",
       "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
@@ -278,25 +234,58 @@
       "score": 0.73
     },
     {
-      "id": "c8d0b9d1",
+      "id": "54d95ebe",
       "cat": "tecnologia",
-      "title": "A Polícia que o Estado desperdiça: Reserva Funcional Policial",
-      "summary": "Na PSP, a pré-aposentação já admite o aproveitamento funcional dos polícias em tarefas compatíveis com as suas capacidades. Importaria aperfeiçoar esse regime. Os ganhos potenciais seriam evidentes. Opinião de Bruno Pereira",
+      "title": "Quais as tendências para os cabelos na ponte Brasil-Portugal para 2027?",
+      "summary": "O cabelereiro Karlos Wendell aponta para uma tendência de cores que respeita a base natural dos fios de cada mulher, o que traz mais saúde aos cabelos.",
       "source": "Público",
-      "date": "Sat, 02 Jan 2027 05:05:00 GMT",
-      "url": "https://www.publico.pt/2027/01/02/opiniao/opiniao/policia-estado-desperdica-reserva-funcional-policial-2199768",
+      "date": "Sat, 02 Jan 2027 12:35:29 GMT",
+      "url": "https://www.publico.pt/2027/01/02/publico-brasil/noticia/tendencias-cabelos-ponte-brasilportugal-2027-2199985",
       "img": null,
       "score": 0.7
     },
     {
-      "id": "61859b60",
-      "cat": "cultura",
-      "title": "Cartas ao director",
-      "summary": "",
+      "id": "6830d365",
+      "cat": "tecnologia",
+      "title": "Enter TV 21: da antevisão do BMW iX4 ao teste à Samsung Music Studio 7",
+      "summary": "Ainda neste programa: testamos uma m&aacute;quina para os apreciadores de caf&eacute; mais exigentes e terminamos com uma dica para manter o seu PC a funcionar bem.",
       "source": "Público",
-      "date": "Sat, 02 Jan 2027 04:48:00 GMT",
-      "url": "https://www.publico.pt/2027/01/02/opiniao/opiniao/cartas-director-2199943",
+      "date": "Sat, 02 Jan 2027 11:30:00 GMT",
+      "url": "https://www.publico.pt/2027/01/02/video/enter-tv-21-antevisao-bmw-ix4-teste-samsung-music-studio-7-20261230-122907",
       "img": null,
+      "score": 0.7
+    },
+    {
+      "id": "c0ac6821",
+      "cat": "tecnologia",
+      "title": "As baronesas que fizeram história na Câmara dos Lordes",
+      "summary": "Lady Rhondda reivindicou o direito a ocupar o banco vermelho em 1920, mas as mulheres só puderam entrar de facto em 1958. Hoje são 284 as baronesas na câmara alta não eleita do Parlamento britânico.",
+      "source": "Observador",
+      "date": "Sat, 02 Jan 2027 12:09:35 +0000",
+      "url": "https://observador.pt/especiais/das-sufragistas-as-mulheres-de-causas-as-baronesas-que-fizeram-historia-na-camara-dos-lordes/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:4096:2303:nowe:0:378/q:70/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23174510/gettyimages-961815552-scaled.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "3414edd9",
+      "cat": "tecnologia",
+      "title": "O Presidente vai mesmo salvar o país em 2027?",
+      "summary": "Montenegro festeja 1000 dias no poder, o PR pede pactos ingénuos para a saúde e a Europa reza para que Meloni a salve em 2027.",
+      "source": "Observador",
+      "date": "Sat, 02 Jan 2027 11:54:15 +0000",
+      "url": "https://observador.pt/programas/e-o-vencedor-e/o-presidente-vai-mesmo-salvar-o-pais-em-2027/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/04/13110132/770-podcast-e-o-vencedor-e.jpg",
+      "score": 0.7
+    },
+    {
+      "id": "838c59c6",
+      "cat": "tecnologia",
+      "title": "MNE: Portugueses no Irão estão bem e nenhum pediu ajuda",
+      "summary": "Ministério liderado por Paulo Rangel diz que rede diplomática da região está \"em contacto com os portugueses\" e as embaixadas estão \"a acompanhar toda a situação de perto\" com parceiros da UE.",
+      "source": "Observador",
+      "date": "Sat, 02 Jan 2027 11:16:52 +0000",
+      "url": "https://observador.pt/2027/01/02/mne-diz-que-portugueses-no-irao-estao-bem-e-nenhum-pediu-ajuda/",
+      "img": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:2000:1122:nowe:0:59/q:70/plain/https://s3.observador.pt/wp-content/uploads/2027/01/02105858/48369671.jpg",
       "score": 0.7
     },
     {
@@ -330,6 +319,17 @@
       "date": "Fri, 01 Jan 2027 21:32:49 +0000",
       "url": "https://www.rtp.pt/noticias/desporto/paulo-fonseca-critica-a-arbitragem-do-benfica-sporting_v1788947",
       "img": "https://cdn-images.rtp.pt/icm/noticias/images/99/99076e31b181f7b396359191089c3e42.jpg?w=350&amp;q=50&amp;auto=format",
+      "score": 0.7
+    },
+    {
+      "id": "43e7c534",
+      "cat": "tecnologia",
+      "title": "IRS e IRC descem, mas IVA zero e mais-valias vão ao TC",
+      "summary": "Seguro promulgou o Orçamento de Estado para 2027, mas vai pedir ao Constitucional que avalie o IVA zero nos alimentos e a isenção de IRS na venda de segundas casas. Saiba o que muda no seu bolso.",
+      "source": "ECO",
+      "date": "Sat, 02 Jan 2027 13:05:24 +0000",
+      "url": "https://eco.sapo.pt/2027/01/02/irs-e-irc-descem-mas-iva-zero-e-isencao-de-mais-valias-vao-ao-constitucional-saiba-o-que-muda-nos-impostos-em-2027/",
+      "img": "https://eco.imgix.net/uploads/2025/09/cropped-pessoas.jpg",
       "score": 0.7
     }
   ]
